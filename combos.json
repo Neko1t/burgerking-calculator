@@ -1,0 +1,73 @@
+{
+  "combos": [
+    {
+      "id": "combo_001",
+      "name": "皇堡套餐",
+      "price": 39.9,
+      "platform": "meituan",
+      "originalUrl": "",
+      "description": "皇堡+中薯条+中可乐"
+    },
+    {
+      "id": "combo_002",
+      "name": "小食套餐",
+      "price": 25.0,
+      "platform": "meituan",
+      "originalUrl": "",
+      "description": "鸡块5块+中薯条+中可乐"
+    },
+    {
+      "id": "combo_003",
+      "name": "单人豪华套餐",
+      "price": 49.9,
+      "platform": "meituan",
+      "originalUrl": "",
+      "description": "皇堡+大薯条+大可乐+鸡块3块"
+    },
+    {
+      "id": "combo_004",
+      "name": "安格斯套餐",
+      "price": 52.0,
+      "platform": "eleme",
+      "originalUrl": "",
+      "description": "安格斯牛肉堡+中薯条+中可乐"
+    },
+    {
+      "id": "combo_005",
+      "name": "下午茶套餐",
+      "price": 18.0,
+      "platform": "meituan",
+      "originalUrl": "",
+      "description": "鸡块3块+可口可乐中"
+    },
+    {
+      "id": "combo_006",
+      "name": "香辣鸡腿堡套餐",
+      "price": 29.9,
+      "platform": "eleme",
+      "originalUrl": "",
+      "description": "香辣鸡腿堡+中薯条+中可乐"
+    },
+    {
+      "id": "combo_007",
+      "name": "甜品套餐",
+      "price": 15.0,
+      "platform": "custom",
+      "originalUrl": "",
+      "description": "冰淇淋单球+鲜蔬沙拉"
+    },
+    {
+      "id": "combo_008",
+      "name": "咖啡套餐",
+      "price": 20.0,
+      "platform": "custom",
+      "originalUrl": "",
+      "description": "小美式咖啡+薯霸王中"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdate": "2026-04-03T00:00:00Z",
+    "totalCount": 8
+  }
+}

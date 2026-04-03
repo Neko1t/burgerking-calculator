@@ -1,0 +1,38 @@
+{
+  "comboFoods": [
+    {"comboId": "combo_001", "foodId": "food_001", "quantity": 1},
+    {"comboId": "combo_001", "foodId": "food_003", "quantity": 1},
+    {"comboId": "combo_001", "foodId": "food_005", "quantity": 1},
+
+    {"comboId": "combo_002", "foodId": "food_006", "quantity": 1},
+    {"comboId": "combo_002", "foodId": "food_003", "quantity": 1},
+    {"comboId": "combo_002", "foodId": "food_005", "quantity": 1},
+
+    {"comboId": "combo_003", "foodId": "food_001", "quantity": 1},
+    {"comboId": "combo_003", "foodId": "food_002", "quantity": 1},
+    {"comboId": "combo_003", "foodId": "food_004", "quantity": 1},
+    {"comboId": "combo_003", "foodId": "food_007", "quantity": 1},
+
+    {"comboId": "combo_004", "foodId": "food_013", "quantity": 1},
+    {"comboId": "combo_004", "foodId": "food_003", "quantity": 1},
+    {"comboId": "combo_004", "foodId": "food_005", "quantity": 1},
+
+    {"comboId": "combo_005", "foodId": "food_007", "quantity": 1},
+    {"comboId": "combo_005", "foodId": "food_005", "quantity": 1},
+
+    {"comboId": "combo_006", "foodId": "food_015", "quantity": 1},
+    {"comboId": "combo_006", "foodId": "food_003", "quantity": 1},
+    {"comboId": "combo_006", "foodId": "food_005", "quantity": 1},
+
+    {"comboId": "combo_007", "foodId": "food_010", "quantity": 1},
+    {"comboId": "combo_007", "foodId": "food_012", "quantity": 1},
+
+    {"comboId": "combo_008", "foodId": "food_011", "quantity": 1},
+    {"comboId": "combo_008", "foodId": "food_003", "quantity": 1}
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdate": "2026-04-03T00:00:00Z",
+    "totalCount": 21
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "lastUpdate": "2026-04-03T00:00:00Z",
+  "dataSources": {
+    "foods": {
+      "count": 15,
+      "lastUpdate": "2026-04-03T00:00:00Z"
+    },
+    "combos": {
+      "count": 8,
+      "lastUpdate": "2026-04-03T00:00:00Z"
+    },
+    "comboFoods": {
+      "count": 21,
+      "lastUpdate": "2026-04-03T00:00:00Z"
+    }
+  },
+  "nextUpdateCheck": "2026-04-10T00:00:00Z"
+}
