@@ -29,6 +29,7 @@
       "capture_method": "微信小程序公开页面文字及页面目视复核"
     },
     "checkoutVerified": false,
-    "offerCount": 28
+    "offerCount": 28,
+    "defaultOfferLimit": 1
   }
 }
