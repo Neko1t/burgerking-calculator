@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "source": {
+    "app": "汉堡王+",
+    "channel": "official_pickup",
+    "entry": "自助点餐 · 到店取餐",
+    "store": {
+      "name": "成都高新创合中心",
+      "city": "成都",
+      "address": "高新区吉瑞二路188号1栋附119号"
+    }
+  },
+  "currency": "CNY",
+  "amount_unit": "fen",
+  "coverage": {
+    "scope": "该门店本次自取菜单中读取到的商品价签",
+    "listed_status": "listed 表示页面列出，sold_out 表示页面明确标记已售罄",
+    "pricing": "displayed_fen 是列表靠后的报价，is_starting_price 为 true 时页面标有起。comparison_price_fen 是双价签中靠前的金额。",
+    "deduplication": "同名且原价签、售罄标记与操作一致的重复商品合并，保留原菜单分类。",
+    "item_count": 42,
+    "variant_checked_items": 4,
+    "variant_prices_note": "null 表示本次仅取得列表价签。双价签商品的优惠资格及常规单买价尚未单独核验。"
+  },
+  "kind": "a_la_carte",
+  "items": [
+    {
+      "name": "黑松露牛肝菌风味大皇堡",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥34起",
+        "displayed_fen": 3400,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "大皇堡",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥28.5起",
+        "displayed_fen": 2850,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "黑松露牛肝菌风味小皇堡",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥19起",
+        "displayed_fen": 1900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "小皇堡",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥17起",
+        "displayed_fen": 1700,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "牛肉芝士堡",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥14起",
+        "displayed_fen": 1400,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "经典安格斯",
+      "menu_categories": [
+        "安格斯牛堡"
+      ],
+      "menu_price": {
+        "label": "¥36.5起",
+        "displayed_fen": 3650,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "大嘴安格斯",
+      "menu_categories": [
+        "安格斯牛堡"
+      ],
+      "menu_price": {
+        "label": "¥44.5起",
+        "displayed_fen": 4450,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "果木风味鸡腿堡",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥23.5起",
+        "displayed_fen": 2350,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "脆辣皇金鸡腿堡",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥22.5起",
+        "displayed_fen": 2250,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "双层厚鸡堡(果香/麻辣)",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥23起",
+        "displayed_fen": 2300,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "果香鸡排堡",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥18",
+        "displayed_fen": 1800,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "双层鳕鱼堡(番茄)",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥23.5起",
+        "displayed_fen": 2350,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "香脆鳕鱼堡(番茄)",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥21.5起",
+        "displayed_fen": 2150,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "王道香香鸡(6个)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥13",
+        "displayed_fen": 1300,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "孜然烧烤风味香骨鸡(3块)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥12",
+        "displayed_fen": 1200,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "王道椒香鸡腿(1个)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥14",
+        "displayed_fen": 1400,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "蒜香酱酱脆鸡翅(2块)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥15",
+        "displayed_fen": 1500,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "霸王鸡条(鲜辣)(6条)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥15",
+        "displayed_fen": 1500,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "王道嫩香鸡块(5块)",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥14起",
+        "displayed_fen": 1400,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "芝士牛肉酱粗薯条",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥15",
+        "displayed_fen": 1500,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥15",
+        "displayed_fen": 1500,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "薯霸王",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥10起",
+        "displayed_fen": 1000,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "name": "薯霸王(小)",
+          "price_fen": 1000
+        },
+        {
+          "name": "薯霸王(中)",
+          "price_fen": 1300
+        },
+        {
+          "name": "薯霸王(大)",
+          "price_fen": 1500
+        }
+      ]
+    },
+    {
+      "name": "洋葱圈",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "脆皮坚果新地",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥12起",
+        "displayed_fen": 1200,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "颗颗莓莓新地",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥12起",
+        "displayed_fen": 1200,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "北海道风味华夫筒",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥5起",
+        "displayed_fen": 500,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "玩味双拼派(2个)",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "酷黑巧心派（1个）",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "国王浓浓澳白",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥21¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 2100
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "冰国王浓浓澳白",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥21¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 2100
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "国王浓浓拿铁",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥19¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 1900
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "冰国王浓浓拿铁",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥19¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 1900
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "国王浓浓美式",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥10¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 1000
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "冰国王浓浓美式",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥15¥8起",
+        "displayed_fen": 800,
+        "is_starting_price": true,
+        "comparison_price_fen": 1500
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "promotion",
+      "variant_prices": null
+    },
+    {
+      "name": "无糖柠檬风味红茶",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥12.5起",
+        "displayed_fen": 1250,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "西柚风味气泡饮(0糖0卡)",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥12起",
+        "displayed_fen": 1200,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "可口可乐",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥9起",
+        "displayed_fen": 900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "name": "可口可乐(小)",
+          "price_fen": 900
+        },
+        {
+          "name": "可口可乐(中)",
+          "price_fen": 1000
+        },
+        {
+          "name": "可口可乐(大)",
+          "price_fen": 1200
+        }
+      ],
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
+    },
+    {
+      "name": "无糖可口可乐",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥9起",
+        "displayed_fen": 900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "name": "无糖可口可乐(小)",
+          "price_fen": 900
+        },
+        {
+          "name": "无糖可口可乐(中)",
+          "price_fen": 1000
+        },
+        {
+          "name": "无糖可口可乐(大)",
+          "price_fen": 1200
+        }
+      ],
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
+    },
+    {
+      "name": "雪碧",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥9起",
+        "displayed_fen": 900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "name": "雪碧(小)",
+          "price_fen": 900
+        },
+        {
+          "name": "雪碧(中)",
+          "price_fen": 1000
+        },
+        {
+          "name": "雪碧(大)",
+          "price_fen": 1200
+        }
+      ],
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
+    },
+    {
+      "name": "蜂蜜味路易波士花草茶(热)",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥12起",
+        "displayed_fen": 1200,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "豪门伯爵红茶(热)",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥12起",
+        "displayed_fen": 1200,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    },
+    {
+      "name": "臻选豆浆(热)",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥9",
+        "displayed_fen": 900,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": null
+    }
+  ]
+}
