@@ -1,0 +1,293 @@
+[
+  {
+    "productId": "truffle-whopper",
+    "name": "黑松露牛肝菌风味大皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "whopper",
+    "name": "大皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "truffle-whopper-jr",
+    "name": "黑松露牛肝菌风味小皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "whopper-jr",
+    "name": "小皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "cheeseburger",
+    "name": "牛肉芝士堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "classic-angus",
+    "name": "经典安格斯",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "big-mouth-angus",
+    "name": "大嘴安格斯",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "double-cheeseburger",
+    "name": "双层牛肉芝士堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "wood-chicken",
+    "name": "果木风味鸡腿堡",
+    "category": "burger",
+    "groupId": "chicken-burger"
+  },
+  {
+    "productId": "spicy-chicken",
+    "name": "脆辣皇金鸡腿堡",
+    "category": "burger",
+    "groupId": "chicken-burger"
+  },
+  {
+    "productId": "double-chicken",
+    "name": "双层厚鸡堡(果香/麻辣)",
+    "category": "burger",
+    "groupId": "chicken-burger"
+  },
+  {
+    "productId": "fruity-chicken",
+    "name": "果香鸡排堡",
+    "category": "burger",
+    "groupId": "chicken-burger"
+  },
+  {
+    "productId": "double-cod-tomato",
+    "name": "双层鳕鱼堡(番茄)",
+    "category": "burger",
+    "groupId": "fish-burger"
+  },
+  {
+    "productId": "cod-tomato",
+    "name": "香脆鳕鱼堡(番茄)",
+    "category": "burger",
+    "groupId": "fish-burger"
+  },
+  {
+    "productId": "crispy-chicken",
+    "name": "王道香香鸡(6个)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "cumin-chicken",
+    "name": "孜然烧烤风味香骨鸡(3块)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "pepper-drumstick",
+    "name": "王道椒香鸡腿(1个)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "garlic-wings",
+    "name": "蒜香酱酱脆鸡翅(2块)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "chicken-strips",
+    "name": "霸王鸡条(鲜辣)(6条)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "chicken-nuggets",
+    "name": "王道嫩香鸡块(5块)",
+    "category": "side",
+    "groupId": "fried-chicken"
+  },
+  {
+    "productId": "beef-cheese-fries",
+    "name": "芝士牛肉酱粗薯条",
+    "category": "side",
+    "groupId": "fries"
+  },
+  {
+    "productId": "fries",
+    "name": "薯霸王",
+    "category": "side",
+    "groupId": "fries"
+  },
+  {
+    "productId": "fries-ice-cream",
+    "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
+    "category": "side",
+    "groupId": "fries-ice-cream"
+  },
+  {
+    "productId": "onion-rings",
+    "name": "洋葱圈",
+    "category": "side",
+    "groupId": "onion-rings"
+  },
+  {
+    "productId": "nut-sundae",
+    "name": "脆皮坚果新地",
+    "category": "dessert",
+    "groupId": "sundae"
+  },
+  {
+    "productId": "berry-sundae",
+    "name": "颗颗莓莓新地",
+    "category": "dessert",
+    "groupId": "sundae"
+  },
+  {
+    "productId": "waffle-cone",
+    "name": "北海道风味华夫筒",
+    "category": "dessert",
+    "groupId": "cone"
+  },
+  {
+    "productId": "pie-duo",
+    "name": "玩味双拼派(2个)",
+    "category": "dessert",
+    "groupId": "pie"
+  },
+  {
+    "productId": "chocolate-pie",
+    "name": "酷黑巧心派（1个）",
+    "category": "dessert",
+    "groupId": "pie"
+  },
+  {
+    "productId": "flat-white",
+    "name": "国王浓浓澳白",
+    "category": "drink",
+    "groupId": "coffee"
+  },
+  {
+    "productId": "iced-flat-white",
+    "name": "冰国王浓浓澳白",
+    "category": "drink",
+    "groupId": "coffee",
+    "attributes": {
+      "temperature": "cold"
+    }
+  },
+  {
+    "productId": "latte",
+    "name": "国王浓浓拿铁",
+    "category": "drink",
+    "groupId": "coffee"
+  },
+  {
+    "productId": "iced-latte",
+    "name": "冰国王浓浓拿铁",
+    "category": "drink",
+    "groupId": "coffee",
+    "attributes": {
+      "temperature": "cold"
+    }
+  },
+  {
+    "productId": "americano",
+    "name": "国王浓浓美式",
+    "category": "drink",
+    "groupId": "coffee"
+  },
+  {
+    "productId": "iced-americano",
+    "name": "冰国王浓浓美式",
+    "category": "drink",
+    "groupId": "coffee",
+    "attributes": {
+      "temperature": "cold"
+    }
+  },
+  {
+    "productId": "zero-lemon-tea",
+    "name": "无糖柠檬风味红茶",
+    "category": "drink",
+    "groupId": "tea",
+    "attributes": {
+      "sugar": "none"
+    }
+  },
+  {
+    "productId": "rooibos",
+    "name": "蜂蜜味路易波士花草茶(热)",
+    "category": "drink",
+    "groupId": "tea",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "earl-grey",
+    "name": "豪门伯爵红茶(热)",
+    "category": "drink",
+    "groupId": "tea",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "grapefruit-soda",
+    "name": "西柚风味气泡饮(0糖0卡)",
+    "category": "drink",
+    "groupId": "soda",
+    "attributes": {
+      "sugar": "none"
+    }
+  },
+  {
+    "productId": "cola",
+    "name": "可口可乐",
+    "category": "drink",
+    "groupId": "soda",
+    "attributes": {
+      "sugar": "regular"
+    }
+  },
+  {
+    "productId": "cola-zero",
+    "name": "无糖可口可乐",
+    "category": "drink",
+    "groupId": "soda",
+    "attributes": {
+      "sugar": "none"
+    }
+  },
+  {
+    "productId": "sprite",
+    "name": "雪碧",
+    "category": "drink",
+    "groupId": "soda",
+    "attributes": {
+      "sugar": "regular"
+    }
+  },
+  {
+    "productId": "soy",
+    "name": "臻选豆浆(热)",
+    "category": "drink",
+    "groupId": "soy",
+    "attributes": {
+      "temperature": "hot"
+    }
+  }
+]

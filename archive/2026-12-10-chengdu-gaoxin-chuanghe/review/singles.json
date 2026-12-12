@@ -1,0 +1,430 @@
+[
+  {
+    "sourceRow": 1,
+    "name": "黑松露牛肝菌风味大皇堡",
+    "productId": "truffle-whopper",
+    "priceLabel": "¥34起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 2,
+    "name": "大皇堡",
+    "productId": "whopper",
+    "priceLabel": "¥28.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 3,
+    "name": "黑松露牛肝菌风味小皇堡",
+    "productId": "truffle-whopper-jr",
+    "priceLabel": "¥19起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 4,
+    "name": "小皇堡",
+    "productId": "whopper-jr",
+    "priceLabel": "¥17起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 5,
+    "name": "牛肉芝士堡",
+    "productId": "cheeseburger",
+    "priceLabel": "¥14起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 6,
+    "name": "经典安格斯",
+    "productId": "classic-angus",
+    "priceLabel": "¥36.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 7,
+    "name": "大嘴安格斯",
+    "productId": "big-mouth-angus",
+    "priceLabel": "¥44.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 8,
+    "name": "果木风味鸡腿堡",
+    "productId": "wood-chicken",
+    "priceLabel": "¥23.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 9,
+    "name": "脆辣皇金鸡腿堡",
+    "productId": "spicy-chicken",
+    "priceLabel": "¥22.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 10,
+    "name": "双层厚鸡堡(果香/麻辣)",
+    "productId": "double-chicken",
+    "priceLabel": "¥23起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 11,
+    "name": "果香鸡排堡",
+    "productId": "fruity-chicken",
+    "priceLabel": "¥18",
+    "pricedSkuIds": [
+      "fruity-chicken"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 12,
+    "name": "双层鳕鱼堡(番茄)",
+    "productId": "double-cod-tomato",
+    "priceLabel": "¥23.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 13,
+    "name": "香脆鳕鱼堡(番茄)",
+    "productId": "cod-tomato",
+    "priceLabel": "¥21.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 14,
+    "name": "王道香香鸡(6个)",
+    "productId": "crispy-chicken",
+    "priceLabel": "¥13",
+    "pricedSkuIds": [
+      "crispy-chicken"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 15,
+    "name": "孜然烧烤风味香骨鸡(3块)",
+    "productId": "cumin-chicken",
+    "priceLabel": "¥12",
+    "pricedSkuIds": [
+      "cumin-chicken"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 16,
+    "name": "王道椒香鸡腿(1个)",
+    "productId": "pepper-drumstick",
+    "priceLabel": "¥14",
+    "pricedSkuIds": [
+      "pepper-drumstick"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 17,
+    "name": "蒜香酱酱脆鸡翅(2块)",
+    "productId": "garlic-wings",
+    "priceLabel": "¥15",
+    "pricedSkuIds": [
+      "garlic-wings"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 18,
+    "name": "霸王鸡条(鲜辣)(6条)",
+    "productId": "chicken-strips",
+    "priceLabel": "¥15",
+    "pricedSkuIds": [
+      "chicken-strips"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 19,
+    "name": "王道嫩香鸡块(5块)",
+    "productId": "chicken-nuggets",
+    "priceLabel": "¥14起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 20,
+    "name": "芝士牛肉酱粗薯条",
+    "productId": "beef-cheese-fries",
+    "priceLabel": "¥15",
+    "pricedSkuIds": [
+      "beef-cheese-fries"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 21,
+    "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
+    "productId": "fries-ice-cream",
+    "priceLabel": "¥15",
+    "pricedSkuIds": [
+      "fries-ice-cream"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 22,
+    "name": "薯霸王",
+    "productId": "fries",
+    "priceLabel": "¥10起",
+    "pricedSkuIds": [
+      "fries-s",
+      "fries-m",
+      "fries-l"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 23,
+    "name": "洋葱圈",
+    "productId": "onion-rings",
+    "priceLabel": "¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 24,
+    "name": "脆皮坚果新地",
+    "productId": "nut-sundae",
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 25,
+    "name": "颗颗莓莓新地",
+    "productId": "berry-sundae",
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 26,
+    "name": "北海道风味华夫筒",
+    "productId": "waffle-cone",
+    "priceLabel": "¥5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 27,
+    "name": "玩味双拼派(2个)",
+    "productId": "pie-duo",
+    "priceLabel": "¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 28,
+    "name": "酷黑巧心派（1个）",
+    "productId": "chocolate-pie",
+    "priceLabel": "¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 29,
+    "name": "国王浓浓澳白",
+    "productId": "flat-white",
+    "priceLabel": "¥21¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 30,
+    "name": "冰国王浓浓澳白",
+    "productId": "iced-flat-white",
+    "priceLabel": "¥21¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 31,
+    "name": "国王浓浓拿铁",
+    "productId": "latte",
+    "priceLabel": "¥19¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 32,
+    "name": "冰国王浓浓拿铁",
+    "productId": "iced-latte",
+    "priceLabel": "¥19¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 33,
+    "name": "国王浓浓美式",
+    "productId": "americano",
+    "priceLabel": "¥10¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 34,
+    "name": "冰国王浓浓美式",
+    "productId": "iced-americano",
+    "priceLabel": "¥15¥8起",
+    "pricedSkuIds": [],
+    "issues": [
+      "dual_price"
+    ]
+  },
+  {
+    "sourceRow": 35,
+    "name": "无糖柠檬风味红茶",
+    "productId": "zero-lemon-tea",
+    "priceLabel": "¥12.5起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 36,
+    "name": "西柚风味气泡饮(0糖0卡)",
+    "productId": "grapefruit-soda",
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 37,
+    "name": "可口可乐",
+    "productId": "cola",
+    "priceLabel": "¥9起",
+    "pricedSkuIds": [
+      "cola-s",
+      "cola-m",
+      "cola-l"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 38,
+    "name": "无糖可口可乐",
+    "productId": "cola-zero",
+    "priceLabel": "¥9起",
+    "pricedSkuIds": [
+      "cola-zero-s",
+      "cola-zero-m",
+      "cola-zero-l"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 39,
+    "name": "雪碧",
+    "productId": "sprite",
+    "priceLabel": "¥9起",
+    "pricedSkuIds": [
+      "sprite-s",
+      "sprite-m",
+      "sprite-l"
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 40,
+    "name": "蜂蜜味路易波士花草茶(热)",
+    "productId": "rooibos",
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 41,
+    "name": "豪门伯爵红茶(热)",
+    "productId": "earl-grey",
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [],
+    "issues": [
+      "starting_price"
+    ]
+  },
+  {
+    "sourceRow": 42,
+    "name": "臻选豆浆(热)",
+    "productId": "soy",
+    "priceLabel": "¥9",
+    "pricedSkuIds": [
+      "soy"
+    ],
+    "issues": []
+  }
+]

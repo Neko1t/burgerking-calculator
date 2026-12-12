@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "datasetId": "2026-12-10-chengdu-gaoxin-chuanghe",
+  "capturedOn": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "currency": "CNY",
+  "amountUnit": "fen",
+  "source": {
+    "app": "汉堡王+",
+    "channel": "official_pickup",
+    "entry": "自助点餐 · 到店取餐",
+    "store": {
+      "name": "成都高新创合中心",
+      "city": "成都",
+      "address": "高新区吉瑞二路188号1栋附119号"
+    }
+  }
+}

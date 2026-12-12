@@ -1,0 +1,1112 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "source": {
+    "app": "汉堡王+",
+    "channel": "official_pickup",
+    "entry": "自助点餐 · 到店取餐",
+    "store": {
+      "name": "成都高新创合中心",
+      "city": "成都",
+      "address": "高新区吉瑞二路188号1栋附119号"
+    }
+  },
+  "currency": "CNY",
+  "amount_unit": "fen",
+  "coverage": {
+    "scope": "该门店本次自取菜单中读取到的商品价签",
+    "listed_status": "listed 表示页面列出，sold_out 表示页面明确标记已售罄",
+    "pricing": "displayed_fen 是列表靠后的报价，is_starting_price 为 true 时页面标有起。comparison_price_fen 是双价签中靠前的金额。",
+    "deduplication": "同名且原价签、售罄标记与操作一致的重复商品合并，保留原菜单分类。",
+    "item_count": 41,
+    "detail_checked_items": 4,
+    "detail_note": "null 表示只采集列表价签。collapsed_group 仅保留展开前可见选项。名称中的省略号保留原页面截断。"
+  },
+  "kind": "combo",
+  "items": [
+    {
+      "name": "黑松露牛肝菌风味小皇堡四件套",
+      "menu_categories": [
+        "黑松露牛肝菌风味系列"
+      ],
+      "menu_price": {
+        "label": "¥29.9起",
+        "displayed_fen": 2990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "黑松露牛肝菌风味大皇堡三件套",
+      "menu_categories": [
+        "黑松露牛肝菌风味系列",
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥39.9起",
+        "displayed_fen": 3990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "明星周边联名餐大皇堡新品四件套",
+      "menu_categories": [
+        "黑松露牛肝菌风味系列"
+      ],
+      "menu_price": {
+        "label": "¥45.9起",
+        "displayed_fen": 4590,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "玩味随心搭",
+      "menu_categories": [
+        "黑松露牛肝菌风味系列"
+      ],
+      "menu_price": {
+        "label": "¥13.9起",
+        "displayed_fen": 1390,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "有牛有鸡双人餐六件套",
+      "menu_categories": [
+        "黑松露牛肝菌风味系列"
+      ],
+      "menu_price": {
+        "label": "¥58.9起",
+        "displayed_fen": 5890,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "吃堡喝足四件套",
+      "menu_categories": [
+        "精选单人餐"
+      ],
+      "menu_price": {
+        "label": "¥29.9起",
+        "displayed_fen": 2990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "双层厚堡三件套",
+      "menu_categories": [
+        "精选单人餐"
+      ],
+      "menu_price": {
+        "label": "¥21.9起",
+        "displayed_fen": 2190,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": {
+        "detail_status": "sampled_configurations",
+        "observed_group_labels": [
+          "选择主食",
+          "选择小食",
+          "选择饮料"
+        ],
+        "default_configuration": {
+          "detail_price_fen": 2190,
+          "items": [
+            {
+              "name": "双层厚鸡堡(果香)",
+              "quantity": 1
+            },
+            {
+              "name": "薯霸王(中)",
+              "quantity": 1
+            },
+            {
+              "name": "可口可乐(中)",
+              "quantity": 1
+            }
+          ],
+          "drink_ice": "正常冰"
+        },
+        "verified_alternatives": [
+          {
+            "detail_price_fen": 2490,
+            "items": [
+              {
+                "name": "双层牛肉芝士堡",
+                "quantity": 1
+              },
+              {
+                "name": "薯霸王(中)",
+                "quantity": 1
+              },
+              {
+                "name": "可口可乐(中)",
+                "quantity": 1
+              }
+            ],
+            "drink_ice": "正常冰",
+            "surcharge_fen": 300
+          }
+        ]
+      }
+    },
+    {
+      "name": "国王卡双层厚鸡堡三件套开卡赠鸡腿",
+      "menu_categories": [
+        "精选单人餐",
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥48¥21.9起",
+        "displayed_fen": 2190,
+        "is_starting_price": true,
+        "comparison_price_fen": 4800
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "脆辣皇金鸡腿堡三件套",
+      "menu_categories": [
+        "精选单人餐",
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥33.5起",
+        "displayed_fen": 3350,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "国王卡精选鸡腿堡四件套",
+      "menu_categories": [
+        "精选单人餐",
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥55¥28.9起",
+        "displayed_fen": 2890,
+        "is_starting_price": true,
+        "comparison_price_fen": 5500
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡大皇堡三件套",
+      "menu_categories": [
+        "精选单人餐",
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥41¥29.9起",
+        "displayed_fen": 2990,
+        "is_starting_price": true,
+        "comparison_price_fen": 4100
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡大嘴安格斯三件套",
+      "menu_categories": [
+        "精选单人餐",
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥58¥40起",
+        "displayed_fen": 4000,
+        "is_starting_price": true,
+        "comparison_price_fen": 5800
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "层层揭秘联名套餐",
+      "menu_categories": [
+        "联名套餐"
+      ],
+      "menu_price": {
+        "label": "¥36.9起",
+        "displayed_fen": 3690,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "sold_out",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "【堡已就位】联动套餐四件套",
+      "menu_categories": [
+        "联名套餐"
+      ],
+      "menu_price": {
+        "label": "¥30.9起",
+        "displayed_fen": 3090,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "sold_out",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "王牌炸鸡盒(4拼)",
+      "menu_categories": [
+        "小食桶 /多人餐",
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥29.9起",
+        "displayed_fen": 2990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "王牌炸鸡桶(5拼)",
+      "menu_categories": [
+        "小食桶 /多人餐",
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥39.9起",
+        "displayed_fen": 3990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "酱酱脆鸡翅八翅鸡盒",
+      "menu_categories": [
+        "小食桶 /多人餐",
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥41.9起",
+        "displayed_fen": 4190,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "王牌炸鸡桶(10拼)",
+      "menu_categories": [
+        "小食桶 /多人餐",
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥69.9起",
+        "displayed_fen": 6990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "欢聚桶三人餐10件套",
+      "menu_categories": [
+        "小食桶 /多人餐"
+      ],
+      "menu_price": {
+        "label": "¥69.9起",
+        "displayed_fen": 6990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "国王卡大皇堡四件套",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥61¥38起",
+        "displayed_fen": 3800,
+        "is_starting_price": true,
+        "comparison_price_fen": 6100
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡经典安格斯四件套",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥69¥43.5起",
+        "displayed_fen": 4350,
+        "is_starting_price": true,
+        "comparison_price_fen": 6900
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡大嘴安格斯四件套",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥77¥48起",
+        "displayed_fen": 4800,
+        "is_starting_price": true,
+        "comparison_price_fen": 7700
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡黑松露牛肝菌风味大皇堡三件菌风味大皇堡三…套",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥39.9¥33.9起",
+        "displayed_fen": 3390,
+        "is_starting_price": true,
+        "comparison_price_fen": 3990
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "name_truncated_in_app": true,
+      "detail": null
+    },
+    {
+      "name": "国王卡经典安格斯三件套",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥50¥35.4起",
+        "displayed_fen": 3540,
+        "is_starting_price": true,
+        "comparison_price_fen": 5000
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "国王卡7层大皇堡+7个鸡腿",
+      "menu_categories": [
+        "国王卡 超值套餐"
+      ],
+      "menu_price": {
+        "label": "¥182¥127起",
+        "displayed_fen": 12700,
+        "is_starting_price": true,
+        "comparison_price_fen": 18200
+      },
+      "menu_action": "优惠购买",
+      "availability": "listed",
+      "offer_type": "king_card_offer",
+      "detail": null
+    },
+    {
+      "name": "大皇堡三件套",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥41起",
+        "displayed_fen": 4100,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "算你行7层大皇堡两件套",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥89.9起",
+        "displayed_fen": 8990,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "小皇堡三件套",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥28起",
+        "displayed_fen": 2800,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "牛肉芝士堡三件套",
+      "menu_categories": [
+        "大皇堡 /牛肉堡"
+      ],
+      "menu_price": {
+        "label": "¥25起",
+        "displayed_fen": 2500,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "经典安格斯三件套",
+      "menu_categories": [
+        "安格斯牛堡"
+      ],
+      "menu_price": {
+        "label": "¥50起",
+        "displayed_fen": 5000,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "大嘴安格斯三件套",
+      "menu_categories": [
+        "安格斯牛堡"
+      ],
+      "menu_price": {
+        "label": "¥58起",
+        "displayed_fen": 5800,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "果木风味鸡腿堡三件套",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥34.5起",
+        "displayed_fen": 3450,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "果香鸡排堡三件套",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥29起",
+        "displayed_fen": 2900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "香脆鳕鱼堡(番茄)三件套",
+      "menu_categories": [
+        "鸡肉/鱼肉堡"
+      ],
+      "menu_price": {
+        "label": "¥34起",
+        "displayed_fen": 3400,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "随心配1+1超值套餐",
+      "menu_categories": [
+        "1+1 随心配"
+      ],
+      "menu_price": {
+        "label": "¥12.9起",
+        "displayed_fen": 1290,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": {
+        "detail_status": "expanded_main_groups",
+        "default_configuration": {
+          "detail_price_fen": 1290,
+          "items": [
+            {
+              "name": "牛肉芝士堡",
+              "quantity": 1
+            },
+            {
+              "name": "可口可乐(中)",
+              "quantity": 1
+            }
+          ],
+          "drink_ice": "正常冰"
+        },
+        "requirements": {
+          "days": "工作日",
+          "excludes": [
+            "法定节假日",
+            "早餐时段"
+          ],
+          "source_use_text": "堂食供应",
+          "participating_stores_only": true
+        },
+        "choice_groups": [
+          {
+            "label": "A区选一",
+            "required_quantity": 1,
+            "options": [
+              {
+                "name": "牛肉芝士堡",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "果香鸡排堡",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "小皇堡",
+                "surcharge_fen": 190
+              },
+              {
+                "name": "香脆鳕鱼堡(番茄)",
+                "surcharge_fen": 190
+              },
+              {
+                "name": "王道香香鸡(6个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "王道椒香鸡腿(1个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "王道嫩香鸡块(5块)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "霸王鸡条(鲜辣)(6条)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "有点高冷的薯霸王薯条/香草味冰淇薯条/香草味冰…淋",
+                "surcharge_fen": 100
+              },
+              {
+                "name": "薯霸王(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "洋葱圈(8个)",
+                "surcharge_fen": 0
+              }
+            ]
+          },
+          {
+            "label": "B区选一",
+            "required_quantity": 1,
+            "options": [
+              {
+                "name": "可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "无糖可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "雪碧(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "脆皮坚果新地",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "颗颗莓莓新地",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "酷黑巧心派（1个）",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "西柚风味气泡饮(0糖0卡)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "冰国王浓浓美式(中杯)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "国王浓浓美式(中杯)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "冰国王浓浓拿铁(中杯)",
+                "surcharge_fen": 250
+              },
+              {
+                "name": "国王浓浓拿铁(中杯)",
+                "surcharge_fen": 250
+              }
+            ]
+          }
+        ],
+        "optional_add_ons": [
+          {
+            "name": "果木风味鸡腿堡",
+            "surcharge_fen": 1290
+          },
+          {
+            "name": "薯霸王(大)",
+            "surcharge_fen": 1200
+          },
+          {
+            "name": "KING暴风阿华田",
+            "surcharge_fen": 1150,
+            "availability": "sold_out"
+          }
+        ]
+      }
+    },
+    {
+      "name": "随心配2+2超值套餐",
+      "menu_categories": [
+        "1+1 随心配"
+      ],
+      "menu_price": {
+        "label": "¥25.8起",
+        "displayed_fen": 2580,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": {
+        "detail_status": "expanded_main_groups",
+        "default_configuration": null,
+        "requirements": {
+          "days": "工作日",
+          "excludes": [
+            "法定节假日",
+            "早餐时段"
+          ],
+          "source_use_text": "堂食供应",
+          "participating_stores_only": true
+        },
+        "choice_groups": [
+          {
+            "label": "A区选二",
+            "required_quantity": 2,
+            "options": [
+              {
+                "name": "牛肉芝士堡",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "果香鸡排堡",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "小皇堡",
+                "surcharge_fen": 190
+              },
+              {
+                "name": "香脆鳕鱼堡(番茄)",
+                "surcharge_fen": 190
+              },
+              {
+                "name": "王道香香鸡(6个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "王道椒香鸡腿(1个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "王道嫩香鸡块(5块)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "霸王鸡条(鲜辣)(6条)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "有点高冷的薯霸王薯条/香草味冰淇薯条/香草味冰…淋",
+                "surcharge_fen": 100
+              },
+              {
+                "name": "薯霸王(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "洋葱圈(8个)",
+                "surcharge_fen": 0
+              }
+            ]
+          },
+          {
+            "label": "B区选二",
+            "required_quantity": 2,
+            "options": [
+              {
+                "name": "可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "无糖可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "雪碧(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "脆皮坚果新地",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "颗颗莓莓新地",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "酷黑巧心派（1个）",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "西柚风味气泡饮(0糖0卡)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "冰国王浓浓美式(中杯)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "国王浓浓美式(中杯)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "冰国王浓浓拿铁(中杯)",
+                "surcharge_fen": 250
+              },
+              {
+                "name": "国王浓浓拿铁(中杯)",
+                "surcharge_fen": 250
+              }
+            ]
+          }
+        ],
+        "optional_add_ons": [
+          {
+            "name": "果木风味鸡腿堡",
+            "surcharge_fen": 1290
+          },
+          {
+            "name": "薯霸王(大)",
+            "surcharge_fen": 1200
+          },
+          {
+            "name": "KING暴风阿华田",
+            "surcharge_fen": 1150,
+            "availability": "sold_out"
+          }
+        ]
+      }
+    },
+    {
+      "name": "经典小食三件套",
+      "menu_categories": [
+        "炸鸡"
+      ],
+      "menu_price": {
+        "label": "¥22.9起",
+        "displayed_fen": 2290,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": {
+        "detail_status": "partial_groups",
+        "default_configuration": {
+          "detail_price_fen": 2290,
+          "items": [
+            {
+              "name": "霸王鸡条(鲜辣)(6条)",
+              "quantity": 1
+            },
+            {
+              "name": "薯霸王(中)",
+              "quantity": 1
+            },
+            {
+              "name": "可口可乐(中)",
+              "quantity": 1
+            }
+          ],
+          "drink_ice": "正常冰"
+        },
+        "choice_groups": [
+          {
+            "label": "选择小食",
+            "required_quantity": 1,
+            "options_status": "visible_group",
+            "options": [
+              {
+                "name": "霸王鸡条(鲜辣)(6条)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "王道椒香鸡腿(1个)",
+                "surcharge_fen": 0
+              }
+            ]
+          },
+          {
+            "label": "选择小食",
+            "required_quantity": 1,
+            "options_status": "collapsed_group",
+            "options": [
+              {
+                "name": "薯霸王(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "玩味双拼派(2个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "芝士牛肉酱粗薯条",
+                "surcharge_fen": 200
+              },
+              {
+                "name": "有点高冷的薯霸王薯条/香草味冰淇薯条/香草味冰…淋",
+                "surcharge_fen": 200
+              },
+              {
+                "name": "王道香香鸡(6个)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "孜然烧烤风味香骨鸡(3块)",
+                "surcharge_fen": 0
+              }
+            ]
+          },
+          {
+            "label": "选择饮料",
+            "required_quantity": 1,
+            "options_status": "collapsed_group",
+            "options": [
+              {
+                "name": "可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "无糖可口可乐(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "雪碧(中)",
+                "surcharge_fen": 0
+              },
+              {
+                "name": "蜂蜜味路易波士花草茶(热)",
+                "surcharge_fen": 200
+              },
+              {
+                "name": "豪门伯爵红茶(热)",
+                "surcharge_fen": 200
+              },
+              {
+                "name": "西柚风味气泡饮(0糖0卡)",
+                "surcharge_fen": 150
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "亲子双人餐六件套(送随机礼物)",
+      "menu_categories": [
+        "儿童套餐"
+      ],
+      "menu_price": {
+        "label": "¥52.9起",
+        "displayed_fen": 5290,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "牛肉堡营养餐五件套(不含礼物)",
+      "menu_categories": [
+        "儿童套餐"
+      ],
+      "menu_price": {
+        "label": "¥25.5起",
+        "displayed_fen": 2550,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "鸡排堡营养餐五件套(不含礼物)",
+      "menu_categories": [
+        "儿童套餐"
+      ],
+      "menu_price": {
+        "label": "¥24.5起",
+        "displayed_fen": 2450,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    },
+    {
+      "name": "鳕鱼堡营养餐五件套(不含礼物)",
+      "menu_categories": [
+        "儿童套餐"
+      ],
+      "menu_price": {
+        "label": "¥24.5起",
+        "displayed_fen": 2450,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "选规格",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "detail": null
+    }
+  ]
+}

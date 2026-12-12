@@ -1,0 +1,153 @@
+[
+  {
+    "name": "双层厚堡三件套",
+    "platform": "official",
+    "priceFen": 2190,
+    "sourceRow": 7,
+    "id": "official.double-stack",
+    "items": [
+      "fries-m",
+      "cola-m"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 300
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "随心配1+1超值套餐",
+    "platform": "official",
+    "priceFen": 1290,
+    "sourceRow": 35,
+    "id": "official.pick-1-1",
+    "requirements": {
+      "days": "工作日",
+      "excludes": [
+        "法定节假日",
+        "早餐时段"
+      ],
+      "source_use_text": "堂食供应",
+      "participating_stores_only": true
+    },
+    "disabled": true,
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cheeseburger",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fruity-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper-jr",
+            "extraFen": 190
+          },
+          {
+            "foodId": "cod-tomato",
+            "extraFen": 190
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 0
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "经典小食三件套",
+    "platform": "official",
+    "priceFen": 2290,
+    "sourceRow": 37,
+    "id": "official.snack-trio",
+    "items": [
+      "chicken-strips",
+      "fries-m",
+      "cola-m"
+    ]
+  }
+]
