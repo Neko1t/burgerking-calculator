@@ -1,0 +1,233 @@
+[
+  {
+    "skuId": "fruity-chicken",
+    "productId": "fruity-chicken",
+    "name": "果香鸡排堡"
+  },
+  {
+    "skuId": "crispy-chicken",
+    "productId": "crispy-chicken",
+    "name": "王道香香鸡(6个)"
+  },
+  {
+    "skuId": "cumin-chicken",
+    "productId": "cumin-chicken",
+    "name": "孜然烧烤风味香骨鸡(3块)"
+  },
+  {
+    "skuId": "pepper-drumstick",
+    "productId": "pepper-drumstick",
+    "name": "王道椒香鸡腿(1个)"
+  },
+  {
+    "skuId": "garlic-wings",
+    "productId": "garlic-wings",
+    "name": "蒜香酱酱脆鸡翅(2块)"
+  },
+  {
+    "skuId": "chicken-strips",
+    "productId": "chicken-strips",
+    "name": "霸王鸡条(鲜辣)(6条)"
+  },
+  {
+    "skuId": "beef-cheese-fries",
+    "productId": "beef-cheese-fries",
+    "name": "芝士牛肉酱粗薯条"
+  },
+  {
+    "skuId": "fries-ice-cream",
+    "productId": "fries-ice-cream",
+    "name": "有点高冷的薯霸王薯条/香草味冰淇淋"
+  },
+  {
+    "skuId": "fries-s",
+    "productId": "fries",
+    "name": "薯霸王(小)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "fries-m",
+    "productId": "fries",
+    "name": "薯霸王(中)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "fries-l",
+    "productId": "fries",
+    "name": "薯霸王(大)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "cola-s",
+    "productId": "cola",
+    "name": "可口可乐(小)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "cola-m",
+    "productId": "cola",
+    "name": "可口可乐(中)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "cola-l",
+    "productId": "cola",
+    "name": "可口可乐(大)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "cola-zero-s",
+    "productId": "cola-zero",
+    "name": "无糖可口可乐(小)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "cola-zero-m",
+    "productId": "cola-zero",
+    "name": "无糖可口可乐(中)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "cola-zero-l",
+    "productId": "cola-zero",
+    "name": "无糖可口可乐(大)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "sprite-s",
+    "productId": "sprite",
+    "name": "雪碧(小)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "sprite-m",
+    "productId": "sprite",
+    "name": "雪碧(中)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "sprite-l",
+    "productId": "sprite",
+    "name": "雪碧(大)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "soy",
+    "productId": "soy",
+    "name": "臻选豆浆(热)"
+  },
+  {
+    "skuId": "double-chicken-fruity",
+    "productId": "double-chicken",
+    "name": "双层厚鸡堡(果香)"
+  },
+  {
+    "skuId": "double-cheeseburger",
+    "productId": "double-cheeseburger",
+    "name": "双层牛肉芝士堡"
+  },
+  {
+    "skuId": "cheeseburger",
+    "productId": "cheeseburger",
+    "name": "牛肉芝士堡"
+  },
+  {
+    "skuId": "whopper-jr",
+    "productId": "whopper-jr",
+    "name": "小皇堡"
+  },
+  {
+    "skuId": "cod-tomato",
+    "productId": "cod-tomato",
+    "name": "香脆鳕鱼堡(番茄)"
+  },
+  {
+    "skuId": "chicken-nuggets",
+    "productId": "chicken-nuggets",
+    "name": "王道嫩香鸡块(5块)"
+  },
+  {
+    "skuId": "onion-rings-8",
+    "productId": "onion-rings",
+    "name": "洋葱圈(8个)"
+  },
+  {
+    "skuId": "nut-sundae",
+    "productId": "nut-sundae",
+    "name": "脆皮坚果新地"
+  },
+  {
+    "skuId": "berry-sundae",
+    "productId": "berry-sundae",
+    "name": "颗颗莓莓新地"
+  },
+  {
+    "skuId": "chocolate-pie",
+    "productId": "chocolate-pie",
+    "name": "酷黑巧心派（1个）"
+  },
+  {
+    "skuId": "grapefruit-soda",
+    "productId": "grapefruit-soda",
+    "name": "西柚风味气泡饮(0糖0卡)"
+  },
+  {
+    "skuId": "iced-americano-m",
+    "productId": "iced-americano",
+    "name": "冰国王浓浓美式(中杯)"
+  },
+  {
+    "skuId": "americano-m",
+    "productId": "americano",
+    "name": "国王浓浓美式(中杯)"
+  },
+  {
+    "skuId": "iced-latte-m",
+    "productId": "iced-latte",
+    "name": "冰国王浓浓拿铁(中杯)"
+  },
+  {
+    "skuId": "latte-m",
+    "productId": "latte",
+    "name": "国王浓浓拿铁(中杯)"
+  },
+  {
+    "skuId": "pie-duo",
+    "productId": "pie-duo",
+    "name": "玩味双拼派(2个)"
+  },
+  {
+    "skuId": "rooibos",
+    "productId": "rooibos",
+    "name": "蜂蜜味路易波士花草茶(热)"
+  },
+  {
+    "skuId": "earl-grey",
+    "productId": "earl-grey",
+    "name": "豪门伯爵红茶(热)"
+  }
+]

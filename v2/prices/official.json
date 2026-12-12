@@ -1,0 +1,128 @@
+[
+  {
+    "skuId": "fruity-chicken",
+    "soloFen": 1800,
+    "basis": "fixed",
+    "sourceRow": 11
+  },
+  {
+    "skuId": "crispy-chicken",
+    "soloFen": 1300,
+    "basis": "fixed",
+    "sourceRow": 14
+  },
+  {
+    "skuId": "cumin-chicken",
+    "soloFen": 1200,
+    "basis": "fixed",
+    "sourceRow": 15
+  },
+  {
+    "skuId": "pepper-drumstick",
+    "soloFen": 1400,
+    "basis": "fixed",
+    "sourceRow": 16
+  },
+  {
+    "skuId": "garlic-wings",
+    "soloFen": 1500,
+    "basis": "fixed",
+    "sourceRow": 17
+  },
+  {
+    "skuId": "chicken-strips",
+    "soloFen": 1500,
+    "basis": "fixed",
+    "sourceRow": 18
+  },
+  {
+    "skuId": "beef-cheese-fries",
+    "soloFen": 1500,
+    "basis": "fixed",
+    "sourceRow": 20
+  },
+  {
+    "skuId": "fries-ice-cream",
+    "soloFen": 1500,
+    "basis": "fixed",
+    "sourceRow": 21
+  },
+  {
+    "skuId": "fries-s",
+    "soloFen": 1000,
+    "basis": "variant",
+    "sourceRow": 22
+  },
+  {
+    "skuId": "fries-m",
+    "soloFen": 1300,
+    "basis": "variant",
+    "sourceRow": 22
+  },
+  {
+    "skuId": "fries-l",
+    "soloFen": 1500,
+    "basis": "variant",
+    "sourceRow": 22
+  },
+  {
+    "skuId": "cola-s",
+    "soloFen": 900,
+    "basis": "variant",
+    "sourceRow": 37
+  },
+  {
+    "skuId": "cola-m",
+    "soloFen": 1000,
+    "basis": "variant",
+    "sourceRow": 37
+  },
+  {
+    "skuId": "cola-l",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 37
+  },
+  {
+    "skuId": "cola-zero-s",
+    "soloFen": 900,
+    "basis": "variant",
+    "sourceRow": 38
+  },
+  {
+    "skuId": "cola-zero-m",
+    "soloFen": 1000,
+    "basis": "variant",
+    "sourceRow": 38
+  },
+  {
+    "skuId": "cola-zero-l",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 38
+  },
+  {
+    "skuId": "sprite-s",
+    "soloFen": 900,
+    "basis": "variant",
+    "sourceRow": 39
+  },
+  {
+    "skuId": "sprite-m",
+    "soloFen": 1000,
+    "basis": "variant",
+    "sourceRow": 39
+  },
+  {
+    "skuId": "sprite-l",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 39
+  },
+  {
+    "skuId": "soy",
+    "soloFen": 900,
+    "basis": "fixed",
+    "sourceRow": 42
+  }
+]

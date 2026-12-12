@@ -1,0 +1,392 @@
+[
+  {
+    "sourceRow": 1,
+    "name": "黑松露牛肝菌风味小皇堡四件套",
+    "priceLabel": "¥29.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 2,
+    "name": "黑松露牛肝菌风味大皇堡三件套",
+    "priceLabel": "¥39.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 3,
+    "name": "明星周边联名餐大皇堡新品四件套",
+    "priceLabel": "¥45.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 4,
+    "name": "玩味随心搭",
+    "priceLabel": "¥13.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 5,
+    "name": "有牛有鸡双人餐六件套",
+    "priceLabel": "¥58.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 6,
+    "name": "吃堡喝足四件套",
+    "priceLabel": "¥29.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 7,
+    "name": "双层厚堡三件套",
+    "priceLabel": "¥21.9起",
+    "availability": "listed",
+    "issues": [
+      "sampled_only"
+    ],
+    "offerId": "official.double-stack"
+  },
+  {
+    "sourceRow": 8,
+    "name": "国王卡双层厚鸡堡三件套开卡赠鸡腿",
+    "priceLabel": "¥48¥21.9起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 9,
+    "name": "脆辣皇金鸡腿堡三件套",
+    "priceLabel": "¥33.5起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 10,
+    "name": "国王卡精选鸡腿堡四件套",
+    "priceLabel": "¥55¥28.9起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 11,
+    "name": "国王卡大皇堡三件套",
+    "priceLabel": "¥41¥29.9起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 12,
+    "name": "国王卡大嘴安格斯三件套",
+    "priceLabel": "¥58¥40起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 13,
+    "name": "层层揭秘联名套餐",
+    "priceLabel": "¥36.9起",
+    "availability": "sold_out",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 14,
+    "name": "【堡已就位】联动套餐四件套",
+    "priceLabel": "¥30.9起",
+    "availability": "sold_out",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 15,
+    "name": "王牌炸鸡盒(4拼)",
+    "priceLabel": "¥29.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 16,
+    "name": "王牌炸鸡桶(5拼)",
+    "priceLabel": "¥39.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 17,
+    "name": "酱酱脆鸡翅八翅鸡盒",
+    "priceLabel": "¥41.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 18,
+    "name": "王牌炸鸡桶(10拼)",
+    "priceLabel": "¥69.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 19,
+    "name": "欢聚桶三人餐10件套",
+    "priceLabel": "¥69.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 20,
+    "name": "国王卡大皇堡四件套",
+    "priceLabel": "¥61¥38起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 21,
+    "name": "国王卡经典安格斯四件套",
+    "priceLabel": "¥69¥43.5起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 22,
+    "name": "国王卡大嘴安格斯四件套",
+    "priceLabel": "¥77¥48起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 23,
+    "name": "国王卡黑松露牛肝菌风味大皇堡三件菌风味大皇堡三…套",
+    "priceLabel": "¥39.9¥33.9起",
+    "availability": "listed",
+    "issues": [
+      "truncated_name",
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 24,
+    "name": "国王卡经典安格斯三件套",
+    "priceLabel": "¥50¥35.4起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 25,
+    "name": "国王卡7层大皇堡+7个鸡腿",
+    "priceLabel": "¥182¥127起",
+    "availability": "listed",
+    "issues": [
+      "king_card",
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 26,
+    "name": "大皇堡三件套",
+    "priceLabel": "¥41起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 27,
+    "name": "算你行7层大皇堡两件套",
+    "priceLabel": "¥89.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 28,
+    "name": "小皇堡三件套",
+    "priceLabel": "¥28起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 29,
+    "name": "牛肉芝士堡三件套",
+    "priceLabel": "¥25起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 30,
+    "name": "经典安格斯三件套",
+    "priceLabel": "¥50起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 31,
+    "name": "大嘴安格斯三件套",
+    "priceLabel": "¥58起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 32,
+    "name": "果木风味鸡腿堡三件套",
+    "priceLabel": "¥34.5起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 33,
+    "name": "果香鸡排堡三件套",
+    "priceLabel": "¥29起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 34,
+    "name": "香脆鳕鱼堡(番茄)三件套",
+    "priceLabel": "¥34起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 35,
+    "name": "随心配1+1超值套餐",
+    "priceLabel": "¥12.9起",
+    "availability": "listed",
+    "issues": [
+      "truncated_option",
+      "add_ons_excluded",
+      "usage_conditions"
+    ],
+    "offerId": "official.pick-1-1"
+  },
+  {
+    "sourceRow": 36,
+    "name": "随心配2+2超值套餐",
+    "priceLabel": "¥25.8起",
+    "availability": "listed",
+    "issues": [
+      "no_confirmed_base",
+      "repeat_unknown",
+      "truncated_option",
+      "add_ons_excluded",
+      "usage_conditions"
+    ]
+  },
+  {
+    "sourceRow": 37,
+    "name": "经典小食三件套",
+    "priceLabel": "¥22.9起",
+    "availability": "listed",
+    "issues": [
+      "truncated_option",
+      "default_only"
+    ],
+    "offerId": "official.snack-trio"
+  },
+  {
+    "sourceRow": 38,
+    "name": "亲子双人餐六件套(送随机礼物)",
+    "priceLabel": "¥52.9起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 39,
+    "name": "牛肉堡营养餐五件套(不含礼物)",
+    "priceLabel": "¥25.5起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 40,
+    "name": "鸡排堡营养餐五件套(不含礼物)",
+    "priceLabel": "¥24.5起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  },
+  {
+    "sourceRow": 41,
+    "name": "鳕鱼堡营养餐五件套(不含礼物)",
+    "priceLabel": "¥24.5起",
+    "availability": "listed",
+    "issues": [
+      "no_detail"
+    ]
+  }
+]
