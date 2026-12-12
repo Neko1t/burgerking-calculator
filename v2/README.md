@@ -1,52 +1,53 @@
-# 汉堡王公开菜单 v2
+# 汉堡王公开菜单 V2
 
-首版来自 2026 年 12 月 10 日汉堡王+「自助点餐 · 到店取餐」成都高新创合中心的历史菜单。价格为人民币整数分。仅记录当时读到的报价与选项，未核实今天的库存、活动资格或下单结算。
+当前版本 `2026-12-12-chengdu-yidu` 来自 2026 年 12 月 12 日微信小程序「汉堡王+ → 自助点餐 → 到店取餐」成都驿都天街门店。所有金额均以人民币整数分表示。此处保存点餐页的报价和规则，未做结算或实时库存核验。其他门店和时段单独留档。
 
-## 如何维护
+## 六份运行文件
 
-本目录可以单独交给求解器。手工编辑 JSON，按一次完整的菜单更新做 Git 提交，以提交号标识数据版本。只读取 v2 的六份运行文件，旧版 `data/` 不参与计算。每份表的顶层均为数组，清单为对象。
+| 文件 | 内容 |
+| --- | --- |
+| [manifest.json](manifest.json) | 数据集编号、日期、时区、门店和渠道 |
+| [catalog/products.json](catalog/products.json) | 65 个商品，分属 22 个商品组，记录品类和提示属性 |
+| [catalog/skus.json](catalog/skus.json) | 87 个具体规格，记录商品归属、可比分量和双份装关系 |
+| [prices/official.json](prices/official.json) | 80 条普通单买报价，其中 14 条另有需确认资格的用卡报价 |
+| [offers/official.json](offers/official.json) | 44 张套餐卡，含 30 张默认启用的普通套餐、11 张国王卡套餐、3 张周末随心搭 |
+| [offers/meituan.json](offers/meituan.json) | 保留美团团购入口，暂无核验记录 |
 
-| 文件 | 用途 |
-|---|---|
-| [manifest.json](manifest.json) | 版本、采集日期、门店、渠道、时区及金额单位 |
-| [catalog/products.json](catalog/products.json) | 商品名称、品类、替换组和可选提示属性 |
-| [catalog/skus.json](catalog/skus.json) | 每份具体实物的名称、所属商品及已知分量 |
-| [prices/official.json](prices/official.json) | 官方单点参考价和单买资格 |
-| [offers/official.json](offers/official.json) | 可求解的官方套餐及其适用条件 |
-| [offers/meituan.json](offers/meituan.json) | 美团团购套餐，尚无核实记录，当前为空数组 |
+运行时只加载这些文件。独立维护此目录，以 Git 提交号区分更新。旧版 `data/` 和[成都高新创合中心首版归档](../archive/2026-12-10-chengdu-gaoxin-chuanghe/README.md)不参与本期求解。
 
-1. **新增商品**。分配稳定的 `productId` 和 `skuId`，名称改动沿用原编号。所有规格必须关联一个商品，所有商品必须有 `category` 和 `groupId`。只在同一组内自动换品。大皇堡和小皇堡是不同商品，薯霸王小中大是一个商品的三个规格。分组是项目维护者的判断。
-2. **登记实物**。规格名称保留件数、口味和杯型，不能从价格推算大小。已知同组可比分量可填 `portion.unit`、`amount`，或填由小到大连续递增的 `rank`。首批只有三款汽水和薯霸王标了小、中、大三级。不同鸡类小食的件数不能直接当作相等的重量。
-3. **调整单点价格**。仅改 `prices/official.json`。每个 `skuId` 至多一条正整数 `soloFen`，`basis` 取明确固定价 `fixed` 或已核规格价 `variant`。只供估值时可填 `canBuySolo: false`。缺少确切报价时不写该行。禁止用起价、对比价或套餐加购价补单点价。
-4. **调整套餐**。在对应渠道文件内维护全局唯一 `id`、`name`、`platform`、基础价 `priceFen` 和内容。固定商品 `items` 列出 SKU 编号，重复出现表示多件。自选组 `groups` 填必选数量 `choose`、选项 `options`，每项使用 SKU 编号 `foodId` 和加价 `extraFen`。只有已核实允许重复才写 `allowRepeat: true`。每个组的选项按独立规则计价，互斥组合不能擅自做笛卡尔积。
-5. **记录限制**。整个套餐限购用 `limit`，优惠次数有限但原价可续购用 `discount: { priceFen, limit }`，两者互斥。首批快照未记录限购次数，缺省时求解器按可重复购买计算，真实上限仍待确认。时段、排除日、堂食和门店说明放入 `requirements` 并设 `disabled: true`，由使用者确认后选用。仅设置 `disabled: true` 可停用普通套餐。不要把私人优惠或用户筛选结果写入公共库。
+## 商品与单点价
 
-饮品的 `attributes.sugar` 与 `temperature` 只用于提示。无糖、0 糖、冰和热按商品名标记。普通可口可乐和雪碧按常规款人工标注为 `regular`，没有配料表核验。未标冰的咖啡不推断冷热。规格属性可逐字段覆盖商品属性，无糖与含糖款要使用不同商品号。
+- 商品按 `category → groupId → productId → skuId` 组织。名称变化沿用原编号。只允许在同一商品组内自动换品。大皇堡、双层大皇堡、三层大皇堡各自独立，薯霸王小中大同属一个商品。普通可乐、无糖可乐分属同组不同商品。分组由项目维护。
+- `portion.rank` 区分大小档位，`portion.unit` 和 `amount` 只用于同单位的实物比较。鸡块按块、洋葱圈按个，互相不能换算。没有用售价、层数推断汉堡重量。温度和糖分只用于提示，普通可乐、雪碧的 `regular` 为项目标注，未做配料表核验。
+- 每个已核价规格在单点价表中只出现一次。`soloFen` 取普通整份价，固定价签用 `basis: "fixed"`，其余用 `"variant"`。只作估值时可设 `canBuySolo: false`。套餐里的 7 个未同名单点规格保留原名和独立编号，不填价格行，不可作为有价需求。未将无糖可乐(小)与无糖可口可乐(小)直接合并。
+- `cardPriceFen` 是额外的用卡报价。读入后以 `card:<skuId>` 表示，默认关闭。确认一款不会放开其他杯型，也不会改变参考单价。
+- 10 款双份装单独登记。整包可以作为目标规格购买，也能通过 `pairOf` 生成一笔 `pack:<skuId>` 购买，按整包价满足两份相同需求。玩味双拼派 4 个按两份 2 个装处理。10 块鸡块保留为一份独立规格。双份装与单份分组，防止半份被当成整包。
 
-## 本期覆盖与待核实项
+## 套餐与选配
 
-首版登记 43 个商品、14 个商品组和 39 个实际出现的规格。42 张单点商品卡之外还出现了套餐独有的双层牛肉芝士堡。只有列表卡、没有明确实物信息时先保留商品，不虚构规格。单点有 9 个固定价和 12 个已核规格价。其余 18 个已登记规格无单点价，其中 3 个只在经典小食折叠选项中可见。
+- 全局唯一的 `id` 用于筛选。普通套餐以 `priceFen` 为起始搭配价。`items` 为固定食品，重复编号保留份数。自选组按页面顺序分别保留，`choose` 指要选几份，每个 `foodId` 取对应组选项的 `extraFen`，每选一份收一次加价。标明选量时按明示数量，其余按完整已选清单判断。过滤五条礼物和周边，不把开卡赠品计入食品。
+- 可重复的组选 `allowRepeat: true`。选项 `maxQuantity` 是每份套餐、每组内允许求解器选取的最大份数。已试配的按观察到的重复数量开放，其他项暂按一次。例如欢聚桶可选 3 份果香鸡排堡、4 份中薯和 3 杯中可乐。这一保守范围可能漏掉其他实际可选搭配。
+- 用 `limit` 表示整份套餐限购，用 `discount: { priceFen, limit }` 表示优惠次数用完仍可原价购买，二者互斥。当前没有已核实的整单限购次数，未设置时按可重复购买处理。每个报价独立，尚未建模跨券共享额度。
+- 国王卡的 10 个用卡公式可在复核表核对。周末双人分享餐只有实测 11450 分，未拆分折扣。11 张卡均带 `requirements` 和 `disabled: true`。由调用方根据用户确认选择启用，不自动判断持卡状态、时段或门店。
+- 随心搭的 `activity.options` 保留每档 32 条活动单项价，`payPercent` 为应付百分比。5 件档折前 7100 分的实测金额为 4610 分，通用舍入规则尚未核实，`rounding` 保留为空。只把 `quotes` 中 5 组完整报价编译为可选搭配。可按父活动编号或单条报价编号确认。未用低价搭配的价格计算任选组合。周五至周日正餐、参与门店及节假日条件由用户判断。
+- 读取后共有 70 项额外购买选择。41 张常规计价套餐、5 组周末实测、10 个双份装和 14 个咖啡卡价。默认启用其中 40 项，另有 80 个普通单点。使用 `solve` 按组选配，避免一次性枚举全店笛卡尔积。
 
-| 套餐 | 录入边界 |
-|---|---|
-| 双层厚堡三件套 | 21.90 元果香鸡堡配置，换双层牛肉芝士堡加 3 元，固定中薯和中可乐 |
-| 经典小食三件套 | 22.90 元，仅鸡条、中薯、中可乐默认搭配。折叠组未采全 |
-| 随心配 1+1 | 工作日、排除法定节假日和早餐、参与门店、堂食。默认关闭。确认后 A 区 10 选 1、B 区 11 选 1，按 12.90 元和各项加价推导 110 种组合。没有逐一结算 |
-| 随心配 2+2 | 暂不参与。25.80 元为列表起价，默认结算和重复规则均待核实 |
+## 来源与复核
 
-所有 `sourceRow` 从 1 开始，指向对应证据文件的 `items[sourceRow - 1]`。原始名称、菜单分类、双价签、售罄、截断、加购及未展开选项均保留在证据里。复核表的 `priceLabel` 只做对照，不能直接计价。
+[菜单列表](evidence/listing.json)保留 14 个分类和 104 次展示。复核表的 `sourceRow` 从 1 开始，对应证据文件的 `items[sourceRow - 1]`。行号和本轮 S、C 编号不作为跨版本主键。
 
-- [单点复核表](review/singles.json) 对应 [42 张原始卡](evidence/singles.json)。`pricedSkuIds` 为已定价规格。未核实的 23 张起价标记 `starting_price`，另 6 张咖啡双价签标记 `dual_price`。
-- [套餐复核表](review/combos.json) 对应 [41 张原始卡](evidence/combos.json)。只有含 `offerId` 的记录已进入套餐表。37 张缺明细，含 10 张国王卡及 2 张售罄。另有 1 张随心配 2+2 暂缓。每张卡可以有多个问题。
+- [单点复核表](review/singles.json)对应[单点证据](evidence/singles.json)。每个规格都可追溯到页面价签或实际选中后的底部金额。
+- [套餐复核表](review/combos.json)对应[套餐证据](evidence/combos.json)。保留原组号、固定份数、选择组索引、条件、无单点价的食品和不计价的赠品。`repeat_sampled` 表示仅已观察到的选项允许重复，`observed_quotes_only` 表示只按实测整组报价购买。
 
-| 复核代码 | 含义 |
-|---|---|
-| `no_detail`、`king_card` | 需补套餐内容、实价或会员资格 |
-| `truncated_name`、`truncated_option` | 名称被界面截断，不能据此匹配完整商品 |
-| `no_confirmed_base`、`repeat_unknown` | 默认配置价格或重复选择规则未核实 |
-| `usage_conditions`、`add_ons_excluded` | 有使用条件，或暂不计算可选加购 |
-| `sampled_only`、`default_only` | 仅开放采样配置或默认搭配 |
+## 校验与回滚
 
-## 校验
+从相邻的 BurgerKing 项目根目录执行。日常编辑先运行第一条。后面三条用于对照这版冻结快照和回放订单，人工更新后应同步新的证据与预期。
 
-在相邻的 BurgerKing 项目根目录运行 `node tools/menu-v2/read.js ../burgerking-calculator-data/v2` 校验运行表。首版还可运行 `node tools/menu-v2/export.js --check ../burgerking-calculator-data/v2` 逐文件对照快照，以及 `node tools/test-menu-v2.js ../burgerking-calculator-data/v2` 回放订单。后续人工更新使用运行表校验，首版对照只针对历史版本。
+```powershell
+node tools/menu-v2/read.js ../burgerking-calculator-data/v2
+node tools/menu-v2/yidu.js --check ../burgerking-calculator-data/v2
+node tools/test-menu-v2.js ../burgerking-calculator-data/v2
+node tools/menu-v2/audit.js ../burgerking-calculator-data/v2
+```
+
+归档首版使用 `../burgerking-calculator-data/archive/2026-12-10-chengdu-gaoxin-chuanghe` 作为目录。回放旧门店时直接改读取路径。正式更新应一并提交商品、价格、套餐和证据，避免混用两家门店。保留私人套餐、个人价格和个人筛选在本地。
