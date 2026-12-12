@@ -1,0 +1,4514 @@
+[
+  {
+    "ref": "M01",
+    "sourceRow": 1,
+    "name": "【新品一次吃个遍】黑松露牛肝菌风味大皇堡四件套",
+    "offerId": "meituan.huaxi.truffle-whopper-four",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "黑松露牛肝菌风味大皇堡",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "truffle-whopper"
+      },
+      {
+        "name": "芝士牛肉酱粗薯条",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "beef-cheese-fries"
+      },
+      {
+        "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "pie-duo"
+      },
+      {
+        "name": "可口可乐(中)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "cola-m"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M02",
+    "sourceRow": 2,
+    "name": "【双人餐】随心选7件套（含新品黑松露牛肝菌风味小皇堡）",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [
+      "果木香鸡腿堡",
+      "双层鳕鱼堡"
+    ],
+    "fixed": [
+      {
+        "name": "可口可乐(小)",
+        "line": 25,
+        "quantity": 2,
+        "skuId": "cola-s"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选2",
+        "choose": 2,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "黑松露牛肝菌风味小皇堡",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "truffle-whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(麻辣)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果木香鸡腿堡",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": 300,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层鳕鱼堡",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 200,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "洋葱圈(5个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "D区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(中)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "pie-duo",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M03",
+    "sourceRow": 3,
+    "name": "【大饭量首选】明星大小皇堡",
+    "offerId": "meituan.huaxi.whopper-duo",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "西柚风味气泡饮"
+    ],
+    "fixed": [
+      {
+        "name": "大皇堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "whopper"
+      },
+      {
+        "name": "小皇堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "whopper-jr"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "雪碧(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "可口可乐(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "西柚风味气泡饮",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "北海道风味华夫筒",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "waffle-cone",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M04",
+    "sourceRow": 4,
+    "name": "【整切鸡排】吃堡喝足四件套",
+    "offerId": "meituan.huaxi.feast-four",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "双层鳕鱼堡",
+      "霸王鸡条",
+      "王道嫩香鸡腿",
+      "酷黑巧心派",
+      "蒜香酱酱脆鸡翅",
+      "王道香香鸡",
+      "西柚风味气泡饮"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "双层厚鸡堡（果香）",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡（麻辣）",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "脆辣皇金鸡腿堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "spicy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果木风味鸡腿堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "wood-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": 300,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层鳕鱼堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 200,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 50,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡腿",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "脆皮坚果新地",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "nut-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "蒜香酱酱脆鸡翅",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 100,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(中)",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(大)",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "fries-l",
+            "surchargeFen": 200,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡",
+            "line": 26,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈（8个）",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "红薯条",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "D区",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(中)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐（中）",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "cola-zero-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧（中）",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "西柚风味气泡饮",
+            "line": 27,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 150,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖柠檬风味红茶",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "zero-lemon-tea",
+            "surchargeFen": 250,
+            "maxQuantity": null
+          },
+          {
+            "name": "豪门伯爵红茶(热)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "earl-grey",
+            "surchargeFen": 200,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M05",
+    "sourceRow": 5,
+    "name": "【美味嗨吃】海陆空随心搭6+2（可复选）",
+    "offerId": "meituan.huaxi.pick-six-two",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "霸王鸡条",
+      "王道香香鸡",
+      "王道嫩香鸡块",
+      "香骨鸡"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选6",
+        "choose": 6,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "双层芝士牛堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": 300,
+            "maxQuantity": null
+          },
+          {
+            "name": "小皇堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡（麻辣）",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果香鸡排堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fruity-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层鳕鱼堡(番茄)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-cod-tomato",
+            "surchargeFen": 200,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香骨鸡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王（中）",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈（8个）",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选2",
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧（小）",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M06",
+    "sourceRow": 6,
+    "name": "【整切鸡排】双层厚堡三件套",
+    "offerId": "meituan.huaxi.double-stack",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "双层鳕鱼堡",
+      "王道香香鸡"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "双层厚鸡堡（果香）",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡（麻辣）",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": 300,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层鳕鱼堡",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": 200,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(中)",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡",
+            "line": 26,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈（8个）",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "炽热红薯条",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(中)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐（中）",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "cola-zero-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧（中）",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M07",
+    "sourceRow": 7,
+    "name": "【世界金选】大嘴安格斯2件套",
+    "offerId": "meituan.huaxi.big-mouth-pair",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "颗颗草莓新地"
+    ],
+    "fixed": [
+      {
+        "name": "大嘴安格斯",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "big-mouth-angus"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "脆皮坚果新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "nut-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗草莓新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式（中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M08",
+    "sourceRow": 8,
+    "name": "【特惠吃堡】双层牛肉芝士堡5件套单人餐",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "双层芝士牛堡",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "double-cheeseburger"
+      },
+      {
+        "name": "王道椒香鸡腿(1个)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "pepper-drumstick"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "北海道风味华夫筒",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "waffle-cone",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(小)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "红薯条",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M09",
+    "sourceRow": 9,
+    "name": "【皇堡盛宴】3层皇堡随心搭1+2+3（可选新品皇堡）",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [
+      "麻辣鸡排堡",
+      "甄选豆浆(0糖添加)",
+      "鸡块4个(酸甜酱)"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "三层大皇堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "triple-whopper",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "大嘴安格斯",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "big-mouth-angus",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "黑松露牛肝菌风味大皇堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "truffle-whopper",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选2",
+        "choose": 2,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "小皇堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆鳕鱼堡(番茄)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cod-tomato",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "牛肉芝士堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果香鸡排堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fruity-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "麻辣鸡排堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区选3",
+        "choose": 3,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "臻选豆浆(热)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "soy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(0糖添加)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "可口可乐(中)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(中)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "cola-zero-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(中)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "北海道风味华夫筒",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "waffle-cone",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(小)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "鸡块4个(酸甜酱)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M10",
+    "sourceRow": 10,
+    "name": "【今天薯条换个吃法】华夫筒薯条组合",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "北海道华夫筒"
+    ],
+    "fixed": [
+      {
+        "name": "北海道华夫筒",
+        "line": 21,
+        "quantity": 1,
+        "skuId": null
+      },
+      {
+        "name": "薯霸王(小)",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "fries-s"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M11",
+    "sourceRow": 11,
+    "name": "【双人餐】欢乐随心搭2+2+2（可选新品皇堡）",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "脆辣皇金鸡腿堡",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "spicy-chicken"
+      },
+      {
+        "name": "王道嫩香鸡块(5块)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "chicken-nuggets"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "黑松露牛肝菌风味小皇堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "truffle-whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果木风味鸡腿堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "wood-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(小)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "pie-duo",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": null,
+        "choose": 2,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M12",
+    "sourceRow": 12,
+    "name": "【回头客超10万】三层牛肉芝士汉堡4件套",
+    "offerId": "meituan.huaxi.triple-cheese-four",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "三层牛肉芝士堡",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "triple-cheeseburger"
+      },
+      {
+        "name": "可口可乐(中)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "cola-m"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(小)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M13",
+    "sourceRow": 13,
+    "name": "【可选酱酱脆鸡翅】招牌五拼小食桶",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "9选5",
+        "choose": 5,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "蒜香酱酱脆鸡翅(2块)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "garlic-wings",
+            "surchargeFen": null,
+            "maxQuantity": 1
+          },
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(中)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(8个)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "红薯条",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M14",
+    "sourceRow": 14,
+    "name": "【单份仅4.6元】小食3选1",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "multi_use"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M15",
+    "sourceRow": 15,
+    "name": "【切半大皇堡】大皇堡果香7件套双人餐",
+    "offerId": "meituan.huaxi.whopper-chicken-seven",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "麻辣脆鸡堡"
+    ],
+    "fixed": [
+      {
+        "name": "大皇堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "whopper"
+      },
+      {
+        "name": "薯霸王(小)",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "fries-s"
+      },
+      {
+        "name": "霸王鸡条(鲜辣)(6条)",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "chicken-strips"
+      },
+      {
+        "name": "可口可乐(小)",
+        "line": 23,
+        "quantity": 2,
+        "skuId": "cola-s"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "果香鸡排堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fruity-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "麻辣脆鸡堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M16",
+    "sourceRow": 16,
+    "name": "【随心搭】5+2畅选国王桶",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "limit_mentions_unlisted_option"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选5",
+        "choose": 5,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "小皇堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": 1
+          },
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "牛肉芝士堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": 1
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选2",
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M17",
+    "sourceRow": 17,
+    "name": "【神券半价】全牛堡嗨吃三人餐10件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "大皇堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "whopper"
+      },
+      {
+        "name": "小皇堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "whopper-jr"
+      },
+      {
+        "name": "牛肉芝士堡",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "cheeseburger"
+      },
+      {
+        "name": "薯霸王(小)",
+        "line": 23,
+        "quantity": 2,
+        "skuId": "fries-s"
+      },
+      {
+        "name": "可口可乐(小)",
+        "line": 23,
+        "quantity": 3,
+        "skuId": "cola-s"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "洋葱圈(8个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "红薯条",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M18",
+    "sourceRow": 18,
+    "name": "【王炸夜宵】招牌五拼小食国王桶",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "9选5",
+        "choose": 5,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "蒜香酱酱脆鸡翅(2块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "garlic-wings",
+            "surchargeFen": null,
+            "maxQuantity": 1
+          },
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(中)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(8个)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "红薯条",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "sweet-potato-fries",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M19",
+    "sourceRow": 19,
+    "name": "【经典王牌】全明星招牌大皇堡4件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [
+      "脆皮果新地"
+    ],
+    "fixed": [
+      {
+        "name": "大皇堡",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "whopper"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "脆皮果新地",
+            "line": 20,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(中)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(8个)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "onion-rings-8",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "雪碧(中)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(中)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "cola-zero-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M20",
+    "sourceRow": 20,
+    "name": "【双倍快乐】芝士牛肉酱粗薯条+薯霸王（中）",
+    "offerId": "meituan.huaxi.fries-duo",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "芝士牛肉酱粗薯条",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "beef-cheese-fries"
+      },
+      {
+        "name": "薯霸王（中）",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "fries-m"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M21",
+    "sourceRow": 21,
+    "name": "【周末大放价】薯霸王（中）买一送一",
+    "offerId": "meituan.huaxi.fries-m-pair",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "薯霸王(中)",
+        "line": 23,
+        "quantity": 2,
+        "skuId": "fries-m"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M22",
+    "sourceRow": 22,
+    "name": "【限时半价】玩味双拼派",
+    "offerId": "meituan.huaxi.pie-duo",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "pie-duo"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M23",
+    "sourceRow": 23,
+    "name": "【有鸡有牛】吃堡喝足随心搭4+2",
+    "offerId": "meituan.huaxi.pick-four-two",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "选4",
+        "choose": 4,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "果木风味鸡腿堡",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "wood-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(麻辣)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(小)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "可口可乐(小)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M24",
+    "sourceRow": 24,
+    "name": "【王炸夜宵】小食4件套随心搭",
+    "offerId": "meituan.huaxi.night-pick-two-two",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选2",
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道椒香鸡腿(1个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "pepper-drumstick",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(小)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选2",
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "脆皮坚果新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "nut-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M25",
+    "sourceRow": 25,
+    "name": "【周末大放价】北海道风味华夫筒买一送一",
+    "offerId": "meituan.huaxi.cone-pair",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "北海道风味华夫筒",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "waffle-cone"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M26",
+    "sourceRow": 26,
+    "name": "【早餐】牛肉蛋麦芬3件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count",
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "牛肉蛋麦芬",
+      "香脆薯饼(2块)",
+      "香脆油条",
+      "国王浓浓美式(小/热)",
+      "甄选豆浆(小/热)"
+    ],
+    "fixed": [
+      {
+        "name": "牛肉蛋麦芬",
+        "line": 23,
+        "quantity": 1,
+        "skuId": null
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆油条",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "国王浓浓美式(小/热)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(小/热)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M27",
+    "sourceRow": 27,
+    "name": "【周末大放价】安格斯双层芝牛6件套",
+    "offerId": "meituan.huaxi.angus-cheese-six",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "经典安格斯",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "classic-angus"
+      },
+      {
+        "name": "双层芝士牛堡",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "double-cheeseburger"
+      },
+      {
+        "name": "王道嫩香鸡块(5块)",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "chicken-nuggets"
+      },
+      {
+        "name": "霸王鸡条(鲜辣)(6条)",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "chicken-strips"
+      },
+      {
+        "name": "可口可乐(小)",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "cola-s"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M28",
+    "sourceRow": 28,
+    "name": "【欢聚/亲子】随心搭9件套三人餐",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [
+      "脆辣黄金鸡腿堡"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "大皇堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "whopper",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆鳕鱼堡(番茄)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "cod-tomato",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层牛肉芝士堡",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "脆辣黄金鸡腿堡",
+            "line": 26,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "小皇堡",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "牛肉芝士堡",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "D区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道香香鸡(6块)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫰香鸡块(5块)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 27,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 5,
+        "label": "E区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(小)",
+            "line": 28,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 28,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 6,
+        "label": "F区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 29,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 29,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 7,
+        "label": "G区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 30,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 30,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 30,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 8,
+        "label": "H区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 31,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 31,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 31,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 9,
+        "label": "I区",
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 32,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 32,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 32,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M29",
+    "sourceRow": 29,
+    "name": "王牌炸鸡盒（4拼）",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "蒜香酱酱脆鸡翅(2块)",
+        "line": 24,
+        "quantity": 2,
+        "skuId": "garlic-wings"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "B区选2",
+        "choose": 2,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "薯霸王(小)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M30",
+    "sourceRow": 30,
+    "name": "【13.9元】新地薯条小食",
+    "offerId": "meituan.huaxi.sundae-fries",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "薯霸王(中)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "fries-m"
+      },
+      {
+        "name": "脆皮坚果新地",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "nut-sundae"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M31",
+    "sourceRow": 31,
+    "name": "【1块不到1元】24块王道香香鸡",
+    "offerId": "meituan.huaxi.crispy-chicken-24",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "王道香香鸡(6个)",
+        "line": 21,
+        "quantity": 4,
+        "skuId": "crispy-chicken"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M32",
+    "sourceRow": 32,
+    "name": "【世界金选】经典安格斯小皇堡6件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count",
+      "multiplier_scope_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "经典安格斯",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "classic-angus"
+      },
+      {
+        "name": "小皇堡",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "whopper-jr"
+      },
+      {
+        "name": "薯霸王(小)",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "fries-s"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "cola-zero-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M33",
+    "sourceRow": 33,
+    "name": "【再忙也要吃早餐】双蛋单牛堡两件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "双蛋单牛堡",
+      "香脆油条",
+      "香脆薯饼(2块)"
+    ],
+    "fixed": [
+      {
+        "name": "双蛋单牛堡",
+        "line": 21,
+        "quantity": 1,
+        "skuId": null
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆油条",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M34",
+    "sourceRow": 34,
+    "name": "【3.9折】小食双人桶7件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count",
+      "multiplier_scope_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "王道椒香鸡腿(1个)",
+        "line": 23,
+        "quantity": 2,
+        "skuId": "pepper-drumstick"
+      },
+      {
+        "name": "霸王鸡条(鲜辣)(6条)",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "chicken-strips"
+      },
+      {
+        "name": "王道嫩香鸡块(5块)",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "chicken-nuggets"
+      },
+      {
+        "name": "薯霸王(中)",
+        "line": 23,
+        "quantity": 1,
+        "skuId": "fries-m"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M35",
+    "sourceRow": 35,
+    "name": "【多人嗨吃】吃堡喝足随心搭10件套",
+    "offerId": "meituan.huaxi.pick-seven-three",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选7",
+        "choose": 7,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "果香鸡排堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fruity-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "小皇堡",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "whopper-jr",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "洋葱圈(5个)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "onion-rings-5",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(小)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": "fries-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选3",
+        "choose": 3,
+        "allowRepeat": true,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M36",
+    "sourceRow": 36,
+    "name": "【奶香浓郁冰淇淋】北海道风味华夫筒",
+    "offerId": "meituan.huaxi.waffle-cone",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "北海道风味华夫筒",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "waffle-cone"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M37",
+    "sourceRow": 37,
+    "name": "【多味任选】明星鸡翅小食3件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "薯霸王(小)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "fries-s"
+      },
+      {
+        "name": "可口可乐(小)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "cola-s"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "蒜香酱酱脆鸡翅(2块)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "garlic-wings",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M38",
+    "sourceRow": 38,
+    "name": "【芝士牛堡家族】随心搭9件套三人餐",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "三层牛肉芝士堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "triple-cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "大皇堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "whopper",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "双层芝士牛堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "double-cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(麻辣)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "牛肉芝士堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cheeseburger",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "果香鸡排堡",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fruity-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": null,
+        "choose": 3,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "薯霸王(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "fries-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道香香鸡(6个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "crispy-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "孜然烧烤风味香骨鸡(3块)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cumin-chicken",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "酷黑巧心派(1个)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "chocolate-pie",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 5,
+        "label": null,
+        "choose": 3,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "sprite-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "无糖可口可乐(小)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "cola-zero-s",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M39",
+    "sourceRow": 39,
+    "name": "【新品皇堡】有牛有鸡双人餐六件套",
+    "offerId": "meituan.huaxi.beef-chicken-six",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "黑松露牛肝菌风味大皇堡",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "truffle-whopper"
+      },
+      {
+        "name": "王道嫩香鸡块(5块)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "chicken-nuggets"
+      },
+      {
+        "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+        "line": 20,
+        "quantity": 1,
+        "skuId": "pie-duo"
+      },
+      {
+        "name": "可口可乐(中)",
+        "line": 20,
+        "quantity": 2,
+        "skuId": "cola-m"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "双层厚鸡堡(果香)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "double-chicken-fruity",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双层厚鸡堡(麻辣)",
+            "line": 20,
+            "quantity": 1,
+            "skuId": "double-chicken-spicy",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M40",
+    "sourceRow": 40,
+    "name": "【冰可乐配冰淇淋】自制雪顶可乐",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "北海道风味华夫筒",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "waffle-cone"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "可口可乐(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "cola-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "雪碧(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "sprite-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M41",
+    "sourceRow": 41,
+    "name": "【周末大放价】冰淇淋新地单份低至7.5元",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "repeat_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "选2",
+        "choose": 2,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "脆皮坚果新地",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "nut-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "颗颗莓莓新地",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "berry-sundae",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M42",
+    "sourceRow": 42,
+    "name": "【咖啡】美式拿铁随心选",
+    "offerId": "meituan.huaxi.coffee-choice",
+    "status": "subset",
+    "issues": [],
+    "unmapped": [
+      "国王浓浓拿铁(小)"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓拿铁(小)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M43",
+    "sourceRow": 43,
+    "name": "【再忙也要吃早餐】芝士蛋麦芬2件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "芝士蛋麦芬",
+      "香脆油条",
+      "香脆薯饼(2块)",
+      "甄选豆浆",
+      "甄选豆浆(0糖添加)"
+    ],
+    "fixed": [
+      {
+        "name": "芝士蛋麦芬",
+        "line": 21,
+        "quantity": 1,
+        "skuId": null
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆油条",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(0糖添加)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M44",
+    "sourceRow": 44,
+    "name": "【可配送/堂食】到手14件小食椒香鸡腿桶",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count",
+      "multiplier_scope_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "王道椒香鸡腿(1个)",
+        "line": 22,
+        "quantity": 5,
+        "skuId": "pepper-drumstick"
+      },
+      {
+        "name": "酷黑巧心派(1个)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "chocolate-pie"
+      },
+      {
+        "name": "王道香香鸡(6个)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "crispy-chicken"
+      },
+      {
+        "name": "洋葱圈(5个)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": "onion-rings-5"
+      },
+      {
+        "name": "可口可乐(中)",
+        "line": 22,
+        "quantity": 3,
+        "skuId": "cola-m"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M45",
+    "sourceRow": 45,
+    "name": "【再忙也要吃早餐】元气动力早餐2件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "insufficient_choices"
+    ],
+    "unmapped": [
+      "鲜蔬脆鸡排麦芬",
+      "牛肉芝士麦芬",
+      "香脆油条",
+      "香脆薯饼(2块)",
+      "甄选豆浆",
+      "甄选豆浆(0糖添加)"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "鲜蔬脆鸡排麦芬",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "牛肉芝士麦芬",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆油条",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(0糖添加)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M46",
+    "sourceRow": 46,
+    "name": "【早餐2次卡】工作唤醒餐3件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "multi_use",
+      "check_usage_limits",
+      "unmapped_fixed",
+      "insufficient_choices"
+    ],
+    "unmapped": [
+      "太阳蛋(1个)",
+      "香脆油条",
+      "香脆薯饼(2块)",
+      "甄选豆浆",
+      "甄选豆浆(0糖添加)",
+      "热咖啡"
+    ],
+    "fixed": [
+      {
+        "name": "太阳蛋(1个)",
+        "line": 22,
+        "quantity": 1,
+        "skuId": null
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆油条",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "甄选豆浆",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(0糖添加)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "热牛奶",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "milk",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 22,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "热咖啡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M47",
+    "sourceRow": 47,
+    "name": "【花式喝咖啡】自制雪顶冰美式",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "北海道华夫筒"
+    ],
+    "fixed": [
+      {
+        "name": "北海道华夫筒",
+        "line": 21,
+        "quantity": 1,
+        "skuId": null
+      },
+      {
+        "name": "冰国王浓浓美式(中杯)",
+        "line": 21,
+        "quantity": 1,
+        "skuId": "iced-americano-m"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M48",
+    "sourceRow": 48,
+    "name": "【到手14件可外送】小食椒香鸡腿桶",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unspecified_choice_count",
+      "multiplier_scope_unknown"
+    ],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "王道椒香鸡腿(1个)",
+        "line": 26,
+        "quantity": 5,
+        "skuId": "pepper-drumstick"
+      },
+      {
+        "name": "酷黑巧心派(1个)",
+        "line": 26,
+        "quantity": 1,
+        "skuId": "chocolate-pie"
+      },
+      {
+        "name": "王道香香鸡(6个)",
+        "line": 26,
+        "quantity": 1,
+        "skuId": "crispy-chicken"
+      },
+      {
+        "name": "洋葱圈(5个)",
+        "line": 26,
+        "quantity": 1,
+        "skuId": "onion-rings-5"
+      },
+      {
+        "name": "可口可乐(中)",
+        "line": 26,
+        "quantity": 3,
+        "skuId": "cola-m"
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": null,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "霸王鸡条(鲜辣)(6条)",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "chicken-strips",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "王道嫩香鸡块(5块)",
+            "line": 26,
+            "quantity": 1,
+            "skuId": "chicken-nuggets",
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M49",
+    "sourceRow": 49,
+    "name": "【再忙也要吃早餐】双蛋双牛2件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "unmapped_fixed"
+    ],
+    "unmapped": [
+      "双蛋双牛堡",
+      "香脆油条",
+      "香脆薯饼(2块)"
+    ],
+    "fixed": [
+      {
+        "name": "双蛋双牛堡",
+        "line": 21,
+        "quantity": 1,
+        "skuId": null
+      }
+    ],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": null,
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆油条",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 21,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M50",
+    "sourceRow": 50,
+    "name": "【早餐阶梯3次卡】麦芬3件套",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "multi_use",
+      "check_usage_limits",
+      "insufficient_choices"
+    ],
+    "unmapped": [
+      "鲜蔬脆鸡排麦芬",
+      "芝士蛋麦芬",
+      "香脆薯饼(2块)",
+      "香脆油条",
+      "甄选豆浆",
+      "甄选豆浆(0糖添加)"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "鲜蔬脆鸡排麦芬",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "芝士蛋麦芬",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "香脆薯饼(2块)",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "香脆油条",
+            "line": 24,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(0糖添加)",
+            "line": 25,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "M51",
+    "sourceRow": 51,
+    "name": "【周三国王日】霸王鸡条（鲜辣）（6条）*2",
+    "offerId": "meituan.huaxi.wed-strips",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "霸王鸡条(鲜辣)(6条)",
+        "line": 23,
+        "quantity": 2,
+        "skuId": "chicken-strips"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M52",
+    "sourceRow": 52,
+    "name": "【周三国王日9.9元】薯霸王（小）*2",
+    "offerId": "meituan.huaxi.wed-fries-s",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "薯霸王(小)",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "fries-s"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M53",
+    "sourceRow": 53,
+    "name": "【周三国王日9.9元】洋葱圈（5个）*2",
+    "offerId": "meituan.huaxi.wed-rings",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "洋葱圈(5个)",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "onion-rings-5"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M54",
+    "sourceRow": 54,
+    "name": "【周三国王日9.9元】酷黑巧心派*2",
+    "offerId": "meituan.huaxi.wed-pie",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "酷黑巧心派(1个)",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "chocolate-pie"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M55",
+    "sourceRow": 55,
+    "name": "【周三国王日】炽热红薯条*2",
+    "offerId": "meituan.huaxi.wed-sweet-potato",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "红薯条",
+        "line": 21,
+        "quantity": 2,
+        "skuId": "sweet-potato-fries"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M56",
+    "sourceRow": 56,
+    "name": "【周三国王日】15块孜然烧烤风味香骨鸡",
+    "offerId": "meituan.huaxi.wed-cumin-15",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "孜然烧烤风味香骨鸡(3块)",
+        "line": 21,
+        "quantity": 5,
+        "skuId": "cumin-chicken"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M57",
+    "sourceRow": 57,
+    "name": "【周三国王日】24块王道香香鸡",
+    "offerId": "meituan.huaxi.wed-crispy-24",
+    "status": "complete",
+    "issues": [],
+    "unmapped": [],
+    "fixed": [
+      {
+        "name": "王道香香鸡(6个)",
+        "line": 21,
+        "quantity": 4,
+        "skuId": "crispy-chicken"
+      }
+    ],
+    "selections": []
+  },
+  {
+    "ref": "M58",
+    "sourceRow": 58,
+    "name": "【早餐阶梯5次卡】工作日天天不重样",
+    "offerId": null,
+    "status": "held",
+    "issues": [
+      "multi_use",
+      "check_usage_limits",
+      "insufficient_choices"
+    ],
+    "unmapped": [
+      "牛肉芝士蛋可颂",
+      "烤鸡腿芝士蛋可颂",
+      "帕雀斯牛肉可颂",
+      "双蛋牛堡",
+      "双蛋烤鸡腿堡",
+      "甄选豆浆",
+      "甄选豆浆(无糖添加)"
+    ],
+    "fixed": [],
+    "selections": [
+      {
+        "groupIndex": 1,
+        "label": "A区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "牛肉芝士蛋可颂",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "烤鸡腿芝士蛋可颂",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "帕雀斯牛肉可颂",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双蛋牛堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "双蛋烤鸡腿堡",
+            "line": 22,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选1",
+        "choose": 1,
+        "allowRepeat": null,
+        "options": [
+          {
+            "name": "冰国王浓浓美式(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "iced-americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "国王浓浓美式(中)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": "americano-m",
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          },
+          {
+            "name": "甄选豆浆(无糖添加)",
+            "line": 23,
+            "quantity": 1,
+            "skuId": null,
+            "surchargeFen": null,
+            "maxQuantity": null
+          }
+        ]
+      }
+    ]
+  }
+]

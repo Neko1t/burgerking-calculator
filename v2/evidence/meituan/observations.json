@@ -1,0 +1,224 @@
+{
+  "M01": {
+    "remarks_checked_by_scrolling": true
+  },
+  "M02": {
+    "poster_note": "头图分三栏，主食选2，小食三行各选1，另有两杯可乐。备注按 A 至 E 五区列出。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M03": {
+    "poster_note": "明星大小皇堡三件套，两个汉堡及一份可替换的商品。",
+    "poster_choice_quantities": [
+      1
+    ],
+    "poster_choice_basis": "头图标明三件套。备注列出两个固定汉堡，剩余一件从饮料、小食和甜品中选。",
+    "member_button": true
+  },
+  "M04": {
+    "poster_note": "A区选1，B区选1，C区选1，D区选1。"
+  },
+  "M05": {
+    "poster_note": "A区选6，B区选2，可复选。"
+  },
+  "M07": {
+    "poster_note": "1+1，左侧大嘴安格斯，右侧八款可选商品。",
+    "poster_choice_quantities": [
+      1
+    ],
+    "poster_choice_basis": "头图标明1+1。备注列出一个固定汉堡和一组备选。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M08": {
+    "poster_note": "双层牛肉芝士堡单人餐五件套，标有小食可换。"
+  },
+  "M09": {
+    "poster_note": "从左至右，任选1，任选2，任选3。"
+  },
+  "M11": {
+    "poster_note": "三栏各标任选2。主食上、下两区各选一，小食中鸡块标固定，饮料一栏任选2。",
+    "poster_choice_quantities": [
+      1,
+      1,
+      2
+    ],
+    "poster_choice_basis": "主食和小食各有一个固定项，另外各选一份，饮料任选两份。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M12": {
+    "poster_note": "从左至右，小食选1，小食选1。",
+    "poster_choice_quantities": [
+      1,
+      1
+    ],
+    "poster_choice_basis": "头图小食两组分别标注选1，对应备注中两组小食。"
+  },
+  "M13": {
+    "poster_note": "招牌五拼小食桶，9选5。"
+  },
+  "M14": {
+    "poster_note": "小食3选1（5次卡），任选1。"
+  },
+  "M15": {
+    "poster_note": "大皇堡果香双人餐七件套，右侧鸡堡和鸡块两处各标“或”。",
+    "poster_choice_quantities": [
+      1,
+      1
+    ],
+    "poster_choice_basis": "头图分别以“或”标记鸡堡和鸡块的替换项，七件套中已有五件固定商品。"
+  },
+  "M16": {
+    "poster_note": "A区选五，B区选二，可复选。"
+  },
+  "M23": {
+    "poster_note": "A区选四，B区选二，可复选。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M24": {
+    "poster_note": "A区选二，B区选二，可复选。"
+  },
+  "M26": {
+    "poster_note": "牛肉蛋麦芬三件套，小食可换，饮料可换。"
+  },
+  "M28": {
+    "poster_note": "主食、小食、饮料三栏各标任选3，主食分A、B、C区，小食分D、E、F区。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M29": {
+    "member_button": true
+  },
+  "M32": {
+    "poster_note": "六件套配图中有两个汉堡、两份薯条和两杯饮料。"
+  },
+  "M33": {
+    "poster_note": "固定1，任选1。"
+  },
+  "M34": {
+    "poster_note": "小食双人桶7件套，配图有两杯饮料。"
+  },
+  "M35": {
+    "poster_note": "A区选七，B区选三，可复选。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M37": {
+    "poster_note": "明星鸡翅小食三件套，小食可换。"
+  },
+  "M38": {
+    "poster_note": "从左至右，任选1，任选1，任选1，任选3，任选3。",
+    "remarks_checked_by_scrolling": true
+  },
+  "M40": {
+    "poster_note": "饮料可选。"
+  },
+  "M41": {
+    "poster_note": "共计冰淇淋2份，脆皮坚果新地、颗颗莓莓新地任选2。"
+  },
+  "M42": {
+    "poster_note": "国王浓浓拿铁(小)或冰国王浓浓美式(中)或国王浓浓美式(中)。"
+  },
+  "M43": {
+    "poster_note": "固定1，任选1。"
+  },
+  "M45": {
+    "poster_note": "从左至右，任选1，任选1。"
+  },
+  "M46": {
+    "poster_note": "从上至下，任选1，固选1，任选1。",
+    "other_rules_source": "详情页购买须知弹窗"
+  },
+  "M47": {
+    "remarks_checked_by_scrolling": true
+  },
+  "M48": {
+    "member_button": true
+  },
+  "M49": {
+    "poster_note": "固定1，任选1。"
+  },
+  "M50": {
+    "poster_note": "麦芬3件套，最后一次8.9元。从上至下，任选1，任选1，任选1。",
+    "other_rules_source": "详情页购买须知弹窗",
+    "table_source": "购买须知 > 退款规则 > 不同次数使用金额计算",
+    "refund_schedule": [
+      {
+        "used_count": 0,
+        "use_price_fen": null,
+        "refund_fen": 4470
+      },
+      {
+        "used_count": 1,
+        "use_price_fen": 1990,
+        "refund_fen": 2480
+      },
+      {
+        "used_count": 2,
+        "use_price_fen": 1590,
+        "refund_fen": 890
+      },
+      {
+        "used_count": 3,
+        "use_price_fen": 890,
+        "refund_fen": 0
+      }
+    ]
+  },
+  "M51": {
+    "member_button": true
+  },
+  "M52": {
+    "member_button": true
+  },
+  "M53": {
+    "member_button": true,
+    "note": "已打开购买须知核实。其他规则第3条在“兑换，”后直接接发票说明，保留页面原文。"
+  },
+  "M54": {
+    "member_button": true
+  },
+  "M55": {
+    "member_button": true
+  },
+  "M56": {
+    "member_button": true
+  },
+  "M57": {
+    "member_button": true,
+    "remarks_checked_by_scrolling": true
+  },
+  "M58": {
+    "poster_note": "最后一次9.9元。从上至下，任选1，任选1。",
+    "other_rules_source": "详情页购买须知弹窗",
+    "table_source": "购买须知 > 退款规则 > 不同次数使用金额计算",
+    "refund_schedule": [
+      {
+        "used_count": 0,
+        "use_price_fen": null,
+        "refund_fen": 9950
+      },
+      {
+        "used_count": 1,
+        "use_price_fen": 2590,
+        "refund_fen": 7360
+      },
+      {
+        "used_count": 2,
+        "use_price_fen": 2490,
+        "refund_fen": 4870
+      },
+      {
+        "used_count": 3,
+        "use_price_fen": 2290,
+        "refund_fen": 2580
+      },
+      {
+        "used_count": 4,
+        "use_price_fen": 1590,
+        "refund_fen": 990
+      },
+      {
+        "used_count": 5,
+        "use_price_fen": 990,
+        "refund_fen": 0
+      }
+    ]
+  }
+}

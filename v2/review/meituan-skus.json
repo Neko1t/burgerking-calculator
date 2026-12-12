@@ -1,0 +1,1460 @@
+[
+  {
+    "name": "黑松露牛肝菌风味大皇堡",
+    "occurrences": 3,
+    "refs": [
+      "M01",
+      "M09",
+      "M39"
+    ],
+    "method": "exact",
+    "skuId": "truffle-whopper",
+    "productId": "truffle-whopper",
+    "skuName": "黑松露牛肝菌风味大皇堡"
+  },
+  {
+    "name": "芝士牛肉酱粗薯条",
+    "occurrences": 2,
+    "refs": [
+      "M01",
+      "M20"
+    ],
+    "method": "exact",
+    "skuId": "beef-cheese-fries",
+    "productId": "beef-cheese-fries",
+    "skuName": "芝士牛肉酱粗薯条"
+  },
+  {
+    "name": "玩味双拼派(肉桂苹果风味派+开心果奶咖风味派)",
+    "occurrences": 5,
+    "refs": [
+      "M01",
+      "M02",
+      "M11",
+      "M22",
+      "M39"
+    ],
+    "method": "alias",
+    "skuId": "pie-duo",
+    "productId": "pie-duo",
+    "skuName": "玩味双拼派(2个)",
+    "basis": "S27 描述列出这两种口味。M22 单份双拼对应两只，未选双份装。"
+  },
+  {
+    "name": "可口可乐(中)",
+    "occurrences": 12,
+    "refs": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M09",
+      "M12",
+      "M32",
+      "M34",
+      "M39",
+      "M40",
+      "M44",
+      "M48"
+    ],
+    "method": "exact",
+    "skuId": "cola-m",
+    "productId": "cola",
+    "skuName": "可口可乐(中)"
+  },
+  {
+    "name": "可口可乐(小)",
+    "occurrences": 15,
+    "refs": [
+      "M02",
+      "M05",
+      "M08",
+      "M15",
+      "M16",
+      "M17",
+      "M23",
+      "M24",
+      "M27",
+      "M28",
+      "M35",
+      "M37",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "cola-s",
+    "productId": "cola",
+    "skuName": "可口可乐(小)"
+  },
+  {
+    "name": "黑松露牛肝菌风味小皇堡",
+    "occurrences": 2,
+    "refs": [
+      "M02",
+      "M11"
+    ],
+    "method": "exact",
+    "skuId": "truffle-whopper-jr",
+    "productId": "truffle-whopper-jr",
+    "skuName": "黑松露牛肝菌风味小皇堡"
+  },
+  {
+    "name": "双层厚鸡堡(果香)",
+    "occurrences": 6,
+    "refs": [
+      "M02",
+      "M11",
+      "M16",
+      "M23",
+      "M38",
+      "M39"
+    ],
+    "method": "exact",
+    "skuId": "double-chicken-fruity",
+    "productId": "double-chicken",
+    "skuName": "双层厚鸡堡(果香)"
+  },
+  {
+    "name": "双层厚鸡堡(麻辣)",
+    "occurrences": 4,
+    "refs": [
+      "M02",
+      "M23",
+      "M38",
+      "M39"
+    ],
+    "method": "exact",
+    "skuId": "double-chicken-spicy",
+    "productId": "double-chicken",
+    "skuName": "双层厚鸡堡(麻辣)"
+  },
+  {
+    "name": "果木香鸡腿堡",
+    "occurrences": 1,
+    "refs": [
+      "M02"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "wood-chicken",
+    "reason": "S8 名称为果木风味鸡腿堡，缺乏同款证明。"
+  },
+  {
+    "name": "双层牛肉芝士堡",
+    "occurrences": 6,
+    "refs": [
+      "M02",
+      "M04",
+      "M06",
+      "M11",
+      "M28"
+    ],
+    "method": "exact",
+    "skuId": "double-cheeseburger",
+    "productId": "double-cheeseburger",
+    "skuName": "双层牛肉芝士堡"
+  },
+  {
+    "name": "双层鳕鱼堡",
+    "occurrences": 3,
+    "refs": [
+      "M02",
+      "M04",
+      "M06"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "double-cod-tomato",
+    "reason": "未写番茄口味。"
+  },
+  {
+    "name": "王道香香鸡(6个)",
+    "occurrences": 18,
+    "refs": [
+      "M02",
+      "M07",
+      "M09",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M23",
+      "M29",
+      "M31",
+      "M38",
+      "M44",
+      "M48",
+      "M57"
+    ],
+    "method": "exact",
+    "skuId": "crispy-chicken",
+    "productId": "crispy-chicken",
+    "skuName": "王道香香鸡(6个)"
+  },
+  {
+    "name": "霸王鸡条(鲜辣)(6条)",
+    "occurrences": 17,
+    "refs": [
+      "M02",
+      "M07",
+      "M09",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18",
+      "M23",
+      "M24",
+      "M27",
+      "M28",
+      "M34",
+      "M35",
+      "M44",
+      "M48",
+      "M51"
+    ],
+    "method": "exact",
+    "skuId": "chicken-strips",
+    "productId": "chicken-strips",
+    "skuName": "霸王鸡条(鲜辣)(6条)"
+  },
+  {
+    "name": "王道椒香鸡腿(1个)",
+    "occurrences": 12,
+    "refs": [
+      "M02",
+      "M07",
+      "M08",
+      "M09",
+      "M13",
+      "M16",
+      "M18",
+      "M19",
+      "M24",
+      "M34",
+      "M44",
+      "M48"
+    ],
+    "method": "exact",
+    "skuId": "pepper-drumstick",
+    "productId": "pepper-drumstick",
+    "skuName": "王道椒香鸡腿(1个)"
+  },
+  {
+    "name": "王道嫩香鸡块(5块)",
+    "occurrences": 23,
+    "refs": [
+      "M02",
+      "M04",
+      "M07",
+      "M08",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M19",
+      "M23",
+      "M24",
+      "M27",
+      "M29",
+      "M34",
+      "M35",
+      "M38",
+      "M39",
+      "M44",
+      "M48"
+    ],
+    "method": "exact",
+    "skuId": "chicken-nuggets",
+    "productId": "chicken-nuggets",
+    "skuName": "王道嫩香鸡块(5块)"
+  },
+  {
+    "name": "洋葱圈(5个)",
+    "occurrences": 14,
+    "refs": [
+      "M02",
+      "M08",
+      "M09",
+      "M12",
+      "M16",
+      "M23",
+      "M24",
+      "M28",
+      "M29",
+      "M35",
+      "M44",
+      "M48",
+      "M53"
+    ],
+    "method": "exact",
+    "skuId": "onion-rings-5",
+    "productId": "onion-rings",
+    "skuName": "洋葱圈(5个)"
+  },
+  {
+    "name": "薯霸王(中)",
+    "occurrences": 12,
+    "refs": [
+      "M02",
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M13",
+      "M18",
+      "M19",
+      "M21",
+      "M30",
+      "M34",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "fries-m",
+    "productId": "fries",
+    "skuName": "薯霸王(中)"
+  },
+  {
+    "name": "大皇堡",
+    "occurrences": 6,
+    "refs": [
+      "M03",
+      "M15",
+      "M17",
+      "M19",
+      "M28",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "whopper",
+    "productId": "whopper",
+    "skuName": "大皇堡"
+  },
+  {
+    "name": "小皇堡",
+    "occurrences": 8,
+    "refs": [
+      "M03",
+      "M05",
+      "M09",
+      "M16",
+      "M17",
+      "M28",
+      "M32",
+      "M35"
+    ],
+    "method": "exact",
+    "skuId": "whopper-jr",
+    "productId": "whopper-jr",
+    "skuName": "小皇堡"
+  },
+  {
+    "name": "雪碧(中)",
+    "occurrences": 5,
+    "refs": [
+      "M03",
+      "M09",
+      "M19",
+      "M34",
+      "M40"
+    ],
+    "method": "exact",
+    "skuId": "sprite-m",
+    "productId": "sprite",
+    "skuName": "雪碧(中)"
+  },
+  {
+    "name": "西柚风味气泡饮",
+    "occurrences": 2,
+    "refs": [
+      "M03",
+      "M04"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "grapefruit-soda",
+    "reason": "未注明官方 SKU 的 0 糖 0 卡属性。"
+  },
+  {
+    "name": "颗颗莓莓新地",
+    "occurrences": 6,
+    "refs": [
+      "M03",
+      "M04",
+      "M09",
+      "M17",
+      "M24",
+      "M41"
+    ],
+    "method": "exact",
+    "skuId": "berry-sundae",
+    "productId": "berry-sundae",
+    "skuName": "颗颗莓莓新地"
+  },
+  {
+    "name": "酷黑巧心派(1个)",
+    "occurrences": 10,
+    "refs": [
+      "M03",
+      "M08",
+      "M11",
+      "M23",
+      "M24",
+      "M28",
+      "M38",
+      "M44",
+      "M48",
+      "M54"
+    ],
+    "method": "typography",
+    "skuId": "chocolate-pie",
+    "productId": "chocolate-pie",
+    "skuName": "酷黑巧心派（1个）"
+  },
+  {
+    "name": "北海道风味华夫筒",
+    "occurrences": 6,
+    "refs": [
+      "M03",
+      "M08",
+      "M09",
+      "M25",
+      "M36",
+      "M40"
+    ],
+    "method": "exact",
+    "skuId": "waffle-cone",
+    "productId": "waffle-cone",
+    "skuName": "北海道风味华夫筒"
+  },
+  {
+    "name": "双层厚鸡堡（果香）",
+    "occurrences": 2,
+    "refs": [
+      "M04",
+      "M06"
+    ],
+    "method": "typography",
+    "skuId": "double-chicken-fruity",
+    "productId": "double-chicken",
+    "skuName": "双层厚鸡堡(果香)"
+  },
+  {
+    "name": "双层厚鸡堡（麻辣）",
+    "occurrences": 3,
+    "refs": [
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "method": "typography",
+    "skuId": "double-chicken-spicy",
+    "productId": "double-chicken",
+    "skuName": "双层厚鸡堡(麻辣)"
+  },
+  {
+    "name": "脆辣皇金鸡腿堡",
+    "occurrences": 2,
+    "refs": [
+      "M04",
+      "M11"
+    ],
+    "method": "exact",
+    "skuId": "spicy-chicken",
+    "productId": "spicy-chicken",
+    "skuName": "脆辣皇金鸡腿堡"
+  },
+  {
+    "name": "果木风味鸡腿堡",
+    "occurrences": 3,
+    "refs": [
+      "M04",
+      "M11",
+      "M23"
+    ],
+    "method": "exact",
+    "skuId": "wood-chicken",
+    "productId": "wood-chicken",
+    "skuName": "果木风味鸡腿堡"
+  },
+  {
+    "name": "霸王鸡条",
+    "occurrences": 2,
+    "refs": [
+      "M04",
+      "M05"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "chicken-strips",
+    "reason": "口味、条数未写明。"
+  },
+  {
+    "name": "王道嫩香鸡腿",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "脆皮坚果新地",
+    "occurrences": 5,
+    "refs": [
+      "M04",
+      "M07",
+      "M24",
+      "M30",
+      "M41"
+    ],
+    "method": "exact",
+    "skuId": "nut-sundae",
+    "productId": "nut-sundae",
+    "skuName": "脆皮坚果新地"
+  },
+  {
+    "name": "酷黑巧心派",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "chocolate-pie",
+    "reason": "没有说明份内个数。"
+  },
+  {
+    "name": "蒜香酱酱脆鸡翅",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "garlic-wings",
+    "reason": "没有说明份内块数。"
+  },
+  {
+    "name": "薯霸王(大)",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "exact",
+    "skuId": "fries-l",
+    "productId": "fries",
+    "skuName": "薯霸王(大)"
+  },
+  {
+    "name": "王道香香鸡",
+    "occurrences": 3,
+    "refs": [
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "crispy-chicken",
+    "reason": "没有说明份内个数。"
+  },
+  {
+    "name": "洋葱圈（8个）",
+    "occurrences": 3,
+    "refs": [
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "method": "typography",
+    "skuId": "onion-rings-8",
+    "productId": "onion-rings",
+    "skuName": "洋葱圈(8个)"
+  },
+  {
+    "name": "红薯条",
+    "occurrences": 6,
+    "refs": [
+      "M04",
+      "M08",
+      "M13",
+      "M17",
+      "M18",
+      "M55"
+    ],
+    "method": "exact",
+    "skuId": "sweet-potato-fries",
+    "productId": "sweet-potato-fries",
+    "skuName": "红薯条"
+  },
+  {
+    "name": "无糖可口可乐（中）",
+    "occurrences": 2,
+    "refs": [
+      "M04",
+      "M06"
+    ],
+    "method": "typography",
+    "skuId": "cola-zero-m",
+    "productId": "cola-zero",
+    "skuName": "无糖可口可乐(中)"
+  },
+  {
+    "name": "雪碧（中）",
+    "occurrences": 2,
+    "refs": [
+      "M04",
+      "M06"
+    ],
+    "method": "typography",
+    "skuId": "sprite-m",
+    "productId": "sprite",
+    "skuName": "雪碧(中)"
+  },
+  {
+    "name": "无糖柠檬风味红茶",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "exact",
+    "skuId": "zero-lemon-tea",
+    "productId": "zero-lemon-tea",
+    "skuName": "无糖柠檬风味红茶"
+  },
+  {
+    "name": "豪门伯爵红茶(热)",
+    "occurrences": 1,
+    "refs": [
+      "M04"
+    ],
+    "method": "exact",
+    "skuId": "earl-grey",
+    "productId": "earl-grey",
+    "skuName": "豪门伯爵红茶(热)"
+  },
+  {
+    "name": "双层芝士牛堡",
+    "occurrences": 4,
+    "refs": [
+      "M05",
+      "M08",
+      "M27",
+      "M38"
+    ],
+    "method": "alias",
+    "skuId": "double-cheeseburger",
+    "productId": "double-cheeseburger",
+    "skuName": "双层牛肉芝士堡",
+    "basis": "M08 的标题为双层牛肉芝士堡，备注仅有这一个汉堡。"
+  },
+  {
+    "name": "果香鸡排堡",
+    "occurrences": 5,
+    "refs": [
+      "M05",
+      "M09",
+      "M15",
+      "M35",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "fruity-chicken",
+    "productId": "fruity-chicken",
+    "skuName": "果香鸡排堡"
+  },
+  {
+    "name": "双层鳕鱼堡(番茄)",
+    "occurrences": 1,
+    "refs": [
+      "M05"
+    ],
+    "method": "exact",
+    "skuId": "double-cod-tomato",
+    "productId": "double-cod-tomato",
+    "skuName": "双层鳕鱼堡(番茄)"
+  },
+  {
+    "name": "王道嫩香鸡块",
+    "occurrences": 1,
+    "refs": [
+      "M05"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "有四块、五块、十块三个规格，未注明数量。"
+  },
+  {
+    "name": "香骨鸡",
+    "occurrences": 1,
+    "refs": [
+      "M05"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "cumin-chicken",
+    "reason": "未注明孜然烧烤口味和块数。"
+  },
+  {
+    "name": "薯霸王（中）",
+    "occurrences": 2,
+    "refs": [
+      "M05",
+      "M20"
+    ],
+    "method": "typography",
+    "skuId": "fries-m",
+    "productId": "fries",
+    "skuName": "薯霸王(中)"
+  },
+  {
+    "name": "雪碧（小）",
+    "occurrences": 1,
+    "refs": [
+      "M05"
+    ],
+    "method": "typography",
+    "skuId": "sprite-s",
+    "productId": "sprite",
+    "skuName": "雪碧(小)"
+  },
+  {
+    "name": "炽热红薯条",
+    "occurrences": 1,
+    "refs": [
+      "M06"
+    ],
+    "method": "alias",
+    "skuId": "sweet-potato-fries",
+    "productId": "sweet-potato-fries",
+    "skuName": "红薯条",
+    "basis": "M55 标题炽热红薯条，备注原文红薯条。"
+  },
+  {
+    "name": "大嘴安格斯",
+    "occurrences": 2,
+    "refs": [
+      "M07",
+      "M09"
+    ],
+    "method": "exact",
+    "skuId": "big-mouth-angus",
+    "productId": "big-mouth-angus",
+    "skuName": "大嘴安格斯"
+  },
+  {
+    "name": "颗颗草莓新地",
+    "occurrences": 1,
+    "refs": [
+      "M07"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "berry-sundae",
+    "reason": "M07 原文与官方颗颗莓莓新地有异。"
+  },
+  {
+    "name": "冰国王浓浓美式（中)",
+    "occurrences": 1,
+    "refs": [
+      "M07"
+    ],
+    "method": "alias",
+    "skuId": "iced-americano-m",
+    "productId": "iced-americano",
+    "skuName": "冰国王浓浓美式(中杯)",
+    "basis": "S36 冰美式中杯，M47 同款也写作中杯。"
+  },
+  {
+    "name": "薯霸王(小)",
+    "occurrences": 15,
+    "refs": [
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M15",
+      "M17",
+      "M23",
+      "M24",
+      "M28",
+      "M29",
+      "M32",
+      "M35",
+      "M37",
+      "M52"
+    ],
+    "method": "exact",
+    "skuId": "fries-s",
+    "productId": "fries",
+    "skuName": "薯霸王(小)"
+  },
+  {
+    "name": "无糖可口可乐(小)",
+    "occurrences": 10,
+    "refs": [
+      "M08",
+      "M11",
+      "M16",
+      "M23",
+      "M24",
+      "M28",
+      "M35",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "cola-zero-s",
+    "productId": "cola-zero",
+    "skuName": "无糖可口可乐(小)"
+  },
+  {
+    "name": "三层大皇堡",
+    "occurrences": 1,
+    "refs": [
+      "M09"
+    ],
+    "method": "exact",
+    "skuId": "triple-whopper",
+    "productId": "triple-whopper",
+    "skuName": "三层大皇堡"
+  },
+  {
+    "name": "香脆鳕鱼堡(番茄)",
+    "occurrences": 2,
+    "refs": [
+      "M09",
+      "M28"
+    ],
+    "method": "exact",
+    "skuId": "cod-tomato",
+    "productId": "cod-tomato",
+    "skuName": "香脆鳕鱼堡(番茄)"
+  },
+  {
+    "name": "牛肉芝士堡",
+    "occurrences": 5,
+    "refs": [
+      "M09",
+      "M16",
+      "M17",
+      "M28",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "cheeseburger",
+    "productId": "cheeseburger",
+    "skuName": "牛肉芝士堡"
+  },
+  {
+    "name": "麻辣鸡排堡",
+    "occurrences": 1,
+    "refs": [
+      "M09"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "孜然烧烤风味香骨鸡(3块)",
+    "occurrences": 7,
+    "refs": [
+      "M09",
+      "M13",
+      "M18",
+      "M24",
+      "M37",
+      "M38",
+      "M56"
+    ],
+    "method": "exact",
+    "skuId": "cumin-chicken",
+    "productId": "cumin-chicken",
+    "skuName": "孜然烧烤风味香骨鸡(3块)"
+  },
+  {
+    "name": "臻选豆浆(热)",
+    "occurrences": 1,
+    "refs": [
+      "M09"
+    ],
+    "method": "exact",
+    "skuId": "soy",
+    "productId": "soy",
+    "skuName": "臻选豆浆(热)"
+  },
+  {
+    "name": "甄选豆浆(0糖添加)",
+    "occurrences": 5,
+    "refs": [
+      "M09",
+      "M43",
+      "M45",
+      "M46",
+      "M50"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "无糖可口可乐(中)",
+    "occurrences": 3,
+    "refs": [
+      "M09",
+      "M19",
+      "M32"
+    ],
+    "method": "exact",
+    "skuId": "cola-zero-m",
+    "productId": "cola-zero",
+    "skuName": "无糖可口可乐(中)"
+  },
+  {
+    "name": "鸡块4个(酸甜酱)",
+    "occurrences": 1,
+    "refs": [
+      "M09"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "chicken-nuggets-4",
+    "reason": "只有数量和蘸酱，鸡块种类不明。"
+  },
+  {
+    "name": "北海道华夫筒",
+    "occurrences": 2,
+    "refs": [
+      "M10",
+      "M47"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "waffle-cone",
+    "reason": "官方名称含“风味”，仅凭参考价相符不能证明同款。"
+  },
+  {
+    "name": "洋葱圈(5块)",
+    "occurrences": 1,
+    "refs": [
+      "M11"
+    ],
+    "method": "alias",
+    "skuId": "onion-rings-5",
+    "productId": "onion-rings",
+    "skuName": "洋葱圈(5个)",
+    "basis": "S23 同名五个装，按五个而非八个。"
+  },
+  {
+    "name": "雪碧(小)",
+    "occurrences": 8,
+    "refs": [
+      "M11",
+      "M16",
+      "M23",
+      "M28",
+      "M35",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "sprite-s",
+    "productId": "sprite",
+    "skuName": "雪碧(小)"
+  },
+  {
+    "name": "三层牛肉芝士堡",
+    "occurrences": 2,
+    "refs": [
+      "M12",
+      "M38"
+    ],
+    "method": "exact",
+    "skuId": "triple-cheeseburger",
+    "productId": "triple-cheeseburger",
+    "skuName": "三层牛肉芝士堡"
+  },
+  {
+    "name": "蒜香酱酱脆鸡翅(2块)",
+    "occurrences": 4,
+    "refs": [
+      "M13",
+      "M18",
+      "M29",
+      "M37"
+    ],
+    "method": "exact",
+    "skuId": "garlic-wings",
+    "productId": "garlic-wings",
+    "skuName": "蒜香酱酱脆鸡翅(2块)"
+  },
+  {
+    "name": "洋葱圈(8个)",
+    "occurrences": 4,
+    "refs": [
+      "M13",
+      "M17",
+      "M18",
+      "M19"
+    ],
+    "method": "exact",
+    "skuId": "onion-rings-8",
+    "productId": "onion-rings",
+    "skuName": "洋葱圈(8个)"
+  },
+  {
+    "name": "麻辣脆鸡堡",
+    "occurrences": 1,
+    "refs": [
+      "M15"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "脆皮果新地",
+    "occurrences": 1,
+    "refs": [
+      "M19"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "nut-sundae",
+    "reason": "没有明确写坚果。"
+  },
+  {
+    "name": "牛肉蛋麦芬",
+    "occurrences": 1,
+    "refs": [
+      "M26"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "香脆薯饼(2块)",
+    "occurrences": 7,
+    "refs": [
+      "M26",
+      "M33",
+      "M43",
+      "M45",
+      "M46",
+      "M49",
+      "M50"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "香脆油条",
+    "occurrences": 7,
+    "refs": [
+      "M26",
+      "M33",
+      "M43",
+      "M45",
+      "M46",
+      "M49",
+      "M50"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "国王浓浓美式(小/热)",
+    "occurrences": 1,
+    "refs": [
+      "M26"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "americano-s",
+    "reason": "小杯和小胖杯容量对应关系未知。"
+  },
+  {
+    "name": "甄选豆浆(小/热)",
+    "occurrences": 1,
+    "refs": [
+      "M26"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "经典安格斯",
+    "occurrences": 2,
+    "refs": [
+      "M27",
+      "M32"
+    ],
+    "method": "exact",
+    "skuId": "classic-angus",
+    "productId": "classic-angus",
+    "skuName": "经典安格斯"
+  },
+  {
+    "name": "脆辣黄金鸡腿堡",
+    "occurrences": 1,
+    "refs": [
+      "M28"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "spicy-chicken",
+    "reason": "黄金与皇金写法不同。"
+  },
+  {
+    "name": "王道香香鸡(6块)",
+    "occurrences": 2,
+    "refs": [
+      "M28",
+      "M35"
+    ],
+    "method": "alias",
+    "skuId": "crispy-chicken",
+    "productId": "crispy-chicken",
+    "skuName": "王道香香鸡(6个)",
+    "basis": "S14 同名六个装，计数用字不同。"
+  },
+  {
+    "name": "王道嫰香鸡块(5块)",
+    "occurrences": 1,
+    "refs": [
+      "M28"
+    ],
+    "method": "alias",
+    "skuId": "chicken-nuggets",
+    "productId": "chicken-nuggets",
+    "skuName": "王道嫩香鸡块(5块)",
+    "basis": "S19 同名五块装，嫰与嫩为异体字。"
+  },
+  {
+    "name": "双蛋单牛堡",
+    "occurrences": 1,
+    "refs": [
+      "M33"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "冰国王浓浓美式(中)",
+    "occurrences": 8,
+    "refs": [
+      "M33",
+      "M42",
+      "M43",
+      "M45",
+      "M46",
+      "M49",
+      "M50",
+      "M58"
+    ],
+    "method": "alias",
+    "skuId": "iced-americano-m",
+    "productId": "iced-americano",
+    "skuName": "冰国王浓浓美式(中杯)",
+    "basis": "S36 冰美式中杯，M47 同款也写作中杯。"
+  },
+  {
+    "name": "国王浓浓美式(中)",
+    "occurrences": 7,
+    "refs": [
+      "M33",
+      "M42",
+      "M43",
+      "M45",
+      "M49",
+      "M50",
+      "M58"
+    ],
+    "method": "alias",
+    "skuId": "americano-m",
+    "productId": "americano",
+    "skuName": "国王浓浓美式(中杯)",
+    "basis": "S35 美式中杯，与 S36 冰美式分开。"
+  },
+  {
+    "name": "国王浓浓拿铁(小)",
+    "occurrences": 1,
+    "refs": [
+      "M42"
+    ],
+    "method": "needs_confirmation",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": "latte-s",
+    "reason": "小杯和小胖杯容量对应关系未知。"
+  },
+  {
+    "name": "芝士蛋麦芬",
+    "occurrences": 2,
+    "refs": [
+      "M43",
+      "M50"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "甄选豆浆",
+    "occurrences": 5,
+    "refs": [
+      "M43",
+      "M45",
+      "M46",
+      "M50",
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "鲜蔬脆鸡排麦芬",
+    "occurrences": 2,
+    "refs": [
+      "M45",
+      "M50"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "牛肉芝士麦芬",
+    "occurrences": 1,
+    "refs": [
+      "M45"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "太阳蛋(1个)",
+    "occurrences": 1,
+    "refs": [
+      "M46"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "热牛奶",
+    "occurrences": 1,
+    "refs": [
+      "M46"
+    ],
+    "method": "exact",
+    "skuId": "milk",
+    "productId": "milk",
+    "skuName": "热牛奶"
+  },
+  {
+    "name": "热咖啡",
+    "occurrences": 1,
+    "refs": [
+      "M46"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "冰国王浓浓美式(中杯)",
+    "occurrences": 1,
+    "refs": [
+      "M47"
+    ],
+    "method": "exact",
+    "skuId": "iced-americano-m",
+    "productId": "iced-americano",
+    "skuName": "冰国王浓浓美式(中杯)"
+  },
+  {
+    "name": "双蛋双牛堡",
+    "occurrences": 1,
+    "refs": [
+      "M49"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "牛肉芝士蛋可颂",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "烤鸡腿芝士蛋可颂",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "帕雀斯牛肉可颂",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "双蛋牛堡",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "双蛋烤鸡腿堡",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  },
+  {
+    "name": "甄选豆浆(无糖添加)",
+    "occurrences": 1,
+    "refs": [
+      "M58"
+    ],
+    "method": "no_match",
+    "skuId": null,
+    "productId": null,
+    "skuName": null,
+    "candidateSkuId": null,
+    "reason": "本次官方目录无可确认的同款规格。"
+  }
+]

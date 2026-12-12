@@ -1,1 +1,2044 @@
-[]
+[
+  {
+    "id": "meituan.huaxi.truffle-whopper-four",
+    "platform": "meituan",
+    "name": "【新品一次吃个遍】黑松露牛肝菌风味大皇堡四件套",
+    "sourceRow": 1,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 4490,
+    "items": [
+      "truffle-whopper",
+      "beef-cheese-fries",
+      "pie-duo",
+      "cola-m"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M01",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 4490,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 2110
+        }
+      ],
+      "validity": "2026.12.1 至 2026.12.29 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": [
+        "过敏源说明：【黑松露牛肝菌风味大皇堡】里的【洋葱天妇罗饼】生产线也生产含有甲壳纲类动物及其制品(如虾、蟹等)，玩味双拼派（含开心果奶咖风味派）含有坚果成分"
+      ]
+    }
+  },
+  {
+    "id": "meituan.huaxi.whopper-duo",
+    "platform": "meituan",
+    "name": "【大饭量首选】明星大小皇堡",
+    "sourceRow": 3,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 3690,
+    "items": [
+      "whopper",
+      "whopper-jr"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "waffle-cone",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M03",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 3790,
+      "memberPrice": true,
+      "couponFen": 400,
+      "discounts": [
+        {
+          "label": "神券",
+          "amountFen": 400
+        },
+        {
+          "label": "团购优惠",
+          "amountFen": 860
+        }
+      ],
+      "validity": "2022.7.14 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.feast-four",
+    "platform": "meituan",
+    "name": "【整切鸡排】吃堡喝足四件套",
+    "sourceRow": 4,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 2890,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M04",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 2890,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3010
+        },
+        {
+          "label": "平台补贴",
+          "amountFen": 100
+        }
+      ],
+      "validity": "2026.11.19 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.pick-six-two",
+    "platform": "meituan",
+    "name": "【美味嗨吃】海陆空随心搭6+2（可复选）",
+    "sourceRow": 5,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 5590,
+    "items": [],
+    "groups": [
+      {
+        "choose": 6,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 300
+          },
+          {
+            "foodId": "whopper-jr",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fruity-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cod-tomato",
+            "extraFen": 200
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M05",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 5690,
+      "memberPrice": false,
+      "couponFen": 400,
+      "discounts": [
+        {
+          "label": "神券",
+          "amountFen": 400
+        },
+        {
+          "label": "团购优惠",
+          "amountFen": 2110
+        }
+      ],
+      "validity": "2026.12.1 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.double-stack",
+    "platform": "meituan",
+    "name": "【整切鸡排】双层厚堡三件套",
+    "sourceRow": 6,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 2090,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M06",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 2090,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 2160
+        },
+        {
+          "label": "平台补贴",
+          "amountFen": 100
+        }
+      ],
+      "validity": "2026.12.1 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.big-mouth-pair",
+    "platform": "meituan",
+    "name": "【世界金选】大嘴安格斯2件套",
+    "sourceRow": 7,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 5090,
+    "items": [
+      "big-mouth-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M07",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 5190,
+      "memberPrice": false,
+      "couponFen": 400,
+      "discounts": [
+        {
+          "label": "神券",
+          "amountFen": 400
+        },
+        {
+          "label": "团购优惠",
+          "amountFen": 110
+        }
+      ],
+      "validity": "2026.11.24 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.triple-cheese-four",
+    "platform": "meituan",
+    "name": "【回头客超10万】三层牛肉芝士汉堡4件套",
+    "sourceRow": 12,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 3490,
+    "items": [
+      "triple-cheeseburger",
+      "cola-m"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M12",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 3490,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 2560
+        }
+      ],
+      "validity": "2023.1.29 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.whopper-chicken-seven",
+    "platform": "meituan",
+    "name": "【切半大皇堡】大皇堡果香7件套双人餐",
+    "sourceRow": 15,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 4990,
+    "items": [
+      "whopper",
+      "fries-s",
+      "chicken-strips",
+      "cola-s",
+      "cola-s"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "fruity-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M15",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 5090,
+      "memberPrice": false,
+      "couponFen": 400,
+      "discounts": [
+        {
+          "label": "神券",
+          "amountFen": 400
+        },
+        {
+          "label": "团购优惠",
+          "amountFen": 4710
+        }
+      ],
+      "validity": "2026.6.11 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": [
+        "（大皇堡默认切半）"
+      ]
+    }
+  },
+  {
+    "id": "meituan.huaxi.fries-duo",
+    "platform": "meituan",
+    "name": "【双倍快乐】芝士牛肉酱粗薯条+薯霸王（中）",
+    "sourceRow": 20,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1490,
+    "items": [
+      "beef-cheese-fries",
+      "fries-m"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M20",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1490,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1300
+        },
+        {
+          "label": "平台补贴",
+          "amountFen": 10
+        }
+      ],
+      "validity": "购买之后7天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.fries-m-pair",
+    "platform": "meituan",
+    "name": "【周末大放价】薯霸王（中）买一送一",
+    "sourceRow": 21,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1290,
+    "items": [
+      "fries-m",
+      "fries-m"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M21",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1290,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1300
+        },
+        {
+          "label": "平台补贴",
+          "amountFen": 10
+        }
+      ],
+      "validity": "2026.3.12 至 2026.12.27 23:59",
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周四"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.pie-duo",
+    "platform": "meituan",
+    "name": "【限时半价】玩味双拼派",
+    "sourceRow": 22,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 400,
+    "items": [
+      "pie-duo"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M22",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 400,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 400
+        }
+      ],
+      "validity": "购买之后7天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": [
+        "过敏源说明：玩味双拼派（含开心果奶咖风味派）含有坚果成分"
+      ]
+    }
+  },
+  {
+    "id": "meituan.huaxi.pick-four-two",
+    "platform": "meituan",
+    "name": "【有鸡有牛】吃堡喝足随心搭4+2",
+    "sourceRow": 23,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 4290,
+    "items": [],
+    "groups": [
+      {
+        "choose": 4,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "cola-zero-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M23",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 4290,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 510
+        }
+      ],
+      "validity": "2026.6.11 至 2026.12.14 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.night-pick-two-two",
+    "platform": "meituan",
+    "name": "【王炸夜宵】小食4件套随心搭",
+    "sourceRow": 24,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1890,
+    "items": [],
+    "groups": [
+      {
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 2,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M24",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1890,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1210
+        }
+      ],
+      "validity": "购买之后14天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "20:00",
+          "end": "23:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,该券使用时间为20:00-23:00，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.cone-pair",
+    "platform": "meituan",
+    "name": "【周末大放价】北海道风味华夫筒买一送一",
+    "sourceRow": 25,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 500,
+    "items": [
+      "waffle-cone",
+      "waffle-cone"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M25",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 500,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 500
+        }
+      ],
+      "validity": "2025.4.27 至 2026.12.27 23:59",
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周四"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.angus-cheese-six",
+    "platform": "meituan",
+    "name": "【周末大放价】安格斯双层芝牛6件套",
+    "sourceRow": 27,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 6590,
+    "items": [
+      "classic-angus",
+      "double-cheeseburger",
+      "chicken-nuggets",
+      "chicken-strips",
+      "cola-s",
+      "cola-s"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M27",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 6590,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3860
+        }
+      ],
+      "validity": "2026.9.16 至 2026.12.27 23:59",
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周四"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.sundae-fries",
+    "platform": "meituan",
+    "name": "【13.9元】新地薯条小食",
+    "sourceRow": 30,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1390,
+    "items": [
+      "fries-m",
+      "nut-sundae"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M30",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1390,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1110
+        }
+      ],
+      "validity": "2024.3.28 至 2026.12.31 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.crispy-chicken-24",
+    "platform": "meituan",
+    "name": "【1块不到1元】24块王道香香鸡",
+    "sourceRow": 31,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1990,
+    "items": [
+      "crispy-chicken",
+      "crispy-chicken",
+      "crispy-chicken",
+      "crispy-chicken"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M31",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1990,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3210
+        }
+      ],
+      "validity": "购买之后7天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.pick-seven-three",
+    "platform": "meituan",
+    "name": "【多人嗨吃】吃堡喝足随心搭10件套",
+    "sourceRow": 35,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 6890,
+    "items": [],
+    "groups": [
+      {
+        "choose": 7,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "fruity-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper-jr",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 3,
+        "allowRepeat": true,
+        "options": [
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M35",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 7190,
+      "memberPrice": false,
+      "couponFen": 600,
+      "discounts": [
+        {
+          "label": "神券",
+          "amountFen": 600
+        },
+        {
+          "label": "团购优惠",
+          "amountFen": 460
+        }
+      ],
+      "validity": "2026.4.17 至 2026.12.31 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.waffle-cone",
+    "platform": "meituan",
+    "name": "【奶香浓郁冰淇淋】北海道风味华夫筒",
+    "sourceRow": 36,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 390,
+    "items": [
+      "waffle-cone"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M36",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 390,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 110
+        }
+      ],
+      "validity": "购买之后14天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.beef-chicken-six",
+    "platform": "meituan",
+    "name": "【新品皇堡】有牛有鸡双人餐六件套",
+    "sourceRow": 39,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 5890,
+    "items": [
+      "truffle-whopper",
+      "chicken-nuggets",
+      "pie-duo",
+      "cola-m",
+      "cola-m"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M39",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 5890,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3910
+        }
+      ],
+      "validity": "2026.12.1 至 2026.12.29 23:59",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": [
+        "过敏源说明：【黑松露牛肝菌风味大皇堡】里的【洋葱天妇罗饼】生产线也生产含有甲壳纲类动物及其制品(如虾、蟹等)，玩味双拼派（含开心果奶咖风味派）含有坚果成分"
+      ]
+    }
+  },
+  {
+    "id": "meituan.huaxi.coffee-choice",
+    "platform": "meituan",
+    "name": "【咖啡】美式拿铁随心选",
+    "sourceRow": 42,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 800,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "allowRepeat": false,
+        "options": [
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M42",
+      "scope": "subset",
+      "singleVoucherOnly": true,
+      "listingFen": 800,
+      "memberPrice": false,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 600
+        }
+      ],
+      "validity": "购买之后14天有效",
+      "isoWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        {
+          "start": "06:00",
+          "end": "22:30"
+        }
+      ],
+      "excludedDates": [],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-strips",
+    "platform": "meituan",
+    "name": "【周三国王日】霸王鸡条（鲜辣）（6条）*2",
+    "sourceRow": 51,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1690,
+    "items": [
+      "chicken-strips",
+      "chicken-strips"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M51",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1690,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1200
+        },
+        {
+          "label": "平台补贴",
+          "amountFen": 10
+        }
+      ],
+      "validity": "2026.9.4 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-fries-s",
+    "platform": "meituan",
+    "name": "【周三国王日9.9元】薯霸王（小）*2",
+    "sourceRow": 52,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 990,
+    "items": [
+      "fries-s",
+      "fries-s"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M52",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 990,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1010
+        }
+      ],
+      "validity": "2025.10.22 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "春节(2.5-2.13)、国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-rings",
+    "platform": "meituan",
+    "name": "【周三国王日9.9元】洋葱圈（5个）*2",
+    "sourceRow": 53,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 990,
+    "items": [
+      "onion-rings-5",
+      "onion-rings-5"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M53",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 990,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 510
+        }
+      ],
+      "validity": "2025.11.17 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "春节(2.5-2.13)、国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-pie",
+    "platform": "meituan",
+    "name": "【周三国王日9.9元】酷黑巧心派*2",
+    "sourceRow": 54,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 990,
+    "items": [
+      "chocolate-pie",
+      "chocolate-pie"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M54",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 990,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 610
+        }
+      ],
+      "validity": "2025.11.17 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "春节(2.5-2.13)、国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅、【汉堡王YES!自由享】餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-sweet-potato",
+    "platform": "meituan",
+    "name": "【周三国王日】炽热红薯条*2",
+    "sourceRow": 55,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1200,
+    "items": [
+      "sweet-potato-fries",
+      "sweet-potato-fries"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M55",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1200,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 1200
+        }
+      ],
+      "validity": "2025.12.24 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-cumin-15",
+    "platform": "meituan",
+    "name": "【周三国王日】15块孜然烧烤风味香骨鸡",
+    "sourceRow": 56,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 2990,
+    "items": [
+      "cumin-chicken",
+      "cumin-chicken",
+      "cumin-chicken",
+      "cumin-chicken",
+      "cumin-chicken"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M56",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 2990,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3010
+        }
+      ],
+      "validity": "2026.1.27 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  },
+  {
+    "id": "meituan.huaxi.wed-crispy-24",
+    "platform": "meituan",
+    "name": "【周三国王日】24块王道香香鸡",
+    "sourceRow": 57,
+    "disabled": true,
+    "limit": 1,
+    "priceFen": 1990,
+    "items": [
+      "crispy-chicken",
+      "crispy-chicken",
+      "crispy-chicken",
+      "crispy-chicken"
+    ],
+    "groups": [],
+    "requirements": {
+      "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+      "ref": "M57",
+      "scope": "complete",
+      "singleVoucherOnly": true,
+      "listingFen": 1990,
+      "memberPrice": true,
+      "couponFen": null,
+      "discounts": [
+        {
+          "label": "团购优惠",
+          "amountFen": 3210
+        }
+      ],
+      "validity": "2026.2.27 至 2026.12.30 23:59",
+      "isoWeekdays": [
+        3
+      ],
+      "times": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "excludedDates": [
+        "周一至周二、周四至周日",
+        "国庆节(10.1-10.7)"
+      ],
+      "storeExceptions": [],
+      "storeConditions": [
+        "1,券使用时间供参考，具体以门店营业时间为准；",
+        "3,本券可以在汉堡王全国指定门店（机场、火车站、高速公路服务区等交通枢纽店，及上海漕河泾园区餐厅、西藏餐厅、新疆餐厅、上海国家会展中心以及三亚餐厅、景区餐厅除外）兑换，具体适用门店以兑换券页面所列的适用商户列表为准；"
+      ],
+      "method": "堂食餐前外带均可",
+      "stacking": "团购用户不可同时享受商家其他优惠",
+      "notices": []
+    }
+  }
+]

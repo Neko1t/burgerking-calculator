@@ -14,5 +14,21 @@
       "city": "成都"
     },
     "capture_method": "微信小程序公开点餐页无障碍文本"
+  },
+  "meituan": {
+    "datasetId": "2026-12-12-chengdu-huaxi-meituan",
+    "capturedOn": "2026-12-12",
+    "timezone": "Asia/Shanghai",
+    "source": {
+      "app": "美团微信小程序",
+      "channel": "meituan",
+      "store": {
+        "city": "成都",
+        "name": "汉堡王（华熙店）"
+      },
+      "capture_method": "微信小程序公开页面文字及页面目视复核"
+    },
+    "checkoutVerified": false,
+    "offerCount": 28
   }
 }
