@@ -1,429 +1,1628 @@
 [
   {
     "sourceRow": 1,
+    "ref": "S1",
     "name": "黑松露牛肝菌风味大皇堡",
     "productId": "truffle-whopper",
+    "productIds": [
+      "truffle-whopper"
+    ],
     "priceLabel": "¥34起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "truffle-whopper"
+    ],
+    "variants": [
+      {
+        "variantRef": "S1.1",
+        "name": "黑松露牛肝菌风味大皇堡",
+        "productId": "truffle-whopper",
+        "skuId": "truffle-whopper",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 3400,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 2,
+    "ref": "S2",
     "name": "大皇堡",
     "productId": "whopper",
+    "productIds": [
+      "whopper",
+      "double-whopper",
+      "triple-whopper"
+    ],
     "priceLabel": "¥28.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "whopper",
+      "double-whopper",
+      "triple-whopper"
+    ],
+    "variants": [
+      {
+        "variantRef": "S2.1",
+        "name": "大皇堡",
+        "productId": "whopper",
+        "skuId": "whopper",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2850,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S2.2",
+        "name": "双层大皇堡",
+        "productId": "double-whopper",
+        "skuId": "double-whopper",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 3850,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S2.3",
+        "name": "三层大皇堡",
+        "productId": "triple-whopper",
+        "skuId": "triple-whopper",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 4850,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 3,
+    "ref": "S3",
     "name": "黑松露牛肝菌风味小皇堡",
     "productId": "truffle-whopper-jr",
+    "productIds": [
+      "truffle-whopper-jr"
+    ],
     "priceLabel": "¥19起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "truffle-whopper-jr"
+    ],
+    "variants": [
+      {
+        "variantRef": "S3.1",
+        "name": "黑松露牛肝菌风味小皇堡",
+        "productId": "truffle-whopper-jr",
+        "skuId": "truffle-whopper-jr",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 1900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 4,
+    "ref": "S4",
     "name": "小皇堡",
     "productId": "whopper-jr",
+    "productIds": [
+      "whopper-jr"
+    ],
     "priceLabel": "¥17起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "whopper-jr"
+    ],
+    "variants": [
+      {
+        "variantRef": "S4.1",
+        "name": "小皇堡",
+        "productId": "whopper-jr",
+        "skuId": "whopper-jr",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 1700,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 5,
+    "ref": "S5",
     "name": "牛肉芝士堡",
     "productId": "cheeseburger",
+    "productIds": [
+      "cheeseburger",
+      "double-cheeseburger",
+      "triple-cheeseburger"
+    ],
     "priceLabel": "¥14起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "cheeseburger",
+      "double-cheeseburger",
+      "triple-cheeseburger"
+    ],
+    "variants": [
+      {
+        "variantRef": "S5.1",
+        "name": "牛肉芝士堡",
+        "productId": "cheeseburger",
+        "skuId": "cheeseburger",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 1400,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S5.2",
+        "name": "双层牛肉芝士堡",
+        "productId": "double-cheeseburger",
+        "skuId": "double-cheeseburger",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S5.3",
+        "name": "三层牛肉芝士堡",
+        "productId": "triple-cheeseburger",
+        "skuId": "triple-cheeseburger",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 3000,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 6,
+    "ref": "S6",
     "name": "经典安格斯",
     "productId": "classic-angus",
+    "productIds": [
+      "classic-angus"
+    ],
     "priceLabel": "¥36.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "classic-angus"
+    ],
+    "variants": [
+      {
+        "variantRef": "S6.1",
+        "name": "经典安格斯",
+        "productId": "classic-angus",
+        "skuId": "classic-angus",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 3650,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 7,
+    "ref": "S7",
     "name": "大嘴安格斯",
     "productId": "big-mouth-angus",
+    "productIds": [
+      "big-mouth-angus"
+    ],
     "priceLabel": "¥44.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "big-mouth-angus"
+    ],
+    "variants": [
+      {
+        "variantRef": "S7.1",
+        "name": "大嘴安格斯",
+        "productId": "big-mouth-angus",
+        "skuId": "big-mouth-angus",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 4450,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 8,
+    "ref": "S8",
     "name": "果木风味鸡腿堡",
     "productId": "wood-chicken",
+    "productIds": [
+      "wood-chicken"
+    ],
     "priceLabel": "¥23.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "wood-chicken"
+    ],
+    "variants": [
+      {
+        "variantRef": "S8.1",
+        "name": "果木风味鸡腿堡",
+        "productId": "wood-chicken",
+        "skuId": "wood-chicken",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2350,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 9,
+    "ref": "S9",
     "name": "脆辣皇金鸡腿堡",
     "productId": "spicy-chicken",
+    "productIds": [
+      "spicy-chicken"
+    ],
     "priceLabel": "¥22.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "spicy-chicken"
+    ],
+    "variants": [
+      {
+        "variantRef": "S9.1",
+        "name": "脆辣皇金鸡腿堡",
+        "productId": "spicy-chicken",
+        "skuId": "spicy-chicken",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2250,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 10,
+    "ref": "S10",
     "name": "双层厚鸡堡(果香/麻辣)",
     "productId": "double-chicken",
+    "productIds": [
+      "double-chicken"
+    ],
     "priceLabel": "¥23起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "double-chicken-fruity",
+      "double-chicken-spicy"
+    ],
+    "variants": [
+      {
+        "variantRef": "S10.1",
+        "name": "双层厚鸡堡(果香)",
+        "productId": "double-chicken",
+        "skuId": "double-chicken-fruity",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2300,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S10.2",
+        "name": "双层厚鸡堡(麻辣)",
+        "productId": "double-chicken",
+        "skuId": "double-chicken-spicy",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2300,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 11,
+    "ref": "S11",
     "name": "果香鸡排堡",
     "productId": "fruity-chicken",
+    "productIds": [
+      "fruity-chicken"
+    ],
     "priceLabel": "¥18",
     "pricedSkuIds": [
       "fruity-chicken"
+    ],
+    "variants": [
+      {
+        "variantRef": "S11.1",
+        "name": "果香鸡排堡",
+        "productId": "fruity-chicken",
+        "skuId": "fruity-chicken",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1800,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 12,
+    "ref": "S12",
     "name": "双层鳕鱼堡(番茄)",
     "productId": "double-cod-tomato",
+    "productIds": [
+      "double-cod-tomato"
+    ],
     "priceLabel": "¥23.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "double-cod-tomato"
+    ],
+    "variants": [
+      {
+        "variantRef": "S12.1",
+        "name": "双层鳕鱼堡(番茄)",
+        "productId": "double-cod-tomato",
+        "skuId": "double-cod-tomato",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2350,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 13,
+    "ref": "S13",
     "name": "香脆鳕鱼堡(番茄)",
     "productId": "cod-tomato",
+    "productIds": [
+      "cod-tomato"
+    ],
     "priceLabel": "¥21.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "cod-tomato"
+    ],
+    "variants": [
+      {
+        "variantRef": "S13.1",
+        "name": "香脆鳕鱼堡(番茄)",
+        "productId": "cod-tomato",
+        "skuId": "cod-tomato",
+        "priceSource": "observed_detail",
+        "regularPriceFen": 2150,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 14,
+    "ref": "S14",
     "name": "王道香香鸡(6个)",
     "productId": "crispy-chicken",
+    "productIds": [
+      "crispy-chicken"
+    ],
     "priceLabel": "¥13",
     "pricedSkuIds": [
       "crispy-chicken"
+    ],
+    "variants": [
+      {
+        "variantRef": "S14.1",
+        "name": "王道香香鸡(6个)",
+        "productId": "crispy-chicken",
+        "skuId": "crispy-chicken",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1300,
+        "packQuantity": 6,
+        "packUnit": "个"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 15,
+    "ref": "S15",
     "name": "孜然烧烤风味香骨鸡(3块)",
     "productId": "cumin-chicken",
+    "productIds": [
+      "cumin-chicken"
+    ],
     "priceLabel": "¥12",
     "pricedSkuIds": [
       "cumin-chicken"
+    ],
+    "variants": [
+      {
+        "variantRef": "S15.1",
+        "name": "孜然烧烤风味香骨鸡(3块)",
+        "productId": "cumin-chicken",
+        "skuId": "cumin-chicken",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1200,
+        "packQuantity": 3,
+        "packUnit": "块"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 16,
+    "ref": "S16",
     "name": "王道椒香鸡腿(1个)",
     "productId": "pepper-drumstick",
+    "productIds": [
+      "pepper-drumstick"
+    ],
     "priceLabel": "¥14",
     "pricedSkuIds": [
       "pepper-drumstick"
+    ],
+    "variants": [
+      {
+        "variantRef": "S16.1",
+        "name": "王道椒香鸡腿(1个)",
+        "productId": "pepper-drumstick",
+        "skuId": "pepper-drumstick",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1400,
+        "packQuantity": 1,
+        "packUnit": "个"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 17,
+    "ref": "S17",
     "name": "蒜香酱酱脆鸡翅(2块)",
     "productId": "garlic-wings",
+    "productIds": [
+      "garlic-wings"
+    ],
     "priceLabel": "¥15",
     "pricedSkuIds": [
       "garlic-wings"
+    ],
+    "variants": [
+      {
+        "variantRef": "S17.1",
+        "name": "蒜香酱酱脆鸡翅(2块)",
+        "productId": "garlic-wings",
+        "skuId": "garlic-wings",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1500,
+        "packQuantity": 2,
+        "packUnit": "块"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 18,
+    "ref": "S18",
     "name": "霸王鸡条(鲜辣)(6条)",
     "productId": "chicken-strips",
+    "productIds": [
+      "chicken-strips"
+    ],
     "priceLabel": "¥15",
     "pricedSkuIds": [
       "chicken-strips"
+    ],
+    "variants": [
+      {
+        "variantRef": "S18.1",
+        "name": "霸王鸡条(鲜辣)(6条)",
+        "productId": "chicken-strips",
+        "skuId": "chicken-strips",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1500,
+        "packQuantity": 6,
+        "packUnit": "条"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 19,
+    "ref": "S19",
     "name": "王道嫩香鸡块(5块)",
     "productId": "chicken-nuggets",
+    "productIds": [
+      "chicken-nuggets"
+    ],
     "priceLabel": "¥14起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "chicken-nuggets",
+      "chicken-nuggets-10"
+    ],
+    "variants": [
+      {
+        "variantRef": "S19.1",
+        "name": "王道嫩香鸡块(5块)",
+        "productId": "chicken-nuggets",
+        "skuId": "chicken-nuggets",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1400,
+        "packQuantity": 5,
+        "packUnit": "块"
+      },
+      {
+        "variantRef": "S19.2",
+        "name": "王道嫩香鸡块(10块)",
+        "productId": "chicken-nuggets",
+        "skuId": "chicken-nuggets-10",
+        "priceSource": "observed_option",
+        "regularPriceFen": 2500,
+        "packQuantity": 10,
+        "packUnit": "块"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 20,
+    "ref": "S20",
     "name": "芝士牛肉酱粗薯条",
     "productId": "beef-cheese-fries",
+    "productIds": [
+      "beef-cheese-fries"
+    ],
     "priceLabel": "¥15",
     "pricedSkuIds": [
       "beef-cheese-fries"
+    ],
+    "variants": [
+      {
+        "variantRef": "S20.1",
+        "name": "芝士牛肉酱粗薯条",
+        "productId": "beef-cheese-fries",
+        "skuId": "beef-cheese-fries",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1500,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
     ],
     "issues": []
   },
   {
     "sourceRow": 21,
-    "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
-    "productId": "fries-ice-cream",
-    "priceLabel": "¥15",
-    "pricedSkuIds": [
-      "fries-ice-cream"
-    ],
-    "issues": []
-  },
-  {
-    "sourceRow": 22,
+    "ref": "S21",
     "name": "薯霸王",
     "productId": "fries",
+    "productIds": [
+      "fries"
+    ],
     "priceLabel": "¥10起",
     "pricedSkuIds": [
       "fries-s",
       "fries-m",
       "fries-l"
     ],
+    "variants": [
+      {
+        "variantRef": "S21.1",
+        "name": "薯霸王(小)",
+        "productId": "fries",
+        "skuId": "fries-s",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1000,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S21.2",
+        "name": "薯霸王(中)",
+        "productId": "fries",
+        "skuId": "fries-m",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1300,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S21.3",
+        "name": "薯霸王(大)",
+        "productId": "fries",
+        "skuId": "fries-l",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1500,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 22,
+    "ref": "S22",
+    "name": "红薯条",
+    "productId": "sweet-potato-fries",
+    "productIds": [
+      "sweet-potato-fries"
+    ],
+    "priceLabel": "¥12",
+    "pricedSkuIds": [
+      "sweet-potato-fries"
+    ],
+    "variants": [
+      {
+        "variantRef": "S22.1",
+        "name": "红薯条",
+        "productId": "sweet-potato-fries",
+        "skuId": "sweet-potato-fries",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
     "issues": []
   },
   {
     "sourceRow": 23,
+    "ref": "S23",
     "name": "洋葱圈",
     "productId": "onion-rings",
+    "productIds": [
+      "onion-rings"
+    ],
     "priceLabel": "¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "onion-rings-5",
+      "onion-rings-8"
+    ],
+    "variants": [
+      {
+        "variantRef": "S23.1",
+        "name": "洋葱圈(5个)",
+        "productId": "onion-rings",
+        "skuId": "onion-rings-5",
+        "priceSource": "observed_option",
+        "regularPriceFen": 800,
+        "packQuantity": 5,
+        "packUnit": "个"
+      },
+      {
+        "variantRef": "S23.2",
+        "name": "洋葱圈(8个)",
+        "productId": "onion-rings",
+        "skuId": "onion-rings-8",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1100,
+        "packQuantity": 8,
+        "packUnit": "个"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 24,
+    "ref": "S24",
     "name": "脆皮坚果新地",
     "productId": "nut-sundae",
+    "productIds": [
+      "nut-sundae",
+      "nut-sundae-pair"
+    ],
     "priceLabel": "¥12起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "nut-sundae",
+      "nut-sundae-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S24.1",
+        "name": "脆皮坚果新地",
+        "productId": "nut-sundae",
+        "skuId": "nut-sundae",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S24.2",
+        "name": "脆皮坚果新地×2",
+        "productId": "nut-sundae-pair",
+        "skuId": "nut-sundae-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1800,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 25,
+    "ref": "S25",
     "name": "颗颗莓莓新地",
     "productId": "berry-sundae",
+    "productIds": [
+      "berry-sundae",
+      "berry-sundae-pair"
+    ],
     "priceLabel": "¥12起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "berry-sundae",
+      "berry-sundae-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S25.1",
+        "name": "颗颗莓莓新地",
+        "productId": "berry-sundae",
+        "skuId": "berry-sundae",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S25.2",
+        "name": "颗颗莓莓新地×2",
+        "productId": "berry-sundae-pair",
+        "skuId": "berry-sundae-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1800,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 26,
+    "ref": "S26",
     "name": "北海道风味华夫筒",
     "productId": "waffle-cone",
+    "productIds": [
+      "waffle-cone",
+      "waffle-cone-pair"
+    ],
     "priceLabel": "¥5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "waffle-cone",
+      "waffle-cone-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S26.1",
+        "name": "北海道风味华夫筒",
+        "productId": "waffle-cone",
+        "skuId": "waffle-cone",
+        "priceSource": "observed_option",
+        "regularPriceFen": 500,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S26.2",
+        "name": "北海道风味华夫筒×2",
+        "productId": "waffle-cone-pair",
+        "skuId": "waffle-cone-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 700,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 27,
+    "ref": "S27",
     "name": "玩味双拼派(2个)",
     "productId": "pie-duo",
+    "productIds": [
+      "pie-duo",
+      "pie-duo-pair"
+    ],
     "priceLabel": "¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "pie-duo",
+      "pie-duo-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S27.1",
+        "name": "玩味双拼派(2个)",
+        "productId": "pie-duo",
+        "skuId": "pie-duo",
+        "priceSource": "observed_option",
+        "regularPriceFen": 800,
+        "packQuantity": 2,
+        "packUnit": "个"
+      },
+      {
+        "variantRef": "S27.2",
+        "name": "玩味双拼派(4个)",
+        "productId": "pie-duo-pair",
+        "skuId": "pie-duo-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 4,
+        "packUnit": "个"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 28,
+    "ref": "S28",
     "name": "酷黑巧心派（1个）",
     "productId": "chocolate-pie",
+    "productIds": [
+      "chocolate-pie",
+      "chocolate-pie-pair"
+    ],
     "priceLabel": "¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "chocolate-pie",
+      "chocolate-pie-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S28.1",
+        "name": "酷黑巧心派（1个）",
+        "productId": "chocolate-pie",
+        "skuId": "chocolate-pie",
+        "priceSource": "observed_option",
+        "regularPriceFen": 800,
+        "packQuantity": 1,
+        "packUnit": "个"
+      },
+      {
+        "variantRef": "S28.2",
+        "name": "酷黑巧心派×2",
+        "productId": "chocolate-pie-pair",
+        "skuId": "chocolate-pie-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 29,
-    "name": "国王浓浓澳白",
-    "productId": "flat-white",
-    "priceLabel": "¥21¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "ref": "S29",
+    "name": "乳酸菌风味气泡美式",
+    "productId": "sparkling-americano",
+    "productIds": [
+      "sparkling-americano"
+    ],
+    "priceLabel": "¥16",
+    "pricedSkuIds": [
+      "sparkling-americano"
+    ],
+    "variants": [
+      {
+        "variantRef": "S29.1",
+        "name": "乳酸菌风味气泡美式",
+        "productId": "sparkling-americano",
+        "skuId": "sparkling-americano",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1600,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 30,
-    "name": "冰国王浓浓澳白",
-    "productId": "iced-flat-white",
+    "ref": "S30",
+    "name": "国王浓浓澳白",
+    "productId": "flat-white",
+    "productIds": [
+      "flat-white"
+    ],
     "priceLabel": "¥21¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "pricedSkuIds": [
+      "flat-white-m",
+      "flat-white-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S30.1",
+        "name": "国王浓浓澳白(中杯)",
+        "productId": "flat-white",
+        "skuId": "flat-white-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2100,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1300
+      },
+      {
+        "variantRef": "S30.2",
+        "name": "国王浓浓澳白(大杯)",
+        "productId": "flat-white",
+        "skuId": "flat-white-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2300,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1500
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 31,
-    "name": "国王浓浓拿铁",
-    "productId": "latte",
-    "priceLabel": "¥19¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "ref": "S31",
+    "name": "冰国王浓浓澳白",
+    "productId": "iced-flat-white",
+    "productIds": [
+      "iced-flat-white"
+    ],
+    "priceLabel": "¥21¥8起",
+    "pricedSkuIds": [
+      "iced-flat-white-m",
+      "iced-flat-white-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S31.1",
+        "name": "冰国王浓浓澳白(中杯)",
+        "productId": "iced-flat-white",
+        "skuId": "iced-flat-white-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2100,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1300
+      },
+      {
+        "variantRef": "S31.2",
+        "name": "冰国王浓浓澳白(大杯)",
+        "productId": "iced-flat-white",
+        "skuId": "iced-flat-white-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2300,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1500
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 32,
-    "name": "冰国王浓浓拿铁",
-    "productId": "iced-latte",
-    "priceLabel": "¥19¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "ref": "S32",
+    "name": "国王浓浓拿铁",
+    "productId": "latte",
+    "productIds": [
+      "latte"
+    ],
+    "priceLabel": "¥14¥8起",
+    "pricedSkuIds": [
+      "latte-s",
+      "latte-m",
+      "latte-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S32.1",
+        "name": "国王浓浓拿铁（小胖杯)",
+        "productId": "latte",
+        "skuId": "latte-s",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1400,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 600
+      },
+      {
+        "variantRef": "S32.2",
+        "name": "国王浓浓拿铁(中杯)",
+        "productId": "latte",
+        "skuId": "latte-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1900,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1100
+      },
+      {
+        "variantRef": "S32.3",
+        "name": "国王浓浓拿铁(大杯)",
+        "productId": "latte",
+        "skuId": "latte-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2200,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1400
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 33,
-    "name": "国王浓浓美式",
-    "productId": "americano",
-    "priceLabel": "¥10¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "ref": "S33",
+    "name": "冰国王浓浓拿铁",
+    "productId": "iced-latte",
+    "productIds": [
+      "iced-latte"
+    ],
+    "priceLabel": "¥19¥8起",
+    "pricedSkuIds": [
+      "iced-latte-m",
+      "iced-latte-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S33.1",
+        "name": "冰国王浓浓拿铁(中杯)",
+        "productId": "iced-latte",
+        "skuId": "iced-latte-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1900,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1100
+      },
+      {
+        "variantRef": "S33.2",
+        "name": "冰国王浓浓拿铁(大杯)",
+        "productId": "iced-latte",
+        "skuId": "iced-latte-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 2200,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1400
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 34,
-    "name": "冰国王浓浓美式",
-    "productId": "iced-americano",
-    "priceLabel": "¥15¥8起",
-    "pricedSkuIds": [],
-    "issues": [
-      "dual_price"
-    ]
+    "ref": "S34",
+    "name": "国王浓浓卡布基诺",
+    "productId": "cappuccino",
+    "productIds": [
+      "cappuccino"
+    ],
+    "priceLabel": "¥19起",
+    "pricedSkuIds": [
+      "cappuccino-m"
+    ],
+    "variants": [
+      {
+        "variantRef": "S34.1",
+        "name": "国王浓浓卡布基诺(中杯)",
+        "productId": "cappuccino",
+        "skuId": "cappuccino-m",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 35,
-    "name": "无糖柠檬风味红茶",
-    "productId": "zero-lemon-tea",
-    "priceLabel": "¥12.5起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "ref": "S35",
+    "name": "国王浓浓美式",
+    "productId": "americano",
+    "productIds": [
+      "americano"
+    ],
+    "priceLabel": "¥10¥8起",
+    "pricedSkuIds": [
+      "americano-s",
+      "americano-m",
+      "americano-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S35.1",
+        "name": "国王浓浓美式(小胖杯)",
+        "productId": "americano",
+        "skuId": "americano-s",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1000,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 200
+      },
+      {
+        "variantRef": "S35.2",
+        "name": "国王浓浓美式(中杯)",
+        "productId": "americano",
+        "skuId": "americano-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1500,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 700
+      },
+      {
+        "variantRef": "S35.3",
+        "name": "国王浓浓美式(大杯)",
+        "productId": "americano",
+        "skuId": "americano-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1800,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1000
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 36,
-    "name": "西柚风味气泡饮(0糖0卡)",
-    "productId": "grapefruit-soda",
-    "priceLabel": "¥12起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "ref": "S36",
+    "name": "冰国王浓浓美式",
+    "productId": "iced-americano",
+    "productIds": [
+      "iced-americano"
+    ],
+    "priceLabel": "¥15¥8起",
+    "pricedSkuIds": [
+      "iced-americano-m",
+      "iced-americano-l"
+    ],
+    "variants": [
+      {
+        "variantRef": "S36.1",
+        "name": "冰国王浓浓美式(中杯)",
+        "productId": "iced-americano",
+        "skuId": "iced-americano-m",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1500,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 700
+      },
+      {
+        "variantRef": "S36.2",
+        "name": "冰国王浓浓美式(大杯)",
+        "productId": "iced-americano",
+        "skuId": "iced-americano-l",
+        "priceSource": "observed_card_selection",
+        "regularPriceFen": 1800,
+        "packQuantity": 1,
+        "packUnit": "份",
+        "cardPriceFen": 800,
+        "discountFen": 1000
+      }
+    ],
+    "issues": []
   },
   {
     "sourceRow": 37,
+    "ref": "S37",
+    "name": "乳酸菌风味气泡饮",
+    "productId": "lactic-soda",
+    "productIds": [
+      "lactic-soda"
+    ],
+    "priceLabel": "¥13.5",
+    "pricedSkuIds": [
+      "lactic-soda"
+    ],
+    "variants": [
+      {
+        "variantRef": "S37.1",
+        "name": "乳酸菌风味气泡饮",
+        "productId": "lactic-soda",
+        "skuId": "lactic-soda",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 1350,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 38,
+    "ref": "S38",
+    "name": "无糖柠檬风味红茶",
+    "productId": "zero-lemon-tea",
+    "productIds": [
+      "zero-lemon-tea",
+      "zero-lemon-tea-pair"
+    ],
+    "priceLabel": "¥12.5起",
+    "pricedSkuIds": [
+      "zero-lemon-tea",
+      "zero-lemon-tea-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S38.1",
+        "name": "无糖柠檬风味红茶",
+        "productId": "zero-lemon-tea",
+        "skuId": "zero-lemon-tea",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1250,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S38.2",
+        "name": "无糖柠檬风味红茶X2",
+        "productId": "zero-lemon-tea-pair",
+        "skuId": "zero-lemon-tea-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1870,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 39,
+    "ref": "S39",
+    "name": "西柚风味气泡饮(0糖0卡)",
+    "productId": "grapefruit-soda",
+    "productIds": [
+      "grapefruit-soda",
+      "grapefruit-soda-pair"
+    ],
+    "priceLabel": "¥12起",
+    "pricedSkuIds": [
+      "grapefruit-soda",
+      "grapefruit-soda-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S39.1",
+        "name": "西柚风味气泡饮(0糖0卡)",
+        "productId": "grapefruit-soda",
+        "skuId": "grapefruit-soda",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S39.2",
+        "name": "西柚风味气泡饮(0糖0卡)x2",
+        "productId": "grapefruit-soda-pair",
+        "skuId": "grapefruit-soda-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1800,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 40,
+    "ref": "S40",
+    "name": "美汁源橙汁",
+    "productId": "orange-juice",
+    "productIds": [
+      "orange-juice",
+      "orange-juice-pair"
+    ],
+    "priceLabel": "¥12.5起",
+    "pricedSkuIds": [
+      "orange-juice",
+      "orange-juice-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S40.1",
+        "name": "美汁源橙汁",
+        "productId": "orange-juice",
+        "skuId": "orange-juice",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1250,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S40.2",
+        "name": "美汁源橙汁x2",
+        "productId": "orange-juice-pair",
+        "skuId": "orange-juice-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1870,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 41,
+    "ref": "S41",
     "name": "可口可乐",
     "productId": "cola",
+    "productIds": [
+      "cola"
+    ],
     "priceLabel": "¥9起",
     "pricedSkuIds": [
       "cola-s",
       "cola-m",
       "cola-l"
     ],
+    "variants": [
+      {
+        "variantRef": "S41.1",
+        "name": "可口可乐(小)",
+        "productId": "cola",
+        "skuId": "cola-s",
+        "priceSource": "observed_option",
+        "regularPriceFen": 900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S41.2",
+        "name": "可口可乐(中)",
+        "productId": "cola",
+        "skuId": "cola-m",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1000,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S41.3",
+        "name": "可口可乐(大)",
+        "productId": "cola",
+        "skuId": "cola-l",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
     "issues": []
   },
   {
-    "sourceRow": 38,
+    "sourceRow": 42,
+    "ref": "S42",
     "name": "无糖可口可乐",
     "productId": "cola-zero",
+    "productIds": [
+      "cola-zero"
+    ],
     "priceLabel": "¥9起",
     "pricedSkuIds": [
       "cola-zero-s",
       "cola-zero-m",
       "cola-zero-l"
     ],
+    "variants": [
+      {
+        "variantRef": "S42.1",
+        "name": "无糖可口可乐(小)",
+        "productId": "cola-zero",
+        "skuId": "cola-zero-s",
+        "priceSource": "observed_option",
+        "regularPriceFen": 900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S42.2",
+        "name": "无糖可口可乐(中)",
+        "productId": "cola-zero",
+        "skuId": "cola-zero-m",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1000,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S42.3",
+        "name": "无糖可口可乐(大)",
+        "productId": "cola-zero",
+        "skuId": "cola-zero-l",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
     "issues": []
   },
   {
-    "sourceRow": 39,
+    "sourceRow": 43,
+    "ref": "S43",
     "name": "雪碧",
     "productId": "sprite",
+    "productIds": [
+      "sprite"
+    ],
     "priceLabel": "¥9起",
     "pricedSkuIds": [
       "sprite-s",
       "sprite-m",
       "sprite-l"
     ],
+    "variants": [
+      {
+        "variantRef": "S43.1",
+        "name": "雪碧(小)",
+        "productId": "sprite",
+        "skuId": "sprite-s",
+        "priceSource": "observed_option",
+        "regularPriceFen": 900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S43.2",
+        "name": "雪碧(中)",
+        "productId": "sprite",
+        "skuId": "sprite-m",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1000,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S43.3",
+        "name": "雪碧(大)",
+        "productId": "sprite",
+        "skuId": "sprite-l",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
     "issues": []
   },
   {
-    "sourceRow": 40,
+    "sourceRow": 44,
+    "ref": "S44",
+    "name": "纯悦水(瓶装)",
+    "productId": "water",
+    "productIds": [
+      "water"
+    ],
+    "priceLabel": "¥5",
+    "pricedSkuIds": [
+      "water"
+    ],
+    "variants": [
+      {
+        "variantRef": "S44.1",
+        "name": "纯悦水(瓶装)",
+        "productId": "water",
+        "skuId": "water",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 500,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "sourceRow": 45,
+    "ref": "S45",
     "name": "蜂蜜味路易波士花草茶(热)",
     "productId": "rooibos",
+    "productIds": [
+      "rooibos",
+      "rooibos-pair"
+    ],
     "priceLabel": "¥12起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "rooibos",
+      "rooibos-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S45.1",
+        "name": "蜂蜜味路易波士花草茶(热)",
+        "productId": "rooibos",
+        "skuId": "rooibos",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S45.2",
+        "name": "蜂蜜味路易波士花草茶x2(热)",
+        "productId": "rooibos-pair",
+        "skuId": "rooibos-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1800,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
-    "sourceRow": 41,
+    "sourceRow": 46,
+    "ref": "S46",
     "name": "豪门伯爵红茶(热)",
     "productId": "earl-grey",
+    "productIds": [
+      "earl-grey",
+      "earl-grey-pair"
+    ],
     "priceLabel": "¥12起",
-    "pricedSkuIds": [],
-    "issues": [
-      "starting_price"
-    ]
+    "pricedSkuIds": [
+      "earl-grey",
+      "earl-grey-pair"
+    ],
+    "variants": [
+      {
+        "variantRef": "S46.1",
+        "name": "豪门伯爵红茶(热)",
+        "productId": "earl-grey",
+        "skuId": "earl-grey",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1200,
+        "packQuantity": 1,
+        "packUnit": "份"
+      },
+      {
+        "variantRef": "S46.2",
+        "name": "豪门伯爵红茶x2(热)",
+        "productId": "earl-grey-pair",
+        "skuId": "earl-grey-pair",
+        "priceSource": "observed_option",
+        "regularPriceFen": 1800,
+        "packQuantity": 2,
+        "packUnit": "份"
+      }
+    ],
+    "issues": []
   },
   {
-    "sourceRow": 42,
+    "sourceRow": 47,
+    "ref": "S47",
     "name": "臻选豆浆(热)",
     "productId": "soy",
+    "productIds": [
+      "soy"
+    ],
     "priceLabel": "¥9",
     "pricedSkuIds": [
       "soy"
+    ],
+    "variants": [
+      {
+        "variantRef": "S47.1",
+        "name": "臻选豆浆(热)",
+        "productId": "soy",
+        "skuId": "soy",
+        "priceSource": "observed_menu",
+        "regularPriceFen": 900,
+        "packQuantity": 1,
+        "packUnit": "份"
+      }
     ],
     "issues": []
   }

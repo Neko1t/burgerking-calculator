@@ -1,15 +1,194 @@
 [
   {
-    "name": "双层厚堡三件套",
+    "id": "official.weekend-7",
+    "name": "周末大放价随心搭7件5折",
     "platform": "official",
-    "priceFen": 2190,
-    "sourceRow": 7,
-    "id": "official.double-stack",
-    "items": [
-      "fries-m",
-      "cola-m"
-    ],
+    "sourceRow": 1,
+    "requirements": {
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "period": "正餐时段",
+      "mayPauseOnPublicHolidays": true,
+      "participatingStoresOnly": true,
+      "extraIngredientsDiscounted": false
+    },
+    "disabled": true,
+    "activity": {
+      "choose": 7,
+      "payPercent": 50,
+      "rounding": null,
+      "options": [
+        {
+          "foodId": "truffle-whopper-jr",
+          "unitFen": 1900
+        },
+        {
+          "foodId": "double-chicken-fruity",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "double-chicken-spicy",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "spicy-chicken",
+          "unitFen": 2250
+        },
+        {
+          "foodId": "whopper",
+          "unitFen": 2850
+        },
+        {
+          "foodId": "cod-tomato",
+          "unitFen": 2150
+        },
+        {
+          "foodId": "cheeseburger",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "whopper-jr",
+          "unitFen": 1700
+        },
+        {
+          "foodId": "wood-chicken",
+          "unitFen": 2350
+        },
+        {
+          "foodId": "pie-duo",
+          "unitFen": 800
+        },
+        {
+          "foodId": "chocolate-pie",
+          "unitFen": 800
+        },
+        {
+          "foodId": "nut-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "berry-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "beef-cheese-fries",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "crispy-chicken",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "garlic-wings",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "cumin-chicken",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "sweet-potato-fries",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "fries-m",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "onion-rings-8",
+          "unitFen": 1100
+        },
+        {
+          "foodId": "chicken-nuggets",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "pepper-drumstick",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "chicken-strips",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "lactic-soda",
+          "unitFen": 1350
+        },
+        {
+          "foodId": "zero-lemon-tea",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "grapefruit-soda",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "cola-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "cola-zero-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "orange-juice-m",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "sparkling-americano",
+          "unitFen": 1600
+        },
+        {
+          "foodId": "americano-m",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "iced-americano-m",
+          "unitFen": 1500
+        }
+      ],
+      "quotes": [
+        {
+          "id": "pie-duox7",
+          "items": [
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo"
+          ],
+          "subtotalFen": 5600,
+          "priceFen": 2800
+        }
+      ]
+    }
+  },
+  {
+    "id": "official.beef-chicken-duo",
+    "name": "有牛有鸡双人餐六件套",
+    "platform": "official",
+    "sourceRow": 2,
+    "priceFen": 5890,
+    "items": [],
     "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "truffle-whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper",
+            "extraFen": 0
+          }
+        ]
+      },
       {
         "choose": 1,
         "options": [
@@ -18,68 +197,608 @@
             "extraFen": 0
           },
           {
-            "foodId": "double-cheeseburger",
-            "extraFen": 300
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
           }
         ]
-      }
-    ]
-  },
-  {
-    "name": "随心配1+1超值套餐",
-    "platform": "official",
-    "priceFen": 1290,
-    "sourceRow": 35,
-    "id": "official.pick-1-1",
-    "requirements": {
-      "days": "工作日",
-      "excludes": [
-        "法定节假日",
-        "早餐时段"
-      ],
-      "source_use_text": "堂食供应",
-      "participating_stores_only": true
-    },
-    "disabled": true,
-    "groups": [
+      },
       {
         "choose": 1,
         "options": [
           {
-            "foodId": "cheeseburger",
+            "foodId": "pie-duo",
             "extraFen": 0
           },
           {
-            "foodId": "fruity-chicken",
+            "foodId": "fries-m",
             "extraFen": 0
           },
           {
-            "foodId": "whopper-jr",
-            "extraFen": 190
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
           },
           {
-            "foodId": "cod-tomato",
-            "extraFen": 190
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
           },
           {
             "foodId": "crispy-chicken",
             "extraFen": 0
           },
           {
-            "foodId": "pepper-drumstick",
+            "foodId": "cumin-chicken",
             "extraFen": 0
           },
           {
-            "foodId": "chicken-nuggets",
+            "foodId": "sweet-potato-fries",
             "extraFen": 0
           },
           {
             "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.chicken-bucket-5",
+    "name": "王牌炸鸡桶(5拼)",
+    "platform": "official",
+    "sourceRow": 3,
+    "priceFen": 3990,
+    "items": [
+      "garlic-wings",
+      "pepper-drumstick"
+    ],
+    "groups": [
+      {
+        "choose": 3,
+        "options": [
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 0,
+            "maxQuantity": 3
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      }
+    ]
+  },
+  {
+    "id": "official.truffle-jr-four",
+    "name": "黑松露牛肝菌风味小皇堡四件套",
+    "platform": "official",
+    "sourceRow": 4,
+    "priceFen": 2990,
+    "items": [
+      "truffle-whopper-jr"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "beef-cheese-fries",
             "extraFen": 0
           },
           {
             "foodId": "fries-m",
             "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.truffle-whopper-three",
+    "name": "黑松露牛肝菌风味大皇堡三件套",
+    "platform": "official",
+    "sourceRow": 5,
+    "priceFen": 3990,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "truffle-whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
           },
           {
             "foodId": "onion-rings-8",
@@ -103,11 +822,623 @@
             "extraFen": 0
           },
           {
-            "foodId": "nut-sundae",
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
             "extraFen": 0
           },
           {
-            "foodId": "berry-sundae",
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.collab-whopper-four",
+    "name": "明星周边联名餐大皇堡新品四件套",
+    "platform": "official",
+    "sourceRow": 6,
+    "priceFen": 4590,
+    "items": [
+      "onion-rings-5",
+      "chicken-nuggets"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "truffle-whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "description": "含非食品赠品 潘玮柏仿黑胶尺寸大卡套装，以门店库存为准"
+  },
+  {
+    "id": "official.weekend-6",
+    "name": "周末大放价随心搭6件6折",
+    "platform": "official",
+    "sourceRow": 7,
+    "requirements": {
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "period": "正餐时段",
+      "mayPauseOnPublicHolidays": true,
+      "participatingStoresOnly": true,
+      "extraIngredientsDiscounted": false
+    },
+    "disabled": true,
+    "activity": {
+      "choose": 6,
+      "payPercent": 60,
+      "rounding": null,
+      "options": [
+        {
+          "foodId": "truffle-whopper-jr",
+          "unitFen": 1900
+        },
+        {
+          "foodId": "double-chicken-fruity",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "double-chicken-spicy",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "spicy-chicken",
+          "unitFen": 2250
+        },
+        {
+          "foodId": "whopper",
+          "unitFen": 2850
+        },
+        {
+          "foodId": "cod-tomato",
+          "unitFen": 2150
+        },
+        {
+          "foodId": "cheeseburger",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "whopper-jr",
+          "unitFen": 1700
+        },
+        {
+          "foodId": "wood-chicken",
+          "unitFen": 2350
+        },
+        {
+          "foodId": "pie-duo",
+          "unitFen": 800
+        },
+        {
+          "foodId": "chocolate-pie",
+          "unitFen": 800
+        },
+        {
+          "foodId": "nut-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "berry-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "beef-cheese-fries",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "crispy-chicken",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "garlic-wings",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "cumin-chicken",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "sweet-potato-fries",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "fries-m",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "onion-rings-8",
+          "unitFen": 1100
+        },
+        {
+          "foodId": "chicken-nuggets",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "pepper-drumstick",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "chicken-strips",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "lactic-soda",
+          "unitFen": 1350
+        },
+        {
+          "foodId": "zero-lemon-tea",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "grapefruit-soda",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "cola-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "cola-zero-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "orange-juice-m",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "sparkling-americano",
+          "unitFen": 1600
+        },
+        {
+          "foodId": "americano-m",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "iced-americano-m",
+          "unitFen": 1500
+        }
+      ],
+      "quotes": [
+        {
+          "id": "chocolate-piex6",
+          "items": [
+            "chocolate-pie",
+            "chocolate-pie",
+            "chocolate-pie",
+            "chocolate-pie",
+            "chocolate-pie",
+            "chocolate-pie"
+          ],
+          "subtotalFen": 4800,
+          "priceFen": 2880
+        }
+      ]
+    }
+  },
+  {
+    "id": "official.weekend-5",
+    "name": "周末大放价随心搭5件65折",
+    "platform": "official",
+    "sourceRow": 8,
+    "requirements": {
+      "isoWeekdays": [
+        5,
+        6,
+        7
+      ],
+      "period": "正餐时段",
+      "mayPauseOnPublicHolidays": true,
+      "participatingStoresOnly": true,
+      "extraIngredientsDiscounted": false
+    },
+    "disabled": true,
+    "activity": {
+      "choose": 5,
+      "payPercent": 65,
+      "rounding": null,
+      "options": [
+        {
+          "foodId": "truffle-whopper-jr",
+          "unitFen": 1900
+        },
+        {
+          "foodId": "double-chicken-fruity",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "double-chicken-spicy",
+          "unitFen": 2300
+        },
+        {
+          "foodId": "spicy-chicken",
+          "unitFen": 2250
+        },
+        {
+          "foodId": "whopper",
+          "unitFen": 2850
+        },
+        {
+          "foodId": "cod-tomato",
+          "unitFen": 2150
+        },
+        {
+          "foodId": "cheeseburger",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "whopper-jr",
+          "unitFen": 1700
+        },
+        {
+          "foodId": "wood-chicken",
+          "unitFen": 2350
+        },
+        {
+          "foodId": "pie-duo",
+          "unitFen": 800
+        },
+        {
+          "foodId": "chocolate-pie",
+          "unitFen": 800
+        },
+        {
+          "foodId": "nut-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "berry-sundae",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "beef-cheese-fries",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "crispy-chicken",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "garlic-wings",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "cumin-chicken",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "sweet-potato-fries",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "fries-m",
+          "unitFen": 1300
+        },
+        {
+          "foodId": "onion-rings-8",
+          "unitFen": 1100
+        },
+        {
+          "foodId": "chicken-nuggets",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "pepper-drumstick",
+          "unitFen": 1400
+        },
+        {
+          "foodId": "chicken-strips",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "lactic-soda",
+          "unitFen": 1350
+        },
+        {
+          "foodId": "zero-lemon-tea",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "grapefruit-soda",
+          "unitFen": 1200
+        },
+        {
+          "foodId": "cola-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "cola-zero-m",
+          "unitFen": 1000
+        },
+        {
+          "foodId": "orange-juice-m",
+          "unitFen": 1250
+        },
+        {
+          "foodId": "sparkling-americano",
+          "unitFen": 1600
+        },
+        {
+          "foodId": "americano-m",
+          "unitFen": 1500
+        },
+        {
+          "foodId": "iced-americano-m",
+          "unitFen": 1500
+        }
+      ],
+      "quotes": [
+        {
+          "id": "pie-duox5",
+          "items": [
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo"
+          ],
+          "subtotalFen": 4000,
+          "priceFen": 2600
+        },
+        {
+          "id": "pie-duox4+wood-chickenx1",
+          "items": [
+            "wood-chicken",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo"
+          ],
+          "subtotalFen": 5550,
+          "priceFen": 3600
+        },
+        {
+          "id": "pie-duox3+wood-chickenx2",
+          "items": [
+            "wood-chicken",
+            "wood-chicken",
+            "pie-duo",
+            "pie-duo",
+            "pie-duo"
+          ],
+          "subtotalFen": 7100,
+          "priceFen": 4610
+        }
+      ]
+    }
+  },
+  {
+    "id": "official.feast-four",
+    "name": "吃堡喝足四件套",
+    "platform": "official",
+    "sourceRow": 9,
+    "priceFen": 2990,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cod-tomato",
+            "extraFen": 200
+          },
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "triple-cheeseburger",
+            "extraFen": 600
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
             "extraFen": 0
           },
           {
@@ -115,39 +1446,5137 @@
             "extraFen": 0
           },
           {
-            "foodId": "grapefruit-soda",
+            "foodId": "nut-sundae",
             "extraFen": 0
           },
           {
-            "foodId": "iced-americano-m",
+            "foodId": "berry-sundae",
             "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
           },
           {
             "foodId": "americano-m",
-            "extraFen": 0
+            "extraFen": 400
           },
           {
-            "foodId": "iced-latte-m",
-            "extraFen": 250
+            "foodId": "iced-americano-m",
+            "extraFen": 400
           },
           {
             "foodId": "latte-m",
-            "extraFen": 250
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
           }
         ]
       }
     ]
   },
   {
+    "id": "official.double-stack",
+    "name": "双层厚堡三件套",
+    "platform": "official",
+    "sourceRow": 10,
+    "priceFen": 2190,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 300
+          },
+          {
+            "foodId": "double-cod-tomato",
+            "extraFen": 200
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.king.double-stack",
+    "name": "国王卡双层厚鸡堡三件套开卡赠鸡腿",
+    "platform": "official",
+    "sourceRow": 11,
+    "priceFen": 2190,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-l",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    },
+    "description": "开卡赠鸡腿有额外条件，未计入套餐食品。"
+  },
+  {
+    "id": "official.spicy-chicken-three",
+    "name": "脆辣皇金鸡腿堡三件套",
+    "platform": "official",
+    "sourceRow": 12,
+    "priceFen": 3350,
+    "items": [
+      "spicy-chicken"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.king.chicken-four",
+    "name": "国王卡精选鸡腿堡四件套",
+    "platform": "official",
+    "sourceRow": 13,
+    "priceFen": 2890,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.whopper-three",
+    "name": "国王卡大皇堡三件套",
+    "platform": "official",
+    "sourceRow": 14,
+    "priceFen": 2990,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-whopper",
+            "extraFen": 1000
+          },
+          {
+            "foodId": "triple-whopper",
+            "extraFen": 2000
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.big-mouth-three",
+    "name": "国王卡大嘴安格斯三件套",
+    "platform": "official",
+    "sourceRow": 15,
+    "priceFen": 4000,
+    "items": [
+      "big-mouth-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.chicken-box-4",
+    "name": "王牌炸鸡盒(4拼)",
+    "platform": "official",
+    "sourceRow": 16,
+    "priceFen": 2990,
+    "items": [
+      "garlic-wings"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 100
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 500
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.garlic-wings-eight",
+    "name": "酱酱脆鸡翅八翅鸡盒",
+    "platform": "official",
+    "sourceRow": 17,
+    "priceFen": 4190,
+    "items": [
+      "garlic-wings",
+      "garlic-wings",
+      "garlic-wings",
+      "garlic-wings"
+    ],
+    "groups": []
+  },
+  {
+    "id": "official.chicken-bucket-10",
+    "name": "王牌炸鸡桶(10拼)",
+    "platform": "official",
+    "sourceRow": 18,
+    "priceFen": 6990,
+    "items": [
+      "garlic-wings",
+      "garlic-wings",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "cumin-chicken",
+      "cumin-chicken",
+      "chicken-strips",
+      "chicken-nuggets",
+      "cola-m",
+      "cola-m"
+    ],
+    "groups": []
+  },
+  {
+    "id": "official.duo-six",
+    "name": "精选双人餐六件套",
+    "platform": "official",
+    "sourceRow": 19,
+    "priceFen": 5390,
+    "items": [
+      "whopper"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-chicken-spicy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cod-tomato",
+            "extraFen": 0
+          },
+          {
+            "foodId": "whopper",
+            "extraFen": 450
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.party-ten",
+    "name": "欢聚桶三人餐10件套",
+    "platform": "official",
+    "sourceRow": 20,
+    "priceFen": 6990,
+    "items": [],
+    "groups": [
+      {
+        "choose": 3,
+        "options": [
+          {
+            "foodId": "whopper-jr",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "fruity-chicken",
+            "extraFen": 0,
+            "maxQuantity": 3
+          },
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 100,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cod-tomato",
+            "extraFen": 0,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      },
+      {
+        "choose": 4,
+        "options": [
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 0,
+            "maxQuantity": 4
+          }
+        ],
+        "allowRepeat": true
+      },
+      {
+        "choose": 3,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0,
+            "maxQuantity": 3
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      }
+    ]
+  },
+  {
+    "id": "official.king.weekend-duo",
+    "name": "国王卡周末双人分享餐8件套",
+    "platform": "official",
+    "sourceRow": 21,
+    "priceFen": 11450,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 200
+          },
+          {
+            "foodId": "double-chicken-fruity",
+            "extraFen": 0
+          },
+          {
+            "foodId": "spicy-chicken",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 100
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 200
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 100
+          }
+        ]
+      },
+      {
+        "choose": 2,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0,
+            "maxQuantity": 2
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 200,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 200,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true,
+      "weekend": true
+    }
+  },
+  {
+    "id": "official.king.whopper-four",
+    "name": "国王卡大皇堡四件套",
+    "platform": "official",
+    "sourceRow": 22,
+    "priceFen": 3800,
+    "items": [
+      "whopper"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.classic-angus-four",
+    "name": "国王卡经典安格斯四件套",
+    "platform": "official",
+    "sourceRow": 23,
+    "priceFen": 4350,
+    "items": [
+      "classic-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.big-mouth-four",
+    "name": "国王卡大嘴安格斯四件套",
+    "platform": "official",
+    "sourceRow": 24,
+    "priceFen": 4800,
+    "items": [
+      "big-mouth-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0
+          },
+          {
+            "foodId": "garlic-wings",
+            "extraFen": 100
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 50
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 0
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.truffle-three",
+    "name": "国王卡黑松露牛肝菌风味大皇堡三件套",
+    "platform": "official",
+    "sourceRow": 25,
+    "priceFen": 3390,
+    "items": [
+      "truffle-whopper"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.classic-angus-three",
+    "name": "国王卡经典安格斯三件套",
+    "platform": "official",
+    "sourceRow": 26,
+    "priceFen": 3540,
+    "items": [
+      "classic-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.king.seven-layer",
+    "name": "国王卡7层大皇堡+7个鸡腿",
+    "platform": "official",
+    "sourceRow": 27,
+    "priceFen": 12700,
+    "items": [
+      "seven-layer-whopper",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "pepper-drumstick",
+      "pepper-drumstick"
+    ],
+    "groups": [],
+    "disabled": true,
+    "requirements": {
+      "kingCard": true
+    }
+  },
+  {
+    "id": "official.whopper-three",
+    "name": "大皇堡三件套",
+    "platform": "official",
+    "sourceRow": 28,
+    "priceFen": 4100,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "whopper",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-whopper",
+            "extraFen": 1000
+          },
+          {
+            "foodId": "triple-whopper",
+            "extraFen": 2000
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.seven-layer-pair",
+    "name": "算你行7层大皇堡两件套",
+    "platform": "official",
+    "sourceRow": 29,
+    "priceFen": 8990,
+    "items": [
+      "seven-layer-whopper",
+      "cola-l"
+    ],
+    "groups": []
+  },
+  {
+    "id": "official.whopper-jr-three",
+    "name": "小皇堡三件套",
+    "platform": "official",
+    "sourceRow": 30,
+    "priceFen": 2800,
+    "items": [
+      "whopper-jr"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.cheeseburger-three",
+    "name": "牛肉芝士堡三件套",
+    "platform": "official",
+    "sourceRow": 31,
+    "priceFen": 2500,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cheeseburger",
+            "extraFen": 0
+          },
+          {
+            "foodId": "double-cheeseburger",
+            "extraFen": 800
+          },
+          {
+            "foodId": "triple-cheeseburger",
+            "extraFen": 1600
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.classic-angus-three",
+    "name": "经典安格斯三件套",
+    "platform": "official",
+    "sourceRow": 32,
+    "priceFen": 5000,
+    "items": [
+      "classic-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.big-mouth-three",
+    "name": "大嘴安格斯三件套",
+    "platform": "official",
+    "sourceRow": 33,
+    "priceFen": 5800,
+    "items": [
+      "big-mouth-angus"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.wood-chicken-three",
+    "name": "果木风味鸡腿堡三件套",
+    "platform": "official",
+    "sourceRow": 34,
+    "priceFen": 3450,
+    "items": [
+      "wood-chicken"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.fruity-chicken-three",
+    "name": "果香鸡排堡三件套",
+    "platform": "official",
+    "sourceRow": 35,
+    "priceFen": 2900,
+    "items": [
+      "fruity-chicken"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.cod-three",
+    "name": "香脆鳕鱼堡(番茄)三件套",
+    "platform": "official",
+    "sourceRow": 36,
+    "priceFen": 3400,
+    "items": [
+      "cod-tomato"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.snack-trio",
     "name": "经典小食三件套",
     "platform": "official",
-    "priceFen": 2290,
     "sourceRow": 37,
-    "id": "official.snack-trio",
+    "priceFen": 2290,
+    "items": [],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "chicken-strips",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pepper-drumstick",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "pie-duo",
+            "extraFen": 0
+          },
+          {
+            "foodId": "beef-cheese-fries",
+            "extraFen": 200
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sweet-potato-fries",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "onion-rings-8",
+            "extraFen": 0
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "cola-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "lactic-soda",
+            "extraFen": 100
+          },
+          {
+            "foodId": "sparkling-americano",
+            "extraFen": 400
+          },
+          {
+            "foodId": "rooibos",
+            "extraFen": 200
+          },
+          {
+            "foodId": "earl-grey",
+            "extraFen": 200
+          },
+          {
+            "foodId": "grapefruit-soda",
+            "extraFen": 150
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 250
+          },
+          {
+            "foodId": "zero-lemon-tea",
+            "extraFen": 250
+          },
+          {
+            "foodId": "americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "iced-americano-m",
+            "extraFen": 400
+          },
+          {
+            "foodId": "latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "iced-latte-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-flat-white-m",
+            "extraFen": 900
+          },
+          {
+            "foodId": "cappuccino-m",
+            "extraFen": 600
+          },
+          {
+            "foodId": "americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "iced-americano-l",
+            "extraFen": 700
+          },
+          {
+            "foodId": "latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "iced-latte-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "iced-flat-white-l",
+            "extraFen": 1100
+          },
+          {
+            "foodId": "cappuccino-l",
+            "extraFen": 900
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "cola-zero-l",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-l",
+            "extraFen": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.family-six",
+    "name": "亲子双人餐六件套(送随机礼物)",
+    "platform": "official",
+    "sourceRow": 38,
+    "priceFen": 5290,
+    "items": [],
+    "groups": [
+      {
+        "choose": 2,
+        "options": [
+          {
+            "foodId": "whopper-jr",
+            "extraFen": 0,
+            "maxQuantity": 2
+          },
+          {
+            "foodId": "wood-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cod-tomato",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "whopper",
+            "extraFen": 450,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      },
+      {
+        "choose": 2,
+        "options": [
+          {
+            "foodId": "fries-m",
+            "extraFen": 0,
+            "maxQuantity": 2
+          },
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "crispy-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cumin-chicken",
+            "extraFen": 0,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      },
+      {
+        "choose": 2,
+        "options": [
+          {
+            "foodId": "soy",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cola-m",
+            "extraFen": 0,
+            "maxQuantity": 2
+          },
+          {
+            "foodId": "sprite-m",
+            "extraFen": 0,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 200,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 100,
+            "maxQuantity": 1
+          },
+          {
+            "foodId": "cola-zero-m",
+            "extraFen": 0,
+            "maxQuantity": 1
+          }
+        ],
+        "allowRepeat": true
+      }
+    ],
+    "description": "含非食品赠品 随机礼物*1，以门店库存为准"
+  },
+  {
+    "id": "official.kids.beef-gift",
+    "name": "牛肉堡儿童营养餐(送随机礼物)",
+    "platform": "official",
+    "sourceRow": 39,
+    "priceFen": 2400,
     "items": [
-      "chicken-strips",
-      "fries-m",
-      "cola-m"
+      "beef-burger"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "description": "含非食品赠品 随机礼物*1，以门店库存为准"
+  },
+  {
+    "id": "official.kids.chicken-gift",
+    "name": "鸡排堡儿童营养餐(送随机礼物)",
+    "platform": "official",
+    "sourceRow": 40,
+    "priceFen": 2350,
+    "items": [
+      "fruity-chicken"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "description": "含非食品赠品 随机礼物*1，以门店库存为准"
+  },
+  {
+    "id": "official.kids.fish-gift",
+    "name": "鳕鱼堡儿童营养餐(送随机礼物)",
+    "platform": "official",
+    "sourceRow": 41,
+    "priceFen": 2350,
+    "items": [
+      "cod-tomato"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          },
+          {
+            "foodId": "chicken-nuggets",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 200
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ],
+    "description": "含非食品赠品 随机礼物*1，以门店库存为准"
+  },
+  {
+    "id": "official.kids.beef-five",
+    "name": "牛肉堡营养餐五件套(不含礼物)",
+    "platform": "official",
+    "sourceRow": 42,
+    "priceFen": 2550,
+    "items": [
+      "beef-burger",
+      "chicken-nuggets-4"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "waffle-cone",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 350
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.kids.chicken-five",
+    "name": "鸡排堡营养餐五件套(不含礼物)",
+    "platform": "official",
+    "sourceRow": 43,
+    "priceFen": 2450,
+    "items": [
+      "fruity-chicken",
+      "chicken-nuggets-4"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "waffle-cone",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 350
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "official.kids.fish-five",
+    "name": "鳕鱼堡营养餐五件套(不含礼物)",
+    "platform": "official",
+    "sourceRow": 44,
+    "priceFen": 2450,
+    "items": [
+      "cod-tomato",
+      "chicken-nuggets-4"
+    ],
+    "groups": [
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "fries-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "fries-m",
+            "extraFen": 300
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "onion-rings-5",
+            "extraFen": 0
+          },
+          {
+            "foodId": "chocolate-pie",
+            "extraFen": 0
+          },
+          {
+            "foodId": "waffle-cone",
+            "extraFen": 0
+          },
+          {
+            "foodId": "nut-sundae",
+            "extraFen": 350
+          },
+          {
+            "foodId": "berry-sundae",
+            "extraFen": 350
+          }
+        ]
+      },
+      {
+        "choose": 1,
+        "options": [
+          {
+            "foodId": "orange-juice-m",
+            "extraFen": 0
+          },
+          {
+            "foodId": "soy",
+            "extraFen": 0
+          },
+          {
+            "foodId": "cola-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "milk",
+            "extraFen": 0
+          },
+          {
+            "foodId": "sprite-s",
+            "extraFen": 0
+          },
+          {
+            "foodId": "combo-cola-zero-s",
+            "extraFen": 0
+          }
+        ]
+      }
     ]
   }
 ]

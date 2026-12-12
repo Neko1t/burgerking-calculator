@@ -12,6 +12,18 @@
     "groupId": "beef-burger"
   },
   {
+    "productId": "double-whopper",
+    "name": "双层大皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "triple-whopper",
+    "name": "三层大皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
     "productId": "truffle-whopper-jr",
     "name": "黑松露牛肝菌风味小皇堡",
     "category": "burger",
@@ -30,6 +42,18 @@
     "groupId": "beef-burger"
   },
   {
+    "productId": "double-cheeseburger",
+    "name": "双层牛肉芝士堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "triple-cheeseburger",
+    "name": "三层牛肉芝士堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
     "productId": "classic-angus",
     "name": "经典安格斯",
     "category": "burger",
@@ -38,12 +62,6 @@
   {
     "productId": "big-mouth-angus",
     "name": "大嘴安格斯",
-    "category": "burger",
-    "groupId": "beef-burger"
-  },
-  {
-    "productId": "double-cheeseburger",
-    "name": "双层牛肉芝士堡",
     "category": "burger",
     "groupId": "beef-burger"
   },
@@ -115,7 +133,7 @@
   },
   {
     "productId": "chicken-nuggets",
-    "name": "王道嫩香鸡块(5块)",
+    "name": "王道嫩香鸡块",
     "category": "side",
     "groupId": "fried-chicken"
   },
@@ -132,10 +150,10 @@
     "groupId": "fries"
   },
   {
-    "productId": "fries-ice-cream",
-    "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
+    "productId": "sweet-potato-fries",
+    "name": "红薯条",
     "category": "side",
-    "groupId": "fries-ice-cream"
+    "groupId": "fries"
   },
   {
     "productId": "onion-rings",
@@ -150,10 +168,22 @@
     "groupId": "sundae"
   },
   {
+    "productId": "nut-sundae-pair",
+    "name": "脆皮坚果新地×2",
+    "category": "dessert",
+    "groupId": "sundae-pair"
+  },
+  {
     "productId": "berry-sundae",
     "name": "颗颗莓莓新地",
     "category": "dessert",
     "groupId": "sundae"
+  },
+  {
+    "productId": "berry-sundae-pair",
+    "name": "颗颗莓莓新地×2",
+    "category": "dessert",
+    "groupId": "sundae-pair"
   },
   {
     "productId": "waffle-cone",
@@ -162,16 +192,40 @@
     "groupId": "cone"
   },
   {
+    "productId": "waffle-cone-pair",
+    "name": "北海道风味华夫筒×2",
+    "category": "dessert",
+    "groupId": "cone-pair"
+  },
+  {
     "productId": "pie-duo",
     "name": "玩味双拼派(2个)",
     "category": "dessert",
     "groupId": "pie"
   },
   {
+    "productId": "pie-duo-pair",
+    "name": "玩味双拼派(4个)",
+    "category": "dessert",
+    "groupId": "pie-pair"
+  },
+  {
     "productId": "chocolate-pie",
     "name": "酷黑巧心派（1个）",
     "category": "dessert",
     "groupId": "pie"
+  },
+  {
+    "productId": "chocolate-pie-pair",
+    "name": "酷黑巧心派×2",
+    "category": "dessert",
+    "groupId": "pie-pair"
+  },
+  {
+    "productId": "sparkling-americano",
+    "name": "乳酸菌风味气泡美式",
+    "category": "drink",
+    "groupId": "coffee"
   },
   {
     "productId": "flat-white",
@@ -204,6 +258,12 @@
     }
   },
   {
+    "productId": "cappuccino",
+    "name": "国王浓浓卡布基诺",
+    "category": "drink",
+    "groupId": "coffee"
+  },
+  {
     "productId": "americano",
     "name": "国王浓浓美式",
     "category": "drink",
@@ -219,6 +279,12 @@
     }
   },
   {
+    "productId": "lactic-soda",
+    "name": "乳酸菌风味气泡饮",
+    "category": "drink",
+    "groupId": "soda"
+  },
+  {
     "productId": "zero-lemon-tea",
     "name": "无糖柠檬风味红茶",
     "category": "drink",
@@ -228,21 +294,12 @@
     }
   },
   {
-    "productId": "rooibos",
-    "name": "蜂蜜味路易波士花草茶(热)",
+    "productId": "zero-lemon-tea-pair",
+    "name": "无糖柠檬风味红茶X2",
     "category": "drink",
-    "groupId": "tea",
+    "groupId": "tea-pair",
     "attributes": {
-      "temperature": "hot"
-    }
-  },
-  {
-    "productId": "earl-grey",
-    "name": "豪门伯爵红茶(热)",
-    "category": "drink",
-    "groupId": "tea",
-    "attributes": {
-      "temperature": "hot"
+      "sugar": "none"
     }
   },
   {
@@ -253,6 +310,27 @@
     "attributes": {
       "sugar": "none"
     }
+  },
+  {
+    "productId": "grapefruit-soda-pair",
+    "name": "西柚风味气泡饮(0糖0卡)x2",
+    "category": "drink",
+    "groupId": "soda-pair",
+    "attributes": {
+      "sugar": "none"
+    }
+  },
+  {
+    "productId": "orange-juice",
+    "name": "美汁源橙汁",
+    "category": "drink",
+    "groupId": "juice"
+  },
+  {
+    "productId": "orange-juice-pair",
+    "name": "美汁源橙汁x2",
+    "category": "drink",
+    "groupId": "juice-pair"
   },
   {
     "productId": "cola",
@@ -282,12 +360,84 @@
     }
   },
   {
+    "productId": "water",
+    "name": "纯悦水(瓶装)",
+    "category": "drink",
+    "groupId": "water"
+  },
+  {
+    "productId": "rooibos",
+    "name": "蜂蜜味路易波士花草茶(热)",
+    "category": "drink",
+    "groupId": "tea",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "rooibos-pair",
+    "name": "蜂蜜味路易波士花草茶x2(热)",
+    "category": "drink",
+    "groupId": "tea-pair",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "earl-grey",
+    "name": "豪门伯爵红茶(热)",
+    "category": "drink",
+    "groupId": "tea",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "earl-grey-pair",
+    "name": "豪门伯爵红茶x2(热)",
+    "category": "drink",
+    "groupId": "tea-pair",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
     "productId": "soy",
     "name": "臻选豆浆(热)",
     "category": "drink",
     "groupId": "soy",
     "attributes": {
       "temperature": "hot"
+    }
+  },
+  {
+    "productId": "seven-layer-whopper",
+    "name": "7层皇堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "milk",
+    "name": "热牛奶",
+    "category": "drink",
+    "groupId": "milk",
+    "attributes": {
+      "temperature": "hot"
+    }
+  },
+  {
+    "productId": "beef-burger",
+    "name": "牛肉堡",
+    "category": "burger",
+    "groupId": "beef-burger"
+  },
+  {
+    "productId": "combo-cola-zero",
+    "name": "无糖可乐(小)",
+    "category": "drink",
+    "groupId": "soda",
+    "attributes": {
+      "sugar": "none"
     }
   }
 ]

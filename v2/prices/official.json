@@ -1,9 +1,111 @@
 [
   {
+    "skuId": "truffle-whopper",
+    "soloFen": 3400,
+    "basis": "variant",
+    "sourceRow": 1
+  },
+  {
+    "skuId": "whopper",
+    "soloFen": 2850,
+    "basis": "variant",
+    "sourceRow": 2
+  },
+  {
+    "skuId": "double-whopper",
+    "soloFen": 3850,
+    "basis": "variant",
+    "sourceRow": 2
+  },
+  {
+    "skuId": "triple-whopper",
+    "soloFen": 4850,
+    "basis": "variant",
+    "sourceRow": 2
+  },
+  {
+    "skuId": "truffle-whopper-jr",
+    "soloFen": 1900,
+    "basis": "variant",
+    "sourceRow": 3
+  },
+  {
+    "skuId": "whopper-jr",
+    "soloFen": 1700,
+    "basis": "variant",
+    "sourceRow": 4
+  },
+  {
+    "skuId": "cheeseburger",
+    "soloFen": 1400,
+    "basis": "variant",
+    "sourceRow": 5
+  },
+  {
+    "skuId": "double-cheeseburger",
+    "soloFen": 2200,
+    "basis": "variant",
+    "sourceRow": 5
+  },
+  {
+    "skuId": "triple-cheeseburger",
+    "soloFen": 3000,
+    "basis": "variant",
+    "sourceRow": 5
+  },
+  {
+    "skuId": "classic-angus",
+    "soloFen": 3650,
+    "basis": "variant",
+    "sourceRow": 6
+  },
+  {
+    "skuId": "big-mouth-angus",
+    "soloFen": 4450,
+    "basis": "variant",
+    "sourceRow": 7
+  },
+  {
+    "skuId": "wood-chicken",
+    "soloFen": 2350,
+    "basis": "variant",
+    "sourceRow": 8
+  },
+  {
+    "skuId": "spicy-chicken",
+    "soloFen": 2250,
+    "basis": "variant",
+    "sourceRow": 9
+  },
+  {
+    "skuId": "double-chicken-fruity",
+    "soloFen": 2300,
+    "basis": "variant",
+    "sourceRow": 10
+  },
+  {
+    "skuId": "double-chicken-spicy",
+    "soloFen": 2300,
+    "basis": "variant",
+    "sourceRow": 10
+  },
+  {
     "skuId": "fruity-chicken",
     "soloFen": 1800,
     "basis": "fixed",
     "sourceRow": 11
+  },
+  {
+    "skuId": "double-cod-tomato",
+    "soloFen": 2350,
+    "basis": "variant",
+    "sourceRow": 12
+  },
+  {
+    "skuId": "cod-tomato",
+    "soloFen": 2150,
+    "basis": "variant",
+    "sourceRow": 13
   },
   {
     "skuId": "crispy-chicken",
@@ -36,93 +138,359 @@
     "sourceRow": 18
   },
   {
+    "skuId": "chicken-nuggets",
+    "soloFen": 1400,
+    "basis": "variant",
+    "sourceRow": 19
+  },
+  {
+    "skuId": "chicken-nuggets-10",
+    "soloFen": 2500,
+    "basis": "variant",
+    "sourceRow": 19
+  },
+  {
     "skuId": "beef-cheese-fries",
     "soloFen": 1500,
     "basis": "fixed",
     "sourceRow": 20
   },
   {
-    "skuId": "fries-ice-cream",
-    "soloFen": 1500,
-    "basis": "fixed",
-    "sourceRow": 21
-  },
-  {
     "skuId": "fries-s",
     "soloFen": 1000,
     "basis": "variant",
-    "sourceRow": 22
+    "sourceRow": 21
   },
   {
     "skuId": "fries-m",
     "soloFen": 1300,
     "basis": "variant",
-    "sourceRow": 22
+    "sourceRow": 21
   },
   {
     "skuId": "fries-l",
     "soloFen": 1500,
     "basis": "variant",
+    "sourceRow": 21
+  },
+  {
+    "skuId": "sweet-potato-fries",
+    "soloFen": 1200,
+    "basis": "fixed",
     "sourceRow": 22
+  },
+  {
+    "skuId": "onion-rings-5",
+    "soloFen": 800,
+    "basis": "variant",
+    "sourceRow": 23
+  },
+  {
+    "skuId": "onion-rings-8",
+    "soloFen": 1100,
+    "basis": "variant",
+    "sourceRow": 23
+  },
+  {
+    "skuId": "nut-sundae",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 24
+  },
+  {
+    "skuId": "nut-sundae-pair",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 24
+  },
+  {
+    "skuId": "berry-sundae",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 25
+  },
+  {
+    "skuId": "berry-sundae-pair",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 25
+  },
+  {
+    "skuId": "waffle-cone",
+    "soloFen": 500,
+    "basis": "variant",
+    "sourceRow": 26
+  },
+  {
+    "skuId": "waffle-cone-pair",
+    "soloFen": 700,
+    "basis": "variant",
+    "sourceRow": 26
+  },
+  {
+    "skuId": "pie-duo",
+    "soloFen": 800,
+    "basis": "variant",
+    "sourceRow": 27
+  },
+  {
+    "skuId": "pie-duo-pair",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 27
+  },
+  {
+    "skuId": "chocolate-pie",
+    "soloFen": 800,
+    "basis": "variant",
+    "sourceRow": 28
+  },
+  {
+    "skuId": "chocolate-pie-pair",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 28
+  },
+  {
+    "skuId": "sparkling-americano",
+    "soloFen": 1600,
+    "basis": "fixed",
+    "sourceRow": 29
+  },
+  {
+    "skuId": "flat-white-m",
+    "soloFen": 2100,
+    "basis": "variant",
+    "sourceRow": 30,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "flat-white-l",
+    "soloFen": 2300,
+    "basis": "variant",
+    "sourceRow": 30,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-flat-white-m",
+    "soloFen": 2100,
+    "basis": "variant",
+    "sourceRow": 31,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-flat-white-l",
+    "soloFen": 2300,
+    "basis": "variant",
+    "sourceRow": 31,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "latte-s",
+    "soloFen": 1400,
+    "basis": "variant",
+    "sourceRow": 32,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "latte-m",
+    "soloFen": 1900,
+    "basis": "variant",
+    "sourceRow": 32,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "latte-l",
+    "soloFen": 2200,
+    "basis": "variant",
+    "sourceRow": 32,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-latte-m",
+    "soloFen": 1900,
+    "basis": "variant",
+    "sourceRow": 33,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-latte-l",
+    "soloFen": 2200,
+    "basis": "variant",
+    "sourceRow": 33,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "cappuccino-m",
+    "soloFen": 1900,
+    "basis": "variant",
+    "sourceRow": 34
+  },
+  {
+    "skuId": "americano-s",
+    "soloFen": 1000,
+    "basis": "variant",
+    "sourceRow": 35,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "americano-m",
+    "soloFen": 1500,
+    "basis": "variant",
+    "sourceRow": 35,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "americano-l",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 35,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-americano-m",
+    "soloFen": 1500,
+    "basis": "variant",
+    "sourceRow": 36,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "iced-americano-l",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 36,
+    "cardPriceFen": 800
+  },
+  {
+    "skuId": "lactic-soda",
+    "soloFen": 1350,
+    "basis": "fixed",
+    "sourceRow": 37
+  },
+  {
+    "skuId": "zero-lemon-tea",
+    "soloFen": 1250,
+    "basis": "variant",
+    "sourceRow": 38
+  },
+  {
+    "skuId": "zero-lemon-tea-pair",
+    "soloFen": 1870,
+    "basis": "variant",
+    "sourceRow": 38
+  },
+  {
+    "skuId": "grapefruit-soda",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 39
+  },
+  {
+    "skuId": "grapefruit-soda-pair",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 39
+  },
+  {
+    "skuId": "orange-juice",
+    "soloFen": 1250,
+    "basis": "variant",
+    "sourceRow": 40
+  },
+  {
+    "skuId": "orange-juice-pair",
+    "soloFen": 1870,
+    "basis": "variant",
+    "sourceRow": 40
   },
   {
     "skuId": "cola-s",
     "soloFen": 900,
     "basis": "variant",
-    "sourceRow": 37
+    "sourceRow": 41
   },
   {
     "skuId": "cola-m",
     "soloFen": 1000,
     "basis": "variant",
-    "sourceRow": 37
+    "sourceRow": 41
   },
   {
     "skuId": "cola-l",
     "soloFen": 1200,
     "basis": "variant",
-    "sourceRow": 37
+    "sourceRow": 41
   },
   {
     "skuId": "cola-zero-s",
     "soloFen": 900,
     "basis": "variant",
-    "sourceRow": 38
+    "sourceRow": 42
   },
   {
     "skuId": "cola-zero-m",
     "soloFen": 1000,
     "basis": "variant",
-    "sourceRow": 38
+    "sourceRow": 42
   },
   {
     "skuId": "cola-zero-l",
     "soloFen": 1200,
     "basis": "variant",
-    "sourceRow": 38
+    "sourceRow": 42
   },
   {
     "skuId": "sprite-s",
     "soloFen": 900,
     "basis": "variant",
-    "sourceRow": 39
+    "sourceRow": 43
   },
   {
     "skuId": "sprite-m",
     "soloFen": 1000,
     "basis": "variant",
-    "sourceRow": 39
+    "sourceRow": 43
   },
   {
     "skuId": "sprite-l",
     "soloFen": 1200,
     "basis": "variant",
-    "sourceRow": 39
+    "sourceRow": 43
+  },
+  {
+    "skuId": "water",
+    "soloFen": 500,
+    "basis": "fixed",
+    "sourceRow": 44
+  },
+  {
+    "skuId": "rooibos",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 45
+  },
+  {
+    "skuId": "rooibos-pair",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 45
+  },
+  {
+    "skuId": "earl-grey",
+    "soloFen": 1200,
+    "basis": "variant",
+    "sourceRow": 46
+  },
+  {
+    "skuId": "earl-grey-pair",
+    "soloFen": 1800,
+    "basis": "variant",
+    "sourceRow": 46
   },
   {
     "skuId": "soy",
     "soloFen": 900,
     "basis": "fixed",
-    "sourceRow": 42
+    "sourceRow": 47
   }
 ]

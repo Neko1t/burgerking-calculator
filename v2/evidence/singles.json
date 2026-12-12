@@ -1,31 +1,57 @@
 {
   "schema_version": 1,
-  "captured_on": "2026-12-10",
+  "captured_on": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "source": {
     "app": "汉堡王+",
     "channel": "official_pickup",
     "entry": "自助点餐 · 到店取餐",
     "store": {
-      "name": "成都高新创合中心",
-      "city": "成都",
-      "address": "高新区吉瑞二路188号1栋附119号"
-    }
+      "name": "成都驿都天街",
+      "city": "成都"
+    },
+    "capture_method": "微信小程序公开点餐页无障碍文本"
   },
   "currency": "CNY",
   "amount_unit": "fen",
   "coverage": {
-    "scope": "该门店本次自取菜单中读取到的商品价签",
-    "listed_status": "listed 表示页面列出，sold_out 表示页面明确标记已售罄",
-    "pricing": "displayed_fen 是列表靠后的报价，is_starting_price 为 true 时页面标有起。comparison_price_fen 是双价签中靠前的金额。",
-    "deduplication": "同名且原价签、售罄标记与操作一致的重复商品合并，保留原菜单分类。",
-    "item_count": 42,
-    "variant_checked_items": 4,
-    "variant_prices_note": "null 表示本次仅取得列表价签。双价签商品的优惠资格及常规单买价尚未单独核验。"
+    "scope": "本轮到店取餐列表中的单点卡片，按 listing.json 的 S 编号对应。仅记录页面公开报价，未结算。",
+    "item_count": 47,
+    "detail_count": 35,
+    "variant_count": 80,
+    "observed_detail_count": 17,
+    "observed_menu_count": 12,
+    "observed_option_count": 37,
+    "observed_card_selection_count": 14,
+    "calculated_surcharge_count": 0,
+    "unverified_count": 0,
+    "menu_only_fixed_refs": [
+      "S11",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S20",
+      "S22",
+      "S29",
+      "S37",
+      "S44",
+      "S47"
+    ],
+    "missing_detail_refs": [],
+    "review_needed_refs": [],
+    "evidence": "menu_card_lines 保留列表卡片的文字行，略去图标。menu_action 为页面文字入口。detail.raw_lines 保留已打开详情的原文，line 与 price_line 表示从 1 开始的品名行和金额行。selection_evidence 指向实测底部价格，原始记录取 detail.raw_lines，其他规格取 detail.selection_rechecks 第 recheck_index 项的 raw_lines，各行号与序号从 1 开始。",
+    "prices": "menu_price 保留列表价签，is_starting_price 标记起价。comparison_price_fen 为双价签前段。variant_prices 每项对应一个独立规格，price_fen 为该规格在对应报价条件下的价格，regular_price_fen 和 card_price_fen 分别为普通价和用卡价。规格金额为整份价格。pack_quantity 与 pack_unit 按名称中的块、个、条或 ×、x、X 标记的数量记录，未标件数时按规格 1 份记录。尚未确认的金额留 null。",
+    "sources": "observed_menu 来自未标起价且未显示规格入口的单点价签。observed_detail 为初始或切换该规格后详情底部显示的整份报价，选项加价仅用于交叉核对。observed_option 为规格面板标出的整份价格。observed_card_selection 为实际点选该规格后，底部显示且折扣验算一致的用卡报价。所有规格均使用页面显示的金额。",
+    "card_pricing": "优惠咖啡列表价签顺序为普通价、用卡价。规格面板双价签顺序相反。逐杯核对了底部购买金额、卡价及本单优惠。price_fen 记录相应用卡报价，作为常规单买基准应使用 regular_price_fen。未验证持卡资格或结算。",
+    "caveats": "verified_options.ice 为规格页出现的冰量选择，不作为价格规格。口味定制仅标记是否有入口，未据此推算加料价格。description_toggle 只描述商品介绍折叠控件。空限制列表不表示没有限制。"
   },
-  "kind": "a_la_carte",
+  "kind": "single",
   "items": [
     {
+      "ref": "S1",
+      "kind": "single",
       "name": "黑松露牛肝菌风味大皇堡",
       "menu_categories": [
         "大皇堡 /牛肉堡"
@@ -39,9 +65,88 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S1.1",
+          "name": "黑松露牛肝菌风味大皇堡",
+          "price_fen": 3400,
+          "regular_price_fen": 3400,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 13,
+            "regular_price_line": 14,
+            "regular_price_fen": 3400,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "黑松露牛肝菌风味",
+        "大皇堡",
+        "¥34起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "黑松露牛肝菌风味大皇堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "严选云南黑松露及牛肝菌风味酱，大片洋葱天妇罗饼，焦香酥脆，100%纯牛肉，焦香四溢严选云南黑松露及牛肝菌风味酱，大片洋葱天妇罗饼，焦香…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 13,
+          "raw_selection": [
+            "1份黑松露牛肝菌风味大皇堡(不切半)"
+          ],
+          "variant_ref": "S1.1",
+          "detail_price_fen": 3400,
+          "price_line": 14,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "黑松露牛肝菌风味",
+          "大皇堡",
+          "1",
+          "严选云南黑松露及牛肝菌风味酱，大片洋葱天妇罗饼，焦香酥脆，100%纯牛肉，焦香四溢严选云南黑松露及牛肝菌风味酱，大片洋葱天妇罗饼，焦香…",
+          "展开",
+          "黑松露牛肝菌风味大皇堡",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份黑松露牛肝菌风味大皇堡(不切半)",
+          "¥34",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S2",
+      "kind": "single",
       "name": "大皇堡",
       "menu_categories": [
         "大皇堡 /牛肉堡"
@@ -55,9 +160,202 @@
       "menu_action": "选规格",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S2.1",
+          "name": "大皇堡",
+          "price_fen": 2850,
+          "regular_price_fen": 2850,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 2850,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S2.2",
+          "name": "双层大皇堡",
+          "price_fen": 3850,
+          "regular_price_fen": 3850,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 1000,
+          "price_source": "observed_detail",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 3850,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S2.3",
+          "name": "三层大皇堡",
+          "price_fen": 4850,
+          "regular_price_fen": 4850,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 2000,
+          "price_source": "observed_detail",
+          "is_default": false,
+          "line": 12,
+          "price_line": 13,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 2,
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 4850,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "大皇堡",
+        "¥28.5起",
+        "选规格"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "大皇堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品名称，产品规格和品质等均保持不变，期间如给您带来任何不便，我们深感歉意，感谢您的理解与支持！汉堡王明星产品——大皇堡，精选100%牛肉，经过300度高温火烤，肉质紧实、鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。汉堡中的原料包含“芝麻面包”，“皇堡牛肉饼”等，具体以实际为准，建议1人份即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "选择主食",
+            "line": 5
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 19,
+          "raw_selection": [
+            "1份大皇堡(不切半)"
+          ],
+          "variant_ref": "S2.1",
+          "detail_price_fen": 2850,
+          "price_line": 20,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "大皇堡",
+          "1",
+          "即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品名称，产品规格和品质等均保持不变，期间如给您带来任何不便，我们深感歉意，感谢您的理解与支持！汉堡王明星产品——大皇堡，精选100%牛肉，经过300度高温火烤，肉质紧实、鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。汉堡中的原料包含“芝麻面包”，“皇堡牛肉饼”等，具体以实际为准，建议1人份即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品…",
+          "展开",
+          "选择主食",
+          "大皇堡",
+          "+¥0",
+          "口味定制",
+          "双层大皇堡",
+          "+¥10",
+          "口味定制",
+          "三层大皇堡",
+          "+¥20",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份大皇堡(不切半)",
+          "¥28.5",
+          "加入购物车"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "大皇堡",
+              "1",
+              "即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品名称，产品规格和品质等均保持不变，期间如给您带来任何不便，我们深感歉意，感谢您的理解与支持！汉堡王明星产品——大皇堡，精选100%牛肉，经过300度高温火烤，肉质紧实、鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。汉堡中的原料包含“芝麻面包”，“皇堡牛肉饼”等，具体以实际为准，建议1人份即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品…",
+              "展开",
+              "选择主食",
+              "大皇堡",
+              "+¥0",
+              "口味定制",
+              "双层大皇堡",
+              "+¥10",
+              "口味定制",
+              "三层大皇堡",
+              "+¥20",
+              "口味定制",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "1份双层大皇堡(不切半)",
+              "¥38.5",
+              "加入购物车"
+            ],
+            "variant_ref": "S2.2"
+          },
+          {
+            "raw_lines": [
+              "大皇堡",
+              "1",
+              "即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品名称，产品规格和品质等均保持不变，期间如给您带来任何不便，我们深感歉意，感谢您的理解与支持！汉堡王明星产品——大皇堡，精选100%牛肉，经过300度高温火烤，肉质紧实、鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。汉堡中的原料包含“芝麻面包”，“皇堡牛肉饼”等，具体以实际为准，建议1人份即日起，“皇堡”产品名更名为“大皇堡”，此次调整仅涉及产品…",
+              "展开",
+              "选择主食",
+              "大皇堡",
+              "+¥0",
+              "口味定制",
+              "双层大皇堡",
+              "+¥10",
+              "口味定制",
+              "三层大皇堡",
+              "+¥20",
+              "口味定制",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "1份三层大皇堡(不切半)",
+              "¥48.5",
+              "加入购物车"
+            ],
+            "variant_ref": "S2.3"
+          }
+        ]
+      }
     },
     {
+      "ref": "S3",
+      "kind": "single",
       "name": "黑松露牛肝菌风味小皇堡",
       "menu_categories": [
         "大皇堡 /牛肉堡"
@@ -71,9 +369,88 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S3.1",
+          "name": "黑松露牛肝菌风味小皇堡",
+          "price_fen": 1900,
+          "regular_price_fen": 1900,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 13,
+            "regular_price_line": 14,
+            "regular_price_fen": 1900,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "黑松露牛肝菌风味",
+        "小皇堡",
+        "¥19起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "黑松露牛肝菌风味小皇堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "严选云南黑松露及牛肝菌风味酱，100%纯牛肉，焦香四溢"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 13,
+          "raw_selection": [
+            "1份黑松露牛肝菌风味小皇堡"
+          ],
+          "variant_ref": "S3.1",
+          "detail_price_fen": 1900,
+          "price_line": 14,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "黑松露牛肝菌风味",
+          "小皇堡",
+          "1",
+          "严选云南黑松露及牛肝菌风味酱，100%纯牛肉，焦香四溢",
+          "展开",
+          "黑松露牛肝菌风味小皇堡",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份黑松露牛肝菌风味小皇堡",
+          "¥19",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S4",
+      "kind": "single",
       "name": "小皇堡",
       "menu_categories": [
         "大皇堡 /牛肉堡"
@@ -87,9 +464,92 @@
       "menu_action": "选规格",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S4.1",
+          "name": "小皇堡",
+          "price_fen": 1700,
+          "regular_price_fen": 1700,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 13,
+            "regular_price_line": 14,
+            "regular_price_fen": 1700,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "小皇堡",
+        "¥17起",
+        "选规格"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "小皇堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "100%火烤牛肉饼，肉质紧实，鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。更有天椒风味可选。汉堡中的原料为“芝麻面包”，“汉堡牛肉饼”，等，具体以实际为准，建议1人份100%火烤牛肉饼，肉质紧实，鲜嫩多汁，再加入多汁番茄…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "选择主食",
+            "line": 5
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 13,
+          "raw_selection": [
+            "1份小皇堡"
+          ],
+          "variant_ref": "S4.1",
+          "detail_price_fen": 1700,
+          "price_line": 14,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "小皇堡",
+          "1",
+          "100%火烤牛肉饼，肉质紧实，鲜嫩多汁，再加入多汁番茄、爽脆酸黄瓜、鲜脆生菜和洋葱圈，更添爽口美味，最后挤入浓稠蛋黄酱，夹入喷香芝麻面包中，8种原料层层叠加，口感丰富。更有天椒风味可选。汉堡中的原料为“芝麻面包”，“汉堡牛肉饼”，等，具体以实际为准，建议1人份100%火烤牛肉饼，肉质紧实，鲜嫩多汁，再加入多汁番茄…",
+          "展开",
+          "选择主食",
+          "小皇堡",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份小皇堡",
+          "¥17",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S5",
+      "kind": "single",
       "name": "牛肉芝士堡",
       "menu_categories": [
         "大皇堡 /牛肉堡"
@@ -103,9 +563,202 @@
       "menu_action": "选规格",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S5.1",
+          "name": "牛肉芝士堡",
+          "price_fen": 1400,
+          "regular_price_fen": 1400,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 1400,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S5.2",
+          "name": "双层牛肉芝士堡",
+          "price_fen": 2200,
+          "regular_price_fen": 2200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 800,
+          "price_source": "observed_detail",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 2200,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S5.3",
+          "name": "三层牛肉芝士堡",
+          "price_fen": 3000,
+          "regular_price_fen": 3000,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 1600,
+          "price_source": "observed_detail",
+          "is_default": false,
+          "line": 12,
+          "price_line": 13,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 2,
+            "selection_line": 19,
+            "regular_price_line": 20,
+            "regular_price_fen": 3000,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "牛肉芝士堡",
+        "¥14起",
+        "选规格"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "牛肉芝士堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜和洋葱，以及番茄酱和车打芝士，纯正美味，超值享受。汉堡中的原料包含“芝麻面包”，“汉堡牛肉饼 ”等，具体以实际为准，建议1人份真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "选择主食",
+            "line": 5
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 19,
+          "raw_selection": [
+            "1份牛肉芝士堡"
+          ],
+          "variant_ref": "S5.1",
+          "detail_price_fen": 1400,
+          "price_line": 20,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "牛肉芝士堡",
+          "1",
+          "真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜和洋葱，以及番茄酱和车打芝士，纯正美味，超值享受。汉堡中的原料包含“芝麻面包”，“汉堡牛肉饼 ”等，具体以实际为准，建议1人份真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜…",
+          "展开",
+          "选择主食",
+          "牛肉芝士堡",
+          "+¥0",
+          "口味定制",
+          "双层牛肉芝士堡",
+          "+¥8",
+          "口味定制",
+          "三层牛肉芝士堡",
+          "+¥16",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份牛肉芝士堡",
+          "¥14",
+          "加入购物车"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "牛肉芝士堡",
+              "1",
+              "真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜和洋葱，以及番茄酱和车打芝士，纯正美味，超值享受。汉堡中的原料包含“芝麻面包”，“汉堡牛肉饼 ”等，具体以实际为准，建议1人份真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜…",
+              "展开",
+              "选择主食",
+              "牛肉芝士堡",
+              "+¥0",
+              "口味定制",
+              "双层牛肉芝士堡",
+              "+¥8",
+              "口味定制",
+              "三层牛肉芝士堡",
+              "+¥16",
+              "口味定制",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "1份双层牛肉芝士堡",
+              "¥22",
+              "加入购物车"
+            ],
+            "variant_ref": "S5.2"
+          },
+          {
+            "raw_lines": [
+              "牛肉芝士堡",
+              "1",
+              "真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜和洋葱，以及番茄酱和车打芝士，纯正美味，超值享受。汉堡中的原料包含“芝麻面包”，“汉堡牛肉饼 ”等，具体以实际为准，建议1人份真正好牛饼经过真正火烤，更香更嫩更多汁，再搭配酸黄瓜…",
+              "展开",
+              "选择主食",
+              "牛肉芝士堡",
+              "+¥0",
+              "口味定制",
+              "双层牛肉芝士堡",
+              "+¥8",
+              "口味定制",
+              "三层牛肉芝士堡",
+              "+¥16",
+              "口味定制",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "1份三层牛肉芝士堡",
+              "¥30",
+              "加入购物车"
+            ],
+            "variant_ref": "S5.3"
+          }
+        ]
+      }
     },
     {
+      "ref": "S6",
+      "kind": "single",
       "name": "经典安格斯",
       "menu_categories": [
         "安格斯牛堡"
@@ -119,9 +772,88 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S6.1",
+          "name": "经典安格斯",
+          "price_fen": 3650,
+          "regular_price_fen": 3650,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 12,
+            "regular_price_line": 14,
+            "regular_price_fen": 3650,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "经典安格斯",
+        "¥36.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "经典安格斯",
+        "observed_quantity": 1,
+        "description_lines": [
+          "汉堡王经典安格斯，选用真正好牛，用心火烤的100%安格斯牛肉饼，更厚更多汁；搭配焦糖洋葱风味酱的丝丝甜香，黑胡椒沙拉酱的微微咸香，2片芝士的浓郁奶香，多重风味满足，再搭配黑芝麻黄油面包和爽脆生菜，味蕾享受。汉堡中的原料包含“黑芝麻黄油面包””，“安格斯牛肉饼”等，具体以实际为准，建议1人份，该汉堡盒请勿使用微波加热！汉堡王经典安格斯，选用真正好牛，用心火烤的100%安格…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 12,
+          "raw_selection": [
+            "1份经典安格斯",
+            "(不切半)"
+          ],
+          "variant_ref": "S6.1",
+          "detail_price_fen": 3650,
+          "price_line": 14,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "经典安格斯",
+          "1",
+          "汉堡王经典安格斯，选用真正好牛，用心火烤的100%安格斯牛肉饼，更厚更多汁；搭配焦糖洋葱风味酱的丝丝甜香，黑胡椒沙拉酱的微微咸香，2片芝士的浓郁奶香，多重风味满足，再搭配黑芝麻黄油面包和爽脆生菜，味蕾享受。汉堡中的原料包含“黑芝麻黄油面包””，“安格斯牛肉饼”等，具体以实际为准，建议1人份，该汉堡盒请勿使用微波加热！汉堡王经典安格斯，选用真正好牛，用心火烤的100%安格…",
+          "展开",
+          "经典安格斯",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份经典安格斯",
+          "(不切半)",
+          "¥36.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S7",
+      "kind": "single",
       "name": "大嘴安格斯",
       "menu_categories": [
         "安格斯牛堡"
@@ -135,9 +867,86 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S7.1",
+          "name": "大嘴安格斯",
+          "price_fen": 4450,
+          "regular_price_fen": 4450,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 12,
+            "regular_price_line": 13,
+            "regular_price_fen": 4450,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "大嘴安格斯",
+        "¥44.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "大嘴安格斯",
+        "observed_quantity": 1,
+        "description_lines": [
+          "重装巨制大嘴安格斯，用心火烤的100%安格斯牛肉饼，更厚更多汁，帕斯雀烟熏牛肉，烘烤过后鲜香四溢。半融化的芝士片和香脆日式洋葱天妇罗，与浓郁酱料完美融合，带来N重美味暴击，汉堡中的原料包含“黑芝麻黄油面包’，“安格斯牛肉饼”“帕斯雀牛肉片”等，具体以实际为准，建议1人份，该汉堡盒请勿使用微波加热！重装巨制大嘴安格斯，用心火烤的100%安格斯牛肉饼，更…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 12,
+          "raw_selection": [
+            "1份大嘴安格斯(不切半)"
+          ],
+          "variant_ref": "S7.1",
+          "detail_price_fen": 4450,
+          "price_line": 13,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "大嘴安格斯",
+          "1",
+          "重装巨制大嘴安格斯，用心火烤的100%安格斯牛肉饼，更厚更多汁，帕斯雀烟熏牛肉，烘烤过后鲜香四溢。半融化的芝士片和香脆日式洋葱天妇罗，与浓郁酱料完美融合，带来N重美味暴击，汉堡中的原料包含“黑芝麻黄油面包’，“安格斯牛肉饼”“帕斯雀牛肉片”等，具体以实际为准，建议1人份，该汉堡盒请勿使用微波加热！重装巨制大嘴安格斯，用心火烤的100%安格斯牛肉饼，更…",
+          "展开",
+          "大嘴安格斯",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份大嘴安格斯(不切半)",
+          "¥44.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S8",
+      "kind": "single",
       "name": "果木风味鸡腿堡",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -151,9 +960,86 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S8.1",
+          "name": "果木风味鸡腿堡",
+          "price_fen": 2350,
+          "regular_price_fen": 2350,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 12,
+            "regular_price_line": 13,
+            "regular_price_fen": 2350,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "果木风味鸡腿堡",
+        "¥23.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "果木风味鸡腿堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "选用果木风味的整块鸡腿排，经历真正火烤后，鲜嫩多汁；搭配黑胡椒沙拉酱和爽脆生菜，夹入黑麦面包，一口下去，尽享美味。汉堡中的原料包含“黑麦长面包”，“果木熏风味鸡腿排”等，具体以实际为准，建议1人份选用果木风味的整块鸡腿排，经历真正火烤后，鲜嫩多汁；…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 12,
+          "raw_selection": [
+            "1份果木风味鸡腿堡"
+          ],
+          "variant_ref": "S8.1",
+          "detail_price_fen": 2350,
+          "price_line": 13,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "果木风味鸡腿堡",
+          "1",
+          "选用果木风味的整块鸡腿排，经历真正火烤后，鲜嫩多汁；搭配黑胡椒沙拉酱和爽脆生菜，夹入黑麦面包，一口下去，尽享美味。汉堡中的原料包含“黑麦长面包”，“果木熏风味鸡腿排”等，具体以实际为准，建议1人份选用果木风味的整块鸡腿排，经历真正火烤后，鲜嫩多汁；…",
+          "展开",
+          "果木风味鸡腿堡",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份果木风味鸡腿堡",
+          "¥23.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S9",
+      "kind": "single",
       "name": "脆辣皇金鸡腿堡",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -167,9 +1053,92 @@
       "menu_action": "选规格",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S9.1",
+          "name": "脆辣皇金鸡腿堡",
+          "price_fen": 2250,
+          "regular_price_fen": 2250,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 6,
+          "price_line": 7,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 13,
+            "regular_price_line": 14,
+            "regular_price_fen": 2250,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "脆辣皇金鸡腿堡",
+        "¥22.5起",
+        "选规格"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "脆辣皇金鸡腿堡",
+        "observed_quantity": 1,
+        "description_lines": [
+          "汉堡王全新的脆辣皇金鸡腿堡-香脆炸鸡口感，浓郁烤鸡风味，整整一块鸡腿排，外层黄金酥脆表皮，牢牢锁住内层鸡肉水分，层次丰富，鲜嫩多汁，更有浓郁丰富的烤鸡风味，双重体验，完美结合炸、烤风味；搭配清爽的鸡汁风味酱，鸡肉风味更上一层，全新的鸡腿汉堡，带给你新升级的炸鸡汉堡味觉体验!汉堡中的原料包含“芝麻面包”，“鸡腿排 ”等，具体以实际为准，建议1人份汉堡王全新的脆辣皇金鸡腿堡-香脆炸鸡口感，浓郁烤鸡风味…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "选择主食",
+            "line": 5
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 13,
+          "raw_selection": [
+            "1份脆辣皇金鸡腿堡"
+          ],
+          "variant_ref": "S9.1",
+          "detail_price_fen": 2250,
+          "price_line": 14,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "脆辣皇金鸡腿堡",
+          "1",
+          "汉堡王全新的脆辣皇金鸡腿堡-香脆炸鸡口感，浓郁烤鸡风味，整整一块鸡腿排，外层黄金酥脆表皮，牢牢锁住内层鸡肉水分，层次丰富，鲜嫩多汁，更有浓郁丰富的烤鸡风味，双重体验，完美结合炸、烤风味；搭配清爽的鸡汁风味酱，鸡肉风味更上一层，全新的鸡腿汉堡，带给你新升级的炸鸡汉堡味觉体验!汉堡中的原料包含“芝麻面包”，“鸡腿排 ”等，具体以实际为准，建议1人份汉堡王全新的脆辣皇金鸡腿堡-香脆炸鸡口感，浓郁烤鸡风味…",
+          "展开",
+          "选择主食",
+          "脆辣皇金鸡腿堡",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份脆辣皇金鸡腿堡",
+          "¥22.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S10",
+      "kind": "single",
       "name": "双层厚鸡堡(果香/麻辣)",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -183,9 +1152,148 @@
       "menu_action": "选规格",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S10.1",
+          "name": "双层厚鸡堡(果香)",
+          "price_fen": 2300,
+          "regular_price_fen": 2300,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 7,
+          "price_line": 8,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_line": 18,
+            "regular_price_fen": 2300,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S10.2",
+          "name": "双层厚鸡堡(麻辣)",
+          "price_fen": 2300,
+          "regular_price_fen": 2300,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": false,
+          "line": 10,
+          "price_line": 11,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 17,
+            "regular_price_line": 18,
+            "regular_price_fen": 2300,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "双层厚鸡堡",
+        "(果香/麻辣)",
+        "¥23起",
+        "选规格"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "双层厚鸡堡(果香/麻辣)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。汉堡中的原料包含“芝麻面包”，“岩烧风味鸡排”等，具体以实际为准，建议1人份。严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "选择主食",
+            "line": 6
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "1份双层厚鸡堡(果香)"
+          ],
+          "variant_ref": "S10.1",
+          "detail_price_fen": 2300,
+          "price_line": 18,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "双层厚鸡堡",
+          "(果香/麻辣)",
+          "1",
+          "严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。汉堡中的原料包含“芝麻面包”，“岩烧风味鸡排”等，具体以实际为准，建议1人份。严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。…",
+          "展开",
+          "选择主食",
+          "双层厚鸡堡(果香)",
+          "+¥0",
+          "口味定制",
+          "双层厚鸡堡(麻辣)",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份双层厚鸡堡(果香)",
+          "¥23",
+          "加入购物车"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "双层厚鸡堡",
+              "(果香/麻辣)",
+              "1",
+              "严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。汉堡中的原料包含“芝麻面包”，“岩烧风味鸡排”等，具体以实际为准，建议1人份。严选两片优质整切鸡排，层叠超有料，每一口都肉感爆棚。…",
+              "展开",
+              "选择主食",
+              "双层厚鸡堡(果香)",
+              "+¥0",
+              "口味定制",
+              "双层厚鸡堡(麻辣)",
+              "+¥0",
+              "口味定制",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "1份双层厚鸡堡(麻辣)",
+              "¥23",
+              "加入购物车"
+            ],
+            "variant_ref": "S10.2"
+          }
+        ]
+      }
     },
     {
+      "ref": "S11",
+      "kind": "single",
       "name": "果香鸡排堡",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -199,9 +1307,29 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S11.1",
+          "name": "果香鸡排堡",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "果香鸡排堡",
+        "¥18"
+      ],
+      "detail": null
     },
     {
+      "ref": "S12",
+      "kind": "single",
       "name": "双层鳕鱼堡(番茄)",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -215,9 +1343,86 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S12.1",
+          "name": "双层鳕鱼堡(番茄)",
+          "price_fen": 2350,
+          "regular_price_fen": 2350,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 12,
+            "regular_price_line": 13,
+            "regular_price_fen": 2350,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "双层鳕鱼堡(番茄)",
+        "¥23.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "双层鳕鱼堡(番茄)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "双层美味阿拉斯加狭鳕鱼排，佐以鲜切番茄，天然营养，酸甜清爽。 已采用严格工艺去鱼刺，但极少含有，请食用时留意。汉堡中的原料包含“芝麻面包”，“进口狭鳕鱼排”等，具体以实际为准，建议1人份。双层美味阿拉斯加狭鳕鱼排，佐以鲜切番茄，天然营养，酸…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 12,
+          "raw_selection": [
+            "1份双层鳕鱼堡(番茄)"
+          ],
+          "variant_ref": "S12.1",
+          "detail_price_fen": 2350,
+          "price_line": 13,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "双层鳕鱼堡(番茄)",
+          "1",
+          "双层美味阿拉斯加狭鳕鱼排，佐以鲜切番茄，天然营养，酸甜清爽。 已采用严格工艺去鱼刺，但极少含有，请食用时留意。汉堡中的原料包含“芝麻面包”，“进口狭鳕鱼排”等，具体以实际为准，建议1人份。双层美味阿拉斯加狭鳕鱼排，佐以鲜切番茄，天然营养，酸…",
+          "展开",
+          "双层鳕鱼堡(番茄)",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份双层鳕鱼堡(番茄)",
+          "¥23.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S13",
+      "kind": "single",
       "name": "香脆鳕鱼堡(番茄)",
       "menu_categories": [
         "鸡肉/鱼肉堡"
@@ -231,9 +1436,86 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S13.1",
+          "name": "香脆鳕鱼堡(番茄)",
+          "price_fen": 2150,
+          "regular_price_fen": 2150,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": 0,
+          "price_source": "observed_detail",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "customization_available": true,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 12,
+            "regular_price_line": 13,
+            "regular_price_fen": 2150,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "香脆鳕鱼堡(番茄)",
+        "¥21.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "香脆鳕鱼堡(番茄)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "美味阿拉斯加狭鳕鱼排，佐以鲜切番茄和酸甜番茄酱，天然营养，清爽不腻。 已采用严格工艺去鱼刺，但极少含有，请食用时留意。汉堡中的原料包含“芝麻面包”,“进口狭鳕鱼排 ”等，具体以实际为准，建议1人份。美味阿拉斯加狭鳕鱼排，佐以鲜切番茄和酸甜番茄酱，天然…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 12,
+          "raw_selection": [
+            "1份香脆鳕鱼堡(番茄)"
+          ],
+          "variant_ref": "S13.1",
+          "detail_price_fen": 2150,
+          "price_line": 13,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "香脆鳕鱼堡(番茄)",
+          "1",
+          "美味阿拉斯加狭鳕鱼排，佐以鲜切番茄和酸甜番茄酱，天然营养，清爽不腻。 已采用严格工艺去鱼刺，但极少含有，请食用时留意。汉堡中的原料包含“芝麻面包”,“进口狭鳕鱼排 ”等，具体以实际为准，建议1人份。美味阿拉斯加狭鳕鱼排，佐以鲜切番茄和酸甜番茄酱，天然…",
+          "展开",
+          "香脆鳕鱼堡(番茄)",
+          "+¥0",
+          "口味定制",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "1份香脆鳕鱼堡(番茄)",
+          "¥21.5",
+          "加入购物车"
+        ]
+      }
     },
     {
+      "ref": "S14",
+      "kind": "single",
       "name": "王道香香鸡(6个)",
       "menu_categories": [
         "炸鸡"
@@ -247,9 +1529,29 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S14.1",
+          "name": "王道香香鸡(6个)",
+          "price_fen": 1300,
+          "regular_price_fen": 1300,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 6,
+          "pack_unit": "个"
+        }
+      ],
+      "menu_card_lines": [
+        "王道香香鸡(6个)",
+        "¥13"
+      ],
+      "detail": null
     },
     {
+      "ref": "S15",
+      "kind": "single",
       "name": "孜然烧烤风味香骨鸡(3块)",
       "menu_categories": [
         "炸鸡"
@@ -263,9 +1565,30 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S15.1",
+          "name": "孜然烧烤风味香骨鸡(3块)",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 3,
+          "pack_unit": "块"
+        }
+      ],
+      "menu_card_lines": [
+        "孜然烧烤风味",
+        "香骨鸡(3块)",
+        "¥12"
+      ],
+      "detail": null
     },
     {
+      "ref": "S16",
+      "kind": "single",
       "name": "王道椒香鸡腿(1个)",
       "menu_categories": [
         "炸鸡"
@@ -279,9 +1602,29 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S16.1",
+          "name": "王道椒香鸡腿(1个)",
+          "price_fen": 1400,
+          "regular_price_fen": 1400,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "个"
+        }
+      ],
+      "menu_card_lines": [
+        "王道椒香鸡腿(1个)",
+        "¥14"
+      ],
+      "detail": null
     },
     {
+      "ref": "S17",
+      "kind": "single",
       "name": "蒜香酱酱脆鸡翅(2块)",
       "menu_categories": [
         "炸鸡"
@@ -295,9 +1638,30 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S17.1",
+          "name": "蒜香酱酱脆鸡翅(2块)",
+          "price_fen": 1500,
+          "regular_price_fen": 1500,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 2,
+          "pack_unit": "块"
+        }
+      ],
+      "menu_card_lines": [
+        "蒜香酱酱脆鸡翅",
+        "(2块)",
+        "¥15"
+      ],
+      "detail": null
     },
     {
+      "ref": "S18",
+      "kind": "single",
       "name": "霸王鸡条(鲜辣)(6条)",
       "menu_categories": [
         "炸鸡"
@@ -311,9 +1675,29 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S18.1",
+          "name": "霸王鸡条(鲜辣)(6条)",
+          "price_fen": 1500,
+          "regular_price_fen": 1500,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 6,
+          "pack_unit": "条"
+        }
+      ],
+      "menu_card_lines": [
+        "霸王鸡条(鲜辣)(6条)",
+        "¥15"
+      ],
+      "detail": null
     },
     {
+      "ref": "S19",
+      "kind": "single",
       "name": "王道嫩香鸡块(5块)",
       "menu_categories": [
         "炸鸡"
@@ -327,9 +1711,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S19.1",
+          "name": "王道嫩香鸡块(5块)",
+          "price_fen": 1400,
+          "regular_price_fen": 1400,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1400,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 5,
+          "pack_unit": "块"
+        },
+        {
+          "variant_ref": "S19.2",
+          "name": "王道嫩香鸡块(10块)",
+          "price_fen": 2500,
+          "regular_price_fen": 2500,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 10,
+          "pack_unit": "块"
+        }
+      ],
+      "menu_card_lines": [
+        "王道嫩香鸡块(5块)",
+        "¥14起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "王道嫩香鸡块(5块)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "选自优质鸡肉，严格控制火侯，使得外面金黄酥脆，内在鲜嫩多汁，再搭配秘制蘸酱，回味无穷。选自优质鸡肉，严格控制火侯，使得外面金黄酥脆，内在鲜嫩…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:王道嫩香鸡块(5块)"
+          ],
+          "variant_ref": "S19.1",
+          "detail_price_fen": 1400,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "王道嫩香鸡块(5块)",
+          "选自优质鸡肉，严格控制火侯，使得外面金黄酥脆，内在鲜嫩多汁，再搭配秘制蘸酱，回味无穷。选自优质鸡肉，严格控制火侯，使得外面金黄酥脆，内在鲜嫩…",
+          "展开",
+          "规格",
+          "王道嫩香鸡块(5块)",
+          "¥14",
+          "王道嫩香鸡块(10块)",
+          "¥25",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:王道嫩香鸡块(5块)",
+          "¥",
+          "14",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S20",
+      "kind": "single",
       "name": "芝士牛肉酱粗薯条",
       "menu_categories": [
         "小食甜品 /其他"
@@ -343,25 +1827,29 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
-    },
-    {
-      "name": "有点高冷的薯霸王薯条/香草味冰淇淋",
-      "menu_categories": [
-        "小食甜品 /其他"
+      "variant_prices": [
+        {
+          "variant_ref": "S20.1",
+          "name": "芝士牛肉酱粗薯条",
+          "price_fen": 1500,
+          "regular_price_fen": 1500,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
       ],
-      "menu_price": {
-        "label": "¥15",
-        "displayed_fen": 1500,
-        "is_starting_price": false,
-        "comparison_price_fen": null
-      },
-      "menu_action": null,
-      "availability": "listed",
-      "offer_type": "regular_listing",
-      "variant_prices": null
+      "menu_card_lines": [
+        "芝士牛肉酱粗薯条",
+        "¥15"
+      ],
+      "detail": null
     },
     {
+      "ref": "S21",
+      "kind": "single",
       "name": "薯霸王",
       "menu_categories": [
         "小食甜品 /其他"
@@ -377,20 +1865,160 @@
       "offer_type": "regular_listing",
       "variant_prices": [
         {
+          "variant_ref": "S21.1",
           "name": "薯霸王(小)",
-          "price_fen": 1000
+          "price_fen": 1000,
+          "regular_price_fen": 1000,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1000,
+            "regular_price_line": 19,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S21.2",
           "name": "薯霸王(中)",
-          "price_fen": 1300
+          "price_fen": 1300,
+          "regular_price_fen": 1300,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S21.3",
           "name": "薯霸王(大)",
-          "price_fen": 1500
+          "price_fen": 1500,
+          "regular_price_fen": 1500,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         }
-      ]
+      ],
+      "menu_card_lines": [
+        "薯霸王",
+        "¥10起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "薯霸王",
+        "observed_quantity": 1,
+        "description_lines": [
+          "更粗更出味！精选优质薯条，外脆内酥，根根粗壮，金黄色泽，持久热度造就汉堡王的明星薯霸王！更粗更出味！精选优质薯条，外脆内酥，根根粗壮，金黄色泽…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:薯霸王(小)"
+          ],
+          "variant_ref": "S21.1",
+          "detail_price_fen": 1000,
+          "price_line": 19,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "薯霸王",
+          "更粗更出味！精选优质薯条，外脆内酥，根根粗壮，金黄色泽，持久热度造就汉堡王的明星薯霸王！更粗更出味！精选优质薯条，外脆内酥，根根粗壮，金黄色泽…",
+          "展开",
+          "规格",
+          "薯霸王(小)",
+          "¥10",
+          "薯霸王(中)",
+          "¥13",
+          "薯霸王(大)",
+          "¥15",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:薯霸王(小)",
+          "¥",
+          "10",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S22",
+      "kind": "single",
+      "name": "红薯条",
+      "menu_categories": [
+        "小食甜品 /其他"
+      ],
+      "menu_price": {
+        "label": "¥12",
+        "displayed_fen": 1200,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S22.1",
+          "name": "红薯条",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "红薯条",
+        "¥12"
+      ],
+      "detail": null
+    },
+    {
+      "ref": "S23",
+      "kind": "single",
       "name": "洋葱圈",
       "menu_categories": [
         "小食甜品 /其他"
@@ -404,9 +2032,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S23.1",
+          "name": "洋葱圈(5个)",
+          "price_fen": 800,
+          "regular_price_fen": 800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 800,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 5,
+          "pack_unit": "个"
+        },
+        {
+          "variant_ref": "S23.2",
+          "name": "洋葱圈(8个)",
+          "price_fen": 1100,
+          "regular_price_fen": 1100,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 8,
+          "pack_unit": "个"
+        }
+      ],
+      "menu_card_lines": [
+        "洋葱圈",
+        "¥8起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "洋葱圈",
+        "observed_quantity": 1,
+        "description_lines": [
+          "汉堡王全球特色的洋葱圈小食！金黄酥脆，香气扑鼻，是不少消费者专程光顾汉堡王的挚爱之选！汉堡王全球特色的洋葱圈小食！金黄酥脆，香气扑鼻，是不少…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:洋葱圈(5个)"
+          ],
+          "variant_ref": "S23.1",
+          "detail_price_fen": 800,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "洋葱圈",
+          "汉堡王全球特色的洋葱圈小食！金黄酥脆，香气扑鼻，是不少消费者专程光顾汉堡王的挚爱之选！汉堡王全球特色的洋葱圈小食！金黄酥脆，香气扑鼻，是不少…",
+          "展开",
+          "规格",
+          "洋葱圈(5个)",
+          "¥8",
+          "洋葱圈(8个)",
+          "¥11",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:洋葱圈(5个)",
+          "¥",
+          "8",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S24",
+      "kind": "single",
       "name": "脆皮坚果新地",
       "menu_categories": [
         "小食甜品 /其他"
@@ -420,9 +2148,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S24.1",
+          "name": "脆皮坚果新地",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1200,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S24.2",
+          "name": "脆皮坚果新地×2",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "脆皮坚果新地",
+        "¥12起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "脆皮坚果新地",
+        "observed_quantity": 1,
+        "description_lines": [
+          "惊喜感满分的脆皮坚果新地，制胜诀窍是一层叠加一层的美味！浓稠的巧克力酱与北海道风味冰淇淋的邂逅，诞生出醇厚脆皮，把同样香脆的坚果颗粒牢牢锁在冰淇淋上，奇妙口感和混合味觉层层交织，重重美味层层递进。 *致敏物提示：“脆皮坚果新地”含有坚果成分。惊喜感满分的脆皮坚果新地，制胜诀窍是一层叠加一层的美味…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:脆皮坚果新地"
+          ],
+          "variant_ref": "S24.1",
+          "detail_price_fen": 1200,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "脆皮坚果新地",
+          "惊喜感满分的脆皮坚果新地，制胜诀窍是一层叠加一层的美味！浓稠的巧克力酱与北海道风味冰淇淋的邂逅，诞生出醇厚脆皮，把同样香脆的坚果颗粒牢牢锁在冰淇淋上，奇妙口感和混合味觉层层交织，重重美味层层递进。 *致敏物提示：“脆皮坚果新地”含有坚果成分。惊喜感满分的脆皮坚果新地，制胜诀窍是一层叠加一层的美味…",
+          "展开",
+          "规格",
+          "脆皮坚果新地",
+          "¥12",
+          "脆皮坚果新地×2",
+          "¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:脆皮坚果新地",
+          "¥",
+          "12",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S25",
+      "kind": "single",
       "name": "颗颗莓莓新地",
       "menu_categories": [
         "小食甜品 /其他"
@@ -436,9 +2264,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S25.1",
+          "name": "颗颗莓莓新地",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1200,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S25.2",
+          "name": "颗颗莓莓新地×2",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "颗颗莓莓新地",
+        "¥12起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "颗颗莓莓新地",
+        "observed_quantity": 1,
+        "description_lines": [
+          "颜值与实力兼具的颗颗莓莓新地，大颗草莓果肉加上浓郁草莓酱，醇香的北海道冰淇淋伴着草莓酱的酸甜清香，绵密轻盈的口感让人回味无穷，入口如恋爱般甜蜜。颜值与实力兼具的颗颗莓莓新地，大颗草莓果肉加上浓郁草莓…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:颗颗莓莓新地"
+          ],
+          "variant_ref": "S25.1",
+          "detail_price_fen": 1200,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "颗颗莓莓新地",
+          "颜值与实力兼具的颗颗莓莓新地，大颗草莓果肉加上浓郁草莓酱，醇香的北海道冰淇淋伴着草莓酱的酸甜清香，绵密轻盈的口感让人回味无穷，入口如恋爱般甜蜜。颜值与实力兼具的颗颗莓莓新地，大颗草莓果肉加上浓郁草莓…",
+          "展开",
+          "规格",
+          "颗颗莓莓新地",
+          "¥12",
+          "颗颗莓莓新地×2",
+          "¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:颗颗莓莓新地",
+          "¥",
+          "12",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S26",
+      "kind": "single",
       "name": "北海道风味华夫筒",
       "menu_categories": [
         "小食甜品 /其他"
@@ -452,9 +2380,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S26.1",
+          "name": "北海道风味华夫筒",
+          "price_fen": 500,
+          "regular_price_fen": 500,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 500,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S26.2",
+          "name": "北海道风味华夫筒×2",
+          "price_fen": 700,
+          "regular_price_fen": 700,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "北海道风味华夫筒",
+        "¥5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "北海道风味华夫筒",
+        "observed_quantity": 1,
+        "description_lines": [
+          "醇厚地道的牛奶香甜，造就了北海道风味冰淇淋独特的醇香，全新升级的黄油味华夫筒充盈着优雅的贵族感，与冰淇淋一起送入口中咔滋咔滋，香脆十足。醇厚地道的牛奶香甜，造就了北海道风味冰淇淋独特的醇香，…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:北海道风味华夫筒"
+          ],
+          "variant_ref": "S26.1",
+          "detail_price_fen": 500,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "北海道风味华夫筒",
+          "醇厚地道的牛奶香甜，造就了北海道风味冰淇淋独特的醇香，全新升级的黄油味华夫筒充盈着优雅的贵族感，与冰淇淋一起送入口中咔滋咔滋，香脆十足。醇厚地道的牛奶香甜，造就了北海道风味冰淇淋独特的醇香，…",
+          "展开",
+          "规格",
+          "北海道风味华夫筒",
+          "¥5",
+          "北海道风味华夫筒×2",
+          "¥7",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:北海道风味华夫筒",
+          "¥",
+          "5",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S27",
+      "kind": "single",
       "name": "玩味双拼派(2个)",
       "menu_categories": [
         "小食甜品 /其他"
@@ -468,9 +2496,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S27.1",
+          "name": "玩味双拼派(2个)",
+          "price_fen": 800,
+          "regular_price_fen": 800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 800,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 2,
+          "pack_unit": "个"
+        },
+        {
+          "variant_ref": "S27.2",
+          "name": "玩味双拼派(4个)",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 4,
+          "pack_unit": "个"
+        }
+      ],
+      "menu_card_lines": [
+        "玩味双拼派(2个)",
+        "¥8起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "玩味双拼派(2个)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "肉桂苹果风味派：绵密香甜而不腻，内含脆爽苹果内馅；开心果奶咖风味派：丝滑浓郁醇厚坚果香肉桂苹果风味派：绵密香甜而不腻，内含脆爽苹果内馅；开心…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:玩味双拼派(2个)"
+          ],
+          "variant_ref": "S27.1",
+          "detail_price_fen": 800,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "玩味双拼派(2个)",
+          "肉桂苹果风味派：绵密香甜而不腻，内含脆爽苹果内馅；开心果奶咖风味派：丝滑浓郁醇厚坚果香肉桂苹果风味派：绵密香甜而不腻，内含脆爽苹果内馅；开心…",
+          "展开",
+          "规格",
+          "玩味双拼派(2个)",
+          "¥8",
+          "玩味双拼派(4个)",
+          "¥12",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:玩味双拼派(2个)",
+          "¥",
+          "8",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S28",
+      "kind": "single",
       "name": "酷黑巧心派（1个）",
       "menu_categories": [
         "小食甜品 /其他"
@@ -484,9 +2612,146 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S28.1",
+          "name": "酷黑巧心派（1个）",
+          "price_fen": 800,
+          "regular_price_fen": 800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 800,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "个"
+        },
+        {
+          "variant_ref": "S28.2",
+          "name": "酷黑巧心派×2",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "酷黑巧心派（1个）",
+        "¥8起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "酷黑巧心派（1个）",
+        "observed_quantity": 1,
+        "description_lines": [
+          "超走心的酷黑巧心派，包藏着满心浪漫等你发现！巧克力与派皮在舌尖浪漫舞动，极具层次感的香脆派皮口感惊喜满满，搭配甜而不腻、浓郁醇正的巧克力酱，咀嚼出富有动感的韵律，美味指数爆棚，分分钟俘获你的味蕾！超走心的酷黑巧心派，包藏着满心浪漫等你发现！巧克力与派…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:酷黑巧心派（1个）"
+          ],
+          "variant_ref": "S28.1",
+          "detail_price_fen": 800,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "酷黑巧心派（1个）",
+          "超走心的酷黑巧心派，包藏着满心浪漫等你发现！巧克力与派皮在舌尖浪漫舞动，极具层次感的香脆派皮口感惊喜满满，搭配甜而不腻、浓郁醇正的巧克力酱，咀嚼出富有动感的韵律，美味指数爆棚，分分钟俘获你的味蕾！超走心的酷黑巧心派，包藏着满心浪漫等你发现！巧克力与派…",
+          "展开",
+          "规格",
+          "酷黑巧心派（1个）",
+          "¥8",
+          "酷黑巧心派×2",
+          "¥12",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:酷黑巧心派（1个）",
+          "¥",
+          "8",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S29",
+      "kind": "single",
+      "name": "乳酸菌风味气泡美式",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥16",
+        "displayed_fen": 1600,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S29.1",
+          "name": "乳酸菌风味气泡美式",
+          "price_fen": 1600,
+          "regular_price_fen": 1600,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "乳酸菌风味气泡",
+        "美式",
+        "¥16"
+      ],
+      "detail": null
+    },
+    {
+      "ref": "S30",
+      "kind": "single",
       "name": "国王浓浓澳白",
       "menu_categories": [
         "现磨咖啡"
@@ -500,9 +2765,161 @@
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S30.1",
+          "name": "国王浓浓澳白(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2100,
+          "card_price_fen": 800,
+          "discount_fen": 1300,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 2100,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1300,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S30.2",
+          "name": "国王浓浓澳白(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2300,
+          "card_price_fen": 800,
+          "discount_fen": 1500,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 15,
+            "regular_price_fen": 2300,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1500,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "国王浓浓澳白",
+        "¥21¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "国王浓浓澳白",
+        "observed_quantity": 1,
+        "description_lines": [
+          "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:国王浓浓澳白(中杯)"
+          ],
+          "variant_ref": "S30.1",
+          "detail_price_fen": 800,
+          "price_line": 20,
+          "card_price_formula": {
+            "regular_price_fen": 2100,
+            "discount_fen": 1300,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "国王浓浓澳白",
+          "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…",
+          "展开",
+          "规格",
+          "国王浓浓澳白(中杯)",
+          "¥8¥21",
+          "国王浓浓澳白(大杯)",
+          "¥8¥23",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:国王浓浓澳白(中杯)",
+          "¥",
+          "21",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥13"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "国王浓浓澳白",
+              "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…",
+              "展开",
+              "规格",
+              "国王浓浓澳白(中杯)",
+              "¥8¥21",
+              "国王浓浓澳白(大杯)",
+              "¥8¥23",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:国王浓浓澳白(大杯)",
+              "¥",
+              "23",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥15"
+            ],
+            "variant_ref": "S30.2"
+          }
+        ]
+      }
     },
     {
+      "ref": "S31",
+      "kind": "single",
       "name": "冰国王浓浓澳白",
       "menu_categories": [
         "现磨咖啡"
@@ -516,25 +2933,389 @@
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S31.1",
+          "name": "冰国王浓浓澳白(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2100,
+          "card_price_fen": 800,
+          "discount_fen": 1300,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 2100,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1300,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S31.2",
+          "name": "冰国王浓浓澳白(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2300,
+          "card_price_fen": 800,
+          "discount_fen": 1500,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 15,
+            "regular_price_fen": 2300,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1500,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "冰国王浓浓澳白",
+        "¥21¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "冰国王浓浓澳白",
+        "observed_quantity": 1,
+        "description_lines": [
+          "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:冰国王浓浓澳白(中杯)"
+          ],
+          "variant_ref": "S31.1",
+          "detail_price_fen": 800,
+          "price_line": 20,
+          "card_price_formula": {
+            "regular_price_fen": 2100,
+            "discount_fen": 1300,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "冰国王浓浓澳白",
+          "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…",
+          "展开",
+          "规格",
+          "冰国王浓浓澳白(中杯)",
+          "¥8¥21",
+          "冰国王浓浓澳白(大杯)",
+          "¥8¥23",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:冰国王浓浓澳白(中杯)",
+          "¥",
+          "21",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥13"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "冰国王浓浓澳白",
+              "增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量增加20%以上，与加浓双倍意式浓缩交融，使细腻奶香与黑巧克力风味巧妙融合，醇香余韵滋味无人不爱，当得是每位咖啡爱好者的不二之选。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。增加约20%的咖啡豆造就明朗醇香具佳的香醇澳白。牛奶用量…",
+              "展开",
+              "规格",
+              "冰国王浓浓澳白(中杯)",
+              "¥8¥21",
+              "冰国王浓浓澳白(大杯)",
+              "¥8¥23",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:冰国王浓浓澳白(大杯)",
+              "¥",
+              "23",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥15"
+            ],
+            "variant_ref": "S31.2"
+          }
+        ]
+      }
     },
     {
+      "ref": "S32",
+      "kind": "single",
       "name": "国王浓浓拿铁",
       "menu_categories": [
         "现磨咖啡"
       ],
       "menu_price": {
-        "label": "¥19¥8起",
+        "label": "¥14¥8起",
         "displayed_fen": 800,
         "is_starting_price": true,
-        "comparison_price_fen": 1900
+        "comparison_price_fen": 1400
       },
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S32.1",
+          "name": "国王浓浓拿铁（小胖杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1400,
+          "card_price_fen": 800,
+          "discount_fen": 600,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1400,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 600,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S32.2",
+          "name": "国王浓浓拿铁(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1900,
+          "card_price_fen": 800,
+          "discount_fen": 1100,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 17,
+            "regular_price_fen": 1900,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 1100,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S32.3",
+          "name": "国王浓浓拿铁(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2200,
+          "card_price_fen": 800,
+          "discount_fen": 1400,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 2,
+            "selection_line": 17,
+            "regular_price_fen": 2200,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 1400,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "国王浓浓拿铁",
+        "¥14¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "国王浓浓拿铁",
+        "observed_quantity": 1,
+        "description_lines": [
+          "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:国王浓浓拿铁（小胖杯)"
+          ],
+          "variant_ref": "S32.1",
+          "detail_price_fen": 800,
+          "price_line": 22,
+          "card_price_formula": {
+            "regular_price_fen": 1400,
+            "discount_fen": 600,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "国王浓浓拿铁",
+          "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…",
+          "展开",
+          "规格",
+          "国王浓浓拿铁（小胖杯)",
+          "¥8¥14",
+          "国王浓浓拿铁(中杯)",
+          "¥8¥19",
+          "国王浓浓拿铁(大杯)",
+          "¥8¥22",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:国王浓浓拿铁（小胖杯)",
+          "¥",
+          "14",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥6"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "国王浓浓拿铁",
+              "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…",
+              "展开",
+              "规格",
+              "国王浓浓拿铁（小胖杯)",
+              "¥8¥14",
+              "国王浓浓拿铁(中杯)",
+              "¥8¥19",
+              "国王浓浓拿铁(大杯)",
+              "¥8¥22",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:国王浓浓拿铁(中杯)",
+              "¥",
+              "19",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥11"
+            ],
+            "variant_ref": "S32.2"
+          },
+          {
+            "raw_lines": [
+              "国王浓浓拿铁",
+              "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…",
+              "展开",
+              "规格",
+              "国王浓浓拿铁（小胖杯)",
+              "¥8¥14",
+              "国王浓浓拿铁(中杯)",
+              "¥8¥19",
+              "国王浓浓拿铁(大杯)",
+              "¥8¥22",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:国王浓浓拿铁(大杯)",
+              "¥",
+              "22",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥14"
+            ],
+            "variant_ref": "S32.3"
+          }
+        ]
+      }
     },
     {
+      "ref": "S33",
+      "kind": "single",
       "name": "冰国王浓浓拿铁",
       "menu_categories": [
         "现磨咖啡"
@@ -548,9 +3329,260 @@
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S33.1",
+          "name": "冰国王浓浓拿铁(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1900,
+          "card_price_fen": 800,
+          "discount_fen": 1100,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1900,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1100,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S33.2",
+          "name": "冰国王浓浓拿铁(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 2200,
+          "card_price_fen": 800,
+          "discount_fen": 1400,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 15,
+            "regular_price_fen": 2200,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1400,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "冰国王浓浓拿铁",
+        "¥19¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "冰国王浓浓拿铁",
+        "observed_quantity": 1,
+        "description_lines": [
+          "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:冰国王浓浓拿铁(中杯)"
+          ],
+          "variant_ref": "S33.1",
+          "detail_price_fen": 800,
+          "price_line": 20,
+          "card_price_formula": {
+            "regular_price_fen": 1900,
+            "discount_fen": 1100,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "冰国王浓浓拿铁",
+          "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…",
+          "展开",
+          "规格",
+          "冰国王浓浓拿铁(中杯)",
+          "¥8¥19",
+          "冰国王浓浓拿铁(大杯)",
+          "¥8¥22",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:冰国王浓浓拿铁(中杯)",
+          "¥",
+          "19",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥11"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "冰国王浓浓拿铁",
+              "咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁甘甜。双倍浓缩基底，与细腻香滑的牛奶交织在一起，咖啡与牛奶的绝妙平衡，让口感香而不腻，醇浓滋味在唇齿间流淌。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。咖啡豆用量增加约50%，牛奶浓度增加约22%，风味更加浓郁…",
+              "展开",
+              "规格",
+              "冰国王浓浓拿铁(中杯)",
+              "¥8¥19",
+              "冰国王浓浓拿铁(大杯)",
+              "¥8¥22",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:冰国王浓浓拿铁(大杯)",
+              "¥",
+              "22",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥14"
+            ],
+            "variant_ref": "S33.2"
+          }
+        ]
+      }
     },
     {
+      "ref": "S34",
+      "kind": "single",
+      "name": "国王浓浓卡布基诺",
+      "menu_categories": [
+        "现磨咖啡"
+      ],
+      "menu_price": {
+        "label": "¥19起",
+        "displayed_fen": 1900,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S34.1",
+          "name": "国王浓浓卡布基诺(中杯)",
+          "price_fen": 1900,
+          "regular_price_fen": 1900,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 13,
+            "regular_price_fen": 1900,
+            "regular_price_line": 15,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "国王浓浓卡布基诺",
+        "¥19起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "国王浓浓卡布基诺",
+        "observed_quantity": 1,
+        "description_lines": [
+          "双倍意式浓缩加上绵密厚实奶泡，丰富口感一口爱上。咖啡豆用量增加30%以上，更凸显出咖啡的黑巧克力风味。牛奶用量增加35%以上，细腻奶泡丰富达杯三分之一，满满一杯，拓展你的味蕾边界。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。双倍意式浓缩加上绵密厚实奶泡，丰富口感一口爱上。咖啡豆…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 13,
+          "raw_selection": [
+            "已选:国王浓浓卡布基诺(中杯)"
+          ],
+          "variant_ref": "S34.1",
+          "detail_price_fen": 1900,
+          "price_line": 15,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "国王浓浓卡布基诺",
+          "双倍意式浓缩加上绵密厚实奶泡，丰富口感一口爱上。咖啡豆用量增加30%以上，更凸显出咖啡的黑巧克力风味。牛奶用量增加35%以上，细腻奶泡丰富达杯三分之一，满满一杯，拓展你的味蕾边界。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。双倍意式浓缩加上绵密厚实奶泡，丰富口感一口爱上。咖啡豆…",
+          "展开",
+          "规格",
+          "国王浓浓卡布基诺(中杯)",
+          "¥19",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:国王浓浓卡布基诺(中杯)",
+          "¥",
+          "19",
+          "选好了"
+        ]
+      }
+    },
+    {
+      "ref": "S35",
+      "kind": "single",
       "name": "国王浓浓美式",
       "menu_categories": [
         "现磨咖啡"
@@ -564,9 +3596,221 @@
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S35.1",
+          "name": "国王浓浓美式(小胖杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1000,
+          "card_price_fen": 800,
+          "discount_fen": 200,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1000,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 200,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S35.2",
+          "name": "国王浓浓美式(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1500,
+          "card_price_fen": 800,
+          "discount_fen": 700,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 17,
+            "regular_price_fen": 1500,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 700,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S35.3",
+          "name": "国王浓浓美式(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1800,
+          "card_price_fen": 800,
+          "discount_fen": 1000,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 2,
+            "selection_line": 17,
+            "regular_price_fen": 1800,
+            "regular_price_line": 19,
+            "card_price_fen": 800,
+            "discount_fen": 1000,
+            "card_price_line": 22,
+            "discount_line": 25
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "国王浓浓美式",
+        "¥10¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "国王浓浓美式",
+        "observed_quantity": 1,
+        "description_lines": [
+          "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:国王浓浓美式(小胖杯)"
+          ],
+          "variant_ref": "S35.1",
+          "detail_price_fen": 800,
+          "price_line": 22,
+          "card_price_formula": {
+            "regular_price_fen": 1000,
+            "discount_fen": 200,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "国王浓浓美式",
+          "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…",
+          "展开",
+          "规格",
+          "国王浓浓美式(小胖杯)",
+          "¥8¥10",
+          "国王浓浓美式(中杯)",
+          "¥8¥15",
+          "国王浓浓美式(大杯)",
+          "¥8¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:国王浓浓美式(小胖杯)",
+          "¥",
+          "10",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥2"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "国王浓浓美式",
+              "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…",
+              "展开",
+              "规格",
+              "国王浓浓美式(小胖杯)",
+              "¥8¥10",
+              "国王浓浓美式(中杯)",
+              "¥8¥15",
+              "国王浓浓美式(大杯)",
+              "¥8¥18",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:国王浓浓美式(中杯)",
+              "¥",
+              "15",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥7"
+            ],
+            "variant_ref": "S35.2"
+          },
+          {
+            "raw_lines": [
+              "国王浓浓美式",
+              "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…",
+              "展开",
+              "规格",
+              "国王浓浓美式(小胖杯)",
+              "¥8¥10",
+              "国王浓浓美式(中杯)",
+              "¥8¥15",
+              "国王浓浓美式(大杯)",
+              "¥8¥18",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:国王浓浓美式(大杯)",
+              "¥",
+              "18",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥10"
+            ],
+            "variant_ref": "S35.3"
+          }
+        ]
+      }
     },
     {
+      "ref": "S36",
+      "kind": "single",
       "name": "冰国王浓浓美式",
       "menu_categories": [
         "现磨咖啡"
@@ -580,9 +3824,197 @@
       "menu_action": "优惠购买",
       "availability": "listed",
       "offer_type": "promotion",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S36.1",
+          "name": "冰国王浓浓美式(中杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1500,
+          "card_price_fen": 800,
+          "discount_fen": 700,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1500,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 700,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S36.2",
+          "name": "冰国王浓浓美式(大杯)",
+          "price_fen": 800,
+          "regular_price_fen": 1800,
+          "card_price_fen": 800,
+          "discount_fen": 1000,
+          "surcharge_fen": null,
+          "price_source": "observed_card_selection",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "selection_evidence": {
+            "source": "selection_rechecks",
+            "recheck_index": 1,
+            "selection_line": 15,
+            "regular_price_fen": 1800,
+            "regular_price_line": 17,
+            "card_price_fen": 800,
+            "discount_fen": 1000,
+            "card_price_line": 20,
+            "discount_line": 23
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "冰国王浓浓美式",
+        "¥15¥8起",
+        "优惠购买"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "冰国王浓浓美式",
+        "observed_quantity": 1,
+        "description_lines": [
+          "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:冰国王浓浓美式(中杯)"
+          ],
+          "variant_ref": "S36.1",
+          "detail_price_fen": 800,
+          "price_line": 20,
+          "card_price_formula": {
+            "regular_price_fen": 1500,
+            "discount_fen": 700,
+            "card_price_fen": 800
+          }
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "冰国王浓浓美式",
+          "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…",
+          "展开",
+          "规格",
+          "冰国王浓浓美式(中杯)",
+          "¥8¥15",
+          "冰国王浓浓美式(大杯)",
+          "¥8¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:冰国王浓浓美式(中杯)",
+          "¥",
+          "15",
+          "购买",
+          "¥",
+          "8",
+          "价格",
+          "本单优惠",
+          "¥7"
+        ],
+        "selection_rechecks": [
+          {
+            "raw_lines": [
+              "冰国王浓浓美式",
+              "浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口感，增添明亮滋味。臻选高海拔阿拉比卡精品高山咖啡豆，由Q-grader品鉴师精致拼配，纯粹的美式咖啡中伴随着清新花果、坚果和巧克力香味，味蕾尽享回味。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。浓享升级，咖啡豆用量增加30%以上，完美萃取比例为醇厚口…",
+              "展开",
+              "规格",
+              "冰国王浓浓美式(中杯)",
+              "¥8¥15",
+              "冰国王浓浓美式(大杯)",
+              "¥8¥18",
+              "数量",
+              "1",
+              "说明",
+              "图片仅供参考，产品和包装请以实物为准。",
+              "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+              "省是指比其中所含单品的常规单买价总和省的金额。",
+              "已选:冰国王浓浓美式(大杯)",
+              "¥",
+              "18",
+              "购买",
+              "¥",
+              "8",
+              "价格",
+              "本单优惠",
+              "¥10"
+            ],
+            "variant_ref": "S36.2"
+          }
+        ]
+      }
     },
     {
+      "ref": "S37",
+      "kind": "single",
+      "name": "乳酸菌风味气泡饮",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥13.5",
+        "displayed_fen": 1350,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S37.1",
+          "name": "乳酸菌风味气泡饮",
+          "price_fen": 1350,
+          "regular_price_fen": 1350,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "乳酸菌风味气泡饮",
+        "¥13.5"
+      ],
+      "detail": null
+    },
+    {
+      "ref": "S38",
+      "kind": "single",
       "name": "无糖柠檬风味红茶",
       "menu_categories": [
         "饮品"
@@ -596,9 +4028,117 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S38.1",
+          "name": "无糖柠檬风味红茶",
+          "price_fen": 1250,
+          "regular_price_fen": 1250,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1250,
+            "regular_price_line": 19,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S38.2",
+          "name": "无糖柠檬风味红茶X2",
+          "price_fen": 1870,
+          "regular_price_fen": 1870,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "无糖柠檬风味红茶",
+        "¥12.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "无糖柠檬风味红茶",
+        "observed_quantity": 1,
+        "description_lines": [
+          "柠檬的酸甜，搭配红茶舒适滋味，0糖清爽无负担。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。“无糖”：数据来源于第三方检测报告，参照《食品安全国家标准预包装食品营养标签通则 》(GB 28050—2025)，碳水化合物(糖)≤0.5g/100g(固体)或100 mL(液体)，可以称为无糖。柠檬的酸甜，搭配红茶舒适滋味，0糖清爽无负担。饮品标注…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:无糖柠檬风味红茶(正常冰)"
+          ],
+          "variant_ref": "S38.1",
+          "detail_price_fen": 1250,
+          "price_line": 19,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "无糖柠檬风味红茶",
+          "柠檬的酸甜，搭配红茶舒适滋味，0糖清爽无负担。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。“无糖”：数据来源于第三方检测报告，参照《食品安全国家标准预包装食品营养标签通则 》(GB 28050—2025)，碳水化合物(糖)≤0.5g/100g(固体)或100 mL(液体)，可以称为无糖。柠檬的酸甜，搭配红茶舒适滋味，0糖清爽无负担。饮品标注…",
+          "展开",
+          "规格",
+          "无糖柠檬风味红茶",
+          "¥12.5",
+          "无糖柠檬风味红茶X2",
+          "¥18.7",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:无糖柠檬风味红茶(正常冰)",
+          "¥",
+          "12.5",
+          "选好了"
+        ]
+      },
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
     },
     {
+      "ref": "S39",
+      "kind": "single",
       "name": "西柚风味气泡饮(0糖0卡)",
       "menu_categories": [
         "饮品"
@@ -612,9 +4152,241 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S39.1",
+          "name": "西柚风味气泡饮(0糖0卡)",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1200,
+            "regular_price_line": 19,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S39.2",
+          "name": "西柚风味气泡饮(0糖0卡)x2",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "西柚风味气泡饮(0糖0卡)",
+        "¥12起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "西柚风味气泡饮(0糖0卡)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "葡萄柚的酸甜滋味自然舒适，悠长细腻，伴随着气泡的清爽，在口中瞬间爆开。0糖0卡的气泡饮喝起来清爽无负担，“0糖0卡“：数据来源于第三方检查报告，参照《食品安全国家标准预包装食品营养标签通则 》（GB 28050—2011 ），饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。葡萄柚的酸甜滋味自然舒适，悠长细腻，伴随着气泡的清爽，…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:西柚风味气泡饮(0糖0卡) (正常冰)"
+          ],
+          "variant_ref": "S39.1",
+          "detail_price_fen": 1200,
+          "price_line": 19,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "西柚风味气泡饮(0糖0卡)",
+          "葡萄柚的酸甜滋味自然舒适，悠长细腻，伴随着气泡的清爽，在口中瞬间爆开。0糖0卡的气泡饮喝起来清爽无负担，“0糖0卡“：数据来源于第三方检查报告，参照《食品安全国家标准预包装食品营养标签通则 》（GB 28050—2011 ），饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。葡萄柚的酸甜滋味自然舒适，悠长细腻，伴随着气泡的清爽，…",
+          "展开",
+          "规格",
+          "西柚风味气泡饮(0糖0卡)",
+          "¥12",
+          "西柚风味气泡饮(0糖0卡)x2",
+          "¥18",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:西柚风味气泡饮(0糖0卡) (正常冰)",
+          "¥",
+          "12",
+          "选好了"
+        ]
+      },
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
     },
     {
+      "ref": "S40",
+      "kind": "single",
+      "name": "美汁源橙汁",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥12.5起",
+        "displayed_fen": 1250,
+        "is_starting_price": true,
+        "comparison_price_fen": null
+      },
+      "menu_action": "去定制",
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S40.1",
+          "name": "美汁源橙汁",
+          "price_fen": 1250,
+          "regular_price_fen": 1250,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 17,
+            "regular_price_fen": 1250,
+            "regular_price_line": 19,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S40.2",
+          "name": "美汁源橙汁x2",
+          "price_fen": 1870,
+          "regular_price_fen": 1870,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "美汁源橙汁",
+        "¥12.5起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "美汁源橙汁",
+        "observed_quantity": 1,
+        "description_lines": [
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 17,
+          "raw_selection": [
+            "已选:美汁源橙汁 (正常冰)"
+          ],
+          "variant_ref": "S40.1",
+          "detail_price_fen": 1250,
+          "price_line": 19,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "美汁源橙汁",
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…",
+          "展开",
+          "规格",
+          "美汁源橙汁",
+          "¥12.5",
+          "美汁源橙汁x2",
+          "¥18.7",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:美汁源橙汁 (正常冰)",
+          "¥",
+          "12.5",
+          "选好了"
+        ]
+      },
+      "verified_options": {
+        "ice": [
+          "正常冰",
+          "不加冰"
+        ]
+      }
+    },
+    {
+      "ref": "S41",
+      "kind": "single",
       "name": "可口可乐",
       "menu_categories": [
         "饮品"
@@ -630,18 +4402,122 @@
       "offer_type": "regular_listing",
       "variant_prices": [
         {
+          "variant_ref": "S41.1",
           "name": "可口可乐(小)",
-          "price_fen": 900
+          "price_fen": 900,
+          "regular_price_fen": 900,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 19,
+            "regular_price_fen": 900,
+            "regular_price_line": 21,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S41.2",
           "name": "可口可乐(中)",
-          "price_fen": 1000
+          "price_fen": 1000,
+          "regular_price_fen": 1000,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S41.3",
           "name": "可口可乐(大)",
-          "price_fen": 1200
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         }
       ],
+      "menu_card_lines": [
+        "可口可乐",
+        "¥9起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "可口可乐",
+        "observed_quantity": 1,
+        "description_lines": [
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 19,
+          "raw_selection": [
+            "已选:可口可乐(小) (正常冰)"
+          ],
+          "variant_ref": "S41.1",
+          "detail_price_fen": 900,
+          "price_line": 21,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "可口可乐",
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…",
+          "展开",
+          "规格",
+          "可口可乐(小)",
+          "¥9",
+          "可口可乐(中)",
+          "¥10",
+          "可口可乐(大)",
+          "¥12",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:可口可乐(小) (正常冰)",
+          "¥",
+          "9",
+          "选好了"
+        ]
+      },
       "verified_options": {
         "ice": [
           "正常冰",
@@ -650,6 +4526,8 @@
       }
     },
     {
+      "ref": "S42",
+      "kind": "single",
       "name": "无糖可口可乐",
       "menu_categories": [
         "饮品"
@@ -665,18 +4543,122 @@
       "offer_type": "regular_listing",
       "variant_prices": [
         {
+          "variant_ref": "S42.1",
           "name": "无糖可口可乐(小)",
-          "price_fen": 900
+          "price_fen": 900,
+          "regular_price_fen": 900,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 19,
+            "regular_price_fen": 900,
+            "regular_price_line": 21,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S42.2",
           "name": "无糖可口可乐(中)",
-          "price_fen": 1000
+          "price_fen": 1000,
+          "regular_price_fen": 1000,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S42.3",
           "name": "无糖可口可乐(大)",
-          "price_fen": 1200
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         }
       ],
+      "menu_card_lines": [
+        "无糖可口可乐",
+        "¥9起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "无糖可口可乐",
+        "observed_quantity": 1,
+        "description_lines": [
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 19,
+          "raw_selection": [
+            "已选:无糖可口可乐(小) (正常冰)"
+          ],
+          "variant_ref": "S42.1",
+          "detail_price_fen": 900,
+          "price_line": 21,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "无糖可口可乐",
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…",
+          "展开",
+          "规格",
+          "无糖可口可乐(小)",
+          "¥9",
+          "无糖可口可乐(中)",
+          "¥10",
+          "无糖可口可乐(大)",
+          "¥12",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:无糖可口可乐(小) (正常冰)",
+          "¥",
+          "9",
+          "选好了"
+        ]
+      },
       "verified_options": {
         "ice": [
           "正常冰",
@@ -685,6 +4667,8 @@
       }
     },
     {
+      "ref": "S43",
+      "kind": "single",
       "name": "雪碧",
       "menu_categories": [
         "饮品"
@@ -700,18 +4684,122 @@
       "offer_type": "regular_listing",
       "variant_prices": [
         {
+          "variant_ref": "S43.1",
           "name": "雪碧(小)",
-          "price_fen": 900
+          "price_fen": 900,
+          "regular_price_fen": 900,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 19,
+            "regular_price_fen": 900,
+            "regular_price_line": 21,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S43.2",
           "name": "雪碧(中)",
-          "price_fen": 1000
+          "price_fen": 1000,
+          "regular_price_fen": 1000,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         },
         {
+          "variant_ref": "S43.3",
           "name": "雪碧(大)",
-          "price_fen": 1200
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 9,
+          "price_line": 10,
+          "pack_quantity": 1,
+          "pack_unit": "份"
         }
       ],
+      "menu_card_lines": [
+        "雪碧",
+        "¥9起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "雪碧",
+        "observed_quantity": 1,
+        "description_lines": [
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 19,
+          "raw_selection": [
+            "已选:雪碧(小) (正常冰)"
+          ],
+          "variant_ref": "S43.1",
+          "detail_price_fen": 900,
+          "price_line": 21,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "雪碧",
+          "饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注容量会略有差异，所盛饮品量以实际为准。饮品标注的毫升数为标准容器本身容量，手工调制饮品与标注…",
+          "展开",
+          "规格",
+          "雪碧(小)",
+          "¥9",
+          "雪碧(中)",
+          "¥10",
+          "雪碧(大)",
+          "¥12",
+          "正常冰",
+          "不加冰",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:雪碧(小) (正常冰)",
+          "¥",
+          "9",
+          "选好了"
+        ]
+      },
       "verified_options": {
         "ice": [
           "正常冰",
@@ -720,6 +4808,44 @@
       }
     },
     {
+      "ref": "S44",
+      "kind": "single",
+      "name": "纯悦水(瓶装)",
+      "menu_categories": [
+        "饮品"
+      ],
+      "menu_price": {
+        "label": "¥5",
+        "displayed_fen": 500,
+        "is_starting_price": false,
+        "comparison_price_fen": null
+      },
+      "menu_action": null,
+      "availability": "listed",
+      "offer_type": "regular_listing",
+      "variant_prices": [
+        {
+          "variant_ref": "S44.1",
+          "name": "纯悦水(瓶装)",
+          "price_fen": 500,
+          "regular_price_fen": 500,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "纯悦水(瓶装)",
+        "¥5"
+      ],
+      "detail": null
+    },
+    {
+      "ref": "S45",
+      "kind": "single",
       "name": "蜂蜜味路易波士花草茶(热)",
       "menu_categories": [
         "饮品"
@@ -733,9 +4859,110 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S45.1",
+          "name": "蜂蜜味路易波士花草茶(热)",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1200,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S45.2",
+          "name": "蜂蜜味路易波士花草茶x2(热)",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "蜂蜜味路易波士",
+        "花草茶(热)",
+        "¥12起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "蜂蜜味路易波士 花草茶(热)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "川宁蜂蜜味路易波士花草茶，茶底甄选南非特色草本茶--路易波士茶，清香不苦涩，含超氧化物歧化酶 SOD，不含咖啡因，全天畅饮无负担；融合蜂蜜甜香，口感温润舒柔，富有层次。川宁蜂蜜味路易波士花草茶，茶底甄选南非特色草本茶--路易…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:蜂蜜味路易波士花草茶(热)"
+          ],
+          "variant_ref": "S45.1",
+          "detail_price_fen": 1200,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "蜂蜜味路易波士 花草茶(热)",
+          "川宁蜂蜜味路易波士花草茶，茶底甄选南非特色草本茶--路易波士茶，清香不苦涩，含超氧化物歧化酶 SOD，不含咖啡因，全天畅饮无负担；融合蜂蜜甜香，口感温润舒柔，富有层次。川宁蜂蜜味路易波士花草茶，茶底甄选南非特色草本茶--路易…",
+          "展开",
+          "规格",
+          "蜂蜜味路易波士花草茶(热)",
+          "¥12",
+          "蜂蜜味路易波士花草茶x2(热)",
+          "¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:蜂蜜味路易波士花草茶(热)",
+          "¥",
+          "12",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S46",
+      "kind": "single",
       "name": "豪门伯爵红茶(热)",
       "menu_categories": [
         "饮品"
@@ -749,9 +4976,109 @@
       "menu_action": "去定制",
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S46.1",
+          "name": "豪门伯爵红茶(热)",
+          "price_fen": 1200,
+          "regular_price_fen": 1200,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": true,
+          "line": 5,
+          "price_line": 6,
+          "selection_evidence": {
+            "source": "raw_lines",
+            "selection_line": 15,
+            "regular_price_fen": 1200,
+            "regular_price_line": 17,
+            "card_price_fen": null,
+            "discount_fen": null
+          },
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        },
+        {
+          "variant_ref": "S46.2",
+          "name": "豪门伯爵红茶x2(热)",
+          "price_fen": 1800,
+          "regular_price_fen": 1800,
+          "card_price_fen": null,
+          "discount_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_option",
+          "is_default": false,
+          "line": 7,
+          "price_line": 8,
+          "pack_quantity": 2,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "豪门伯爵红茶(热)",
+        "¥12起",
+        "去定制"
+      ],
+      "detail": {
+        "detail_status": "observed_variants",
+        "title": "豪门伯爵红茶(热)",
+        "observed_quantity": 1,
+        "description_lines": [
+          "川宁豪门伯爵红茶，英式经典调味红茶，源自英国300年传承，大师匠心拼配，严选红茶与佛手柑香经典配比，茶香清新柑橘风味，口感温润回甘，淡雅怡人川宁豪门伯爵红茶，英式经典调味红茶，源自英国300年传承…"
+        ],
+        "description_toggle": "展开",
+        "option_groups": [
+          {
+            "label": "规格",
+            "line": 4
+          }
+        ],
+        "options_toggle": null,
+        "default_configuration": {
+          "line": 15,
+          "raw_selection": [
+            "已选:豪门伯爵红茶(热)"
+          ],
+          "variant_ref": "S46.1",
+          "detail_price_fen": 1200,
+          "price_line": 17,
+          "card_price_formula": null
+        },
+        "notices": [
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。"
+        ],
+        "restriction_text": [],
+        "review_flags": [],
+        "unparsed_lines": [],
+        "raw_lines": [
+          "豪门伯爵红茶(热)",
+          "川宁豪门伯爵红茶，英式经典调味红茶，源自英国300年传承，大师匠心拼配，严选红茶与佛手柑香经典配比，茶香清新柑橘风味，口感温润回甘，淡雅怡人川宁豪门伯爵红茶，英式经典调味红茶，源自英国300年传承…",
+          "展开",
+          "规格",
+          "豪门伯爵红茶(热)",
+          "¥12",
+          "豪门伯爵红茶x2(热)",
+          "¥18",
+          "数量",
+          "1",
+          "说明",
+          "图片仅供参考，产品和包装请以实物为准。",
+          "图示产品餐厅供应情况有所差异，具体产品种类以餐厅实际供应为准。",
+          "省是指比其中所含单品的常规单买价总和省的金额。",
+          "已选:豪门伯爵红茶(热)",
+          "¥",
+          "12",
+          "选好了"
+        ]
+      }
     },
     {
+      "ref": "S47",
+      "kind": "single",
       "name": "臻选豆浆(热)",
       "menu_categories": [
         "饮品"
@@ -765,7 +5092,25 @@
       "menu_action": null,
       "availability": "listed",
       "offer_type": "regular_listing",
-      "variant_prices": null
+      "variant_prices": [
+        {
+          "variant_ref": "S47.1",
+          "name": "臻选豆浆(热)",
+          "price_fen": 900,
+          "regular_price_fen": 900,
+          "card_price_fen": null,
+          "surcharge_fen": null,
+          "price_source": "observed_menu",
+          "is_default": null,
+          "pack_quantity": 1,
+          "pack_unit": "份"
+        }
+      ],
+      "menu_card_lines": [
+        "臻选豆浆(热)",
+        "¥9"
+      ],
+      "detail": null
     }
   ]
 }

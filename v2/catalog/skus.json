@@ -1,8 +1,93 @@
 [
   {
+    "skuId": "truffle-whopper",
+    "productId": "truffle-whopper",
+    "name": "黑松露牛肝菌风味大皇堡"
+  },
+  {
+    "skuId": "whopper",
+    "productId": "whopper",
+    "name": "大皇堡"
+  },
+  {
+    "skuId": "double-whopper",
+    "productId": "double-whopper",
+    "name": "双层大皇堡"
+  },
+  {
+    "skuId": "triple-whopper",
+    "productId": "triple-whopper",
+    "name": "三层大皇堡"
+  },
+  {
+    "skuId": "truffle-whopper-jr",
+    "productId": "truffle-whopper-jr",
+    "name": "黑松露牛肝菌风味小皇堡"
+  },
+  {
+    "skuId": "whopper-jr",
+    "productId": "whopper-jr",
+    "name": "小皇堡"
+  },
+  {
+    "skuId": "cheeseburger",
+    "productId": "cheeseburger",
+    "name": "牛肉芝士堡"
+  },
+  {
+    "skuId": "double-cheeseburger",
+    "productId": "double-cheeseburger",
+    "name": "双层牛肉芝士堡"
+  },
+  {
+    "skuId": "triple-cheeseburger",
+    "productId": "triple-cheeseburger",
+    "name": "三层牛肉芝士堡"
+  },
+  {
+    "skuId": "classic-angus",
+    "productId": "classic-angus",
+    "name": "经典安格斯"
+  },
+  {
+    "skuId": "big-mouth-angus",
+    "productId": "big-mouth-angus",
+    "name": "大嘴安格斯"
+  },
+  {
+    "skuId": "wood-chicken",
+    "productId": "wood-chicken",
+    "name": "果木风味鸡腿堡"
+  },
+  {
+    "skuId": "spicy-chicken",
+    "productId": "spicy-chicken",
+    "name": "脆辣皇金鸡腿堡"
+  },
+  {
+    "skuId": "double-chicken-fruity",
+    "productId": "double-chicken",
+    "name": "双层厚鸡堡(果香)"
+  },
+  {
+    "skuId": "double-chicken-spicy",
+    "productId": "double-chicken",
+    "name": "双层厚鸡堡(麻辣)"
+  },
+  {
     "skuId": "fruity-chicken",
     "productId": "fruity-chicken",
     "name": "果香鸡排堡"
+  },
+  {
+    "skuId": "double-cod-tomato",
+    "productId": "double-cod-tomato",
+    "name": "双层鳕鱼堡(番茄)"
+  },
+  {
+    "skuId": "cod-tomato",
+    "productId": "cod-tomato",
+    "name": "香脆鳕鱼堡(番茄)"
   },
   {
     "skuId": "crispy-chicken",
@@ -30,14 +115,27 @@
     "name": "霸王鸡条(鲜辣)(6条)"
   },
   {
+    "skuId": "chicken-nuggets",
+    "productId": "chicken-nuggets",
+    "name": "王道嫩香鸡块(5块)",
+    "portion": {
+      "unit": "nugget",
+      "amount": 5
+    }
+  },
+  {
+    "skuId": "chicken-nuggets-10",
+    "productId": "chicken-nuggets",
+    "name": "王道嫩香鸡块(10块)",
+    "portion": {
+      "unit": "nugget",
+      "amount": 10
+    }
+  },
+  {
     "skuId": "beef-cheese-fries",
     "productId": "beef-cheese-fries",
     "name": "芝士牛肉酱粗薯条"
-  },
-  {
-    "skuId": "fries-ice-cream",
-    "productId": "fries-ice-cream",
-    "name": "有点高冷的薯霸王薯条/香草味冰淇淋"
   },
   {
     "skuId": "fries-s",
@@ -62,6 +160,279 @@
     "portion": {
       "rank": 3
     }
+  },
+  {
+    "skuId": "sweet-potato-fries",
+    "productId": "sweet-potato-fries",
+    "name": "红薯条"
+  },
+  {
+    "skuId": "onion-rings-5",
+    "productId": "onion-rings",
+    "name": "洋葱圈(5个)",
+    "portion": {
+      "unit": "onion-ring",
+      "amount": 5
+    }
+  },
+  {
+    "skuId": "onion-rings-8",
+    "productId": "onion-rings",
+    "name": "洋葱圈(8个)",
+    "portion": {
+      "unit": "onion-ring",
+      "amount": 8
+    }
+  },
+  {
+    "skuId": "nut-sundae",
+    "productId": "nut-sundae",
+    "name": "脆皮坚果新地"
+  },
+  {
+    "skuId": "nut-sundae-pair",
+    "productId": "nut-sundae-pair",
+    "name": "脆皮坚果新地×2",
+    "portion": {
+      "unit": "nut-sundae-serving",
+      "amount": 2
+    },
+    "pairOf": "nut-sundae"
+  },
+  {
+    "skuId": "berry-sundae",
+    "productId": "berry-sundae",
+    "name": "颗颗莓莓新地"
+  },
+  {
+    "skuId": "berry-sundae-pair",
+    "productId": "berry-sundae-pair",
+    "name": "颗颗莓莓新地×2",
+    "portion": {
+      "unit": "berry-sundae-serving",
+      "amount": 2
+    },
+    "pairOf": "berry-sundae"
+  },
+  {
+    "skuId": "waffle-cone",
+    "productId": "waffle-cone",
+    "name": "北海道风味华夫筒"
+  },
+  {
+    "skuId": "waffle-cone-pair",
+    "productId": "waffle-cone-pair",
+    "name": "北海道风味华夫筒×2",
+    "portion": {
+      "unit": "waffle-cone-serving",
+      "amount": 2
+    },
+    "pairOf": "waffle-cone"
+  },
+  {
+    "skuId": "pie-duo",
+    "productId": "pie-duo",
+    "name": "玩味双拼派(2个)"
+  },
+  {
+    "skuId": "pie-duo-pair",
+    "productId": "pie-duo-pair",
+    "name": "玩味双拼派(4个)",
+    "portion": {
+      "unit": "pie-duo-piece",
+      "amount": 4
+    },
+    "pairOf": "pie-duo"
+  },
+  {
+    "skuId": "chocolate-pie",
+    "productId": "chocolate-pie",
+    "name": "酷黑巧心派（1个）"
+  },
+  {
+    "skuId": "chocolate-pie-pair",
+    "productId": "chocolate-pie-pair",
+    "name": "酷黑巧心派×2",
+    "portion": {
+      "unit": "chocolate-pie-serving",
+      "amount": 2
+    },
+    "pairOf": "chocolate-pie"
+  },
+  {
+    "skuId": "sparkling-americano",
+    "productId": "sparkling-americano",
+    "name": "乳酸菌风味气泡美式"
+  },
+  {
+    "skuId": "flat-white-m",
+    "productId": "flat-white",
+    "name": "国王浓浓澳白(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "flat-white-l",
+    "productId": "flat-white",
+    "name": "国王浓浓澳白(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "iced-flat-white-m",
+    "productId": "iced-flat-white",
+    "name": "冰国王浓浓澳白(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "iced-flat-white-l",
+    "productId": "iced-flat-white",
+    "name": "冰国王浓浓澳白(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "latte-s",
+    "productId": "latte",
+    "name": "国王浓浓拿铁（小胖杯)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "latte-m",
+    "productId": "latte",
+    "name": "国王浓浓拿铁(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "latte-l",
+    "productId": "latte",
+    "name": "国王浓浓拿铁(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "iced-latte-m",
+    "productId": "iced-latte",
+    "name": "冰国王浓浓拿铁(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "iced-latte-l",
+    "productId": "iced-latte",
+    "name": "冰国王浓浓拿铁(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "cappuccino-m",
+    "productId": "cappuccino",
+    "name": "国王浓浓卡布基诺(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "americano-s",
+    "productId": "americano",
+    "name": "国王浓浓美式(小胖杯)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "americano-m",
+    "productId": "americano",
+    "name": "国王浓浓美式(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "americano-l",
+    "productId": "americano",
+    "name": "国王浓浓美式(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "iced-americano-m",
+    "productId": "iced-americano",
+    "name": "冰国王浓浓美式(中杯)",
+    "portion": {
+      "rank": 2
+    }
+  },
+  {
+    "skuId": "iced-americano-l",
+    "productId": "iced-americano",
+    "name": "冰国王浓浓美式(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "lactic-soda",
+    "productId": "lactic-soda",
+    "name": "乳酸菌风味气泡饮"
+  },
+  {
+    "skuId": "zero-lemon-tea",
+    "productId": "zero-lemon-tea",
+    "name": "无糖柠檬风味红茶"
+  },
+  {
+    "skuId": "zero-lemon-tea-pair",
+    "productId": "zero-lemon-tea-pair",
+    "name": "无糖柠檬风味红茶X2",
+    "portion": {
+      "unit": "zero-lemon-tea-serving",
+      "amount": 2
+    },
+    "pairOf": "zero-lemon-tea"
+  },
+  {
+    "skuId": "grapefruit-soda",
+    "productId": "grapefruit-soda",
+    "name": "西柚风味气泡饮(0糖0卡)"
+  },
+  {
+    "skuId": "grapefruit-soda-pair",
+    "productId": "grapefruit-soda-pair",
+    "name": "西柚风味气泡饮(0糖0卡)x2",
+    "portion": {
+      "unit": "grapefruit-soda-serving",
+      "amount": 2
+    },
+    "pairOf": "grapefruit-soda"
+  },
+  {
+    "skuId": "orange-juice",
+    "productId": "orange-juice",
+    "name": "美汁源橙汁"
+  },
+  {
+    "skuId": "orange-juice-pair",
+    "productId": "orange-juice-pair",
+    "name": "美汁源橙汁x2",
+    "portion": {
+      "unit": "orange-juice-serving",
+      "amount": 2
+    },
+    "pairOf": "orange-juice"
   },
   {
     "skuId": "cola-s",
@@ -136,89 +507,9 @@
     }
   },
   {
-    "skuId": "soy",
-    "productId": "soy",
-    "name": "臻选豆浆(热)"
-  },
-  {
-    "skuId": "double-chicken-fruity",
-    "productId": "double-chicken",
-    "name": "双层厚鸡堡(果香)"
-  },
-  {
-    "skuId": "double-cheeseburger",
-    "productId": "double-cheeseburger",
-    "name": "双层牛肉芝士堡"
-  },
-  {
-    "skuId": "cheeseburger",
-    "productId": "cheeseburger",
-    "name": "牛肉芝士堡"
-  },
-  {
-    "skuId": "whopper-jr",
-    "productId": "whopper-jr",
-    "name": "小皇堡"
-  },
-  {
-    "skuId": "cod-tomato",
-    "productId": "cod-tomato",
-    "name": "香脆鳕鱼堡(番茄)"
-  },
-  {
-    "skuId": "chicken-nuggets",
-    "productId": "chicken-nuggets",
-    "name": "王道嫩香鸡块(5块)"
-  },
-  {
-    "skuId": "onion-rings-8",
-    "productId": "onion-rings",
-    "name": "洋葱圈(8个)"
-  },
-  {
-    "skuId": "nut-sundae",
-    "productId": "nut-sundae",
-    "name": "脆皮坚果新地"
-  },
-  {
-    "skuId": "berry-sundae",
-    "productId": "berry-sundae",
-    "name": "颗颗莓莓新地"
-  },
-  {
-    "skuId": "chocolate-pie",
-    "productId": "chocolate-pie",
-    "name": "酷黑巧心派（1个）"
-  },
-  {
-    "skuId": "grapefruit-soda",
-    "productId": "grapefruit-soda",
-    "name": "西柚风味气泡饮(0糖0卡)"
-  },
-  {
-    "skuId": "iced-americano-m",
-    "productId": "iced-americano",
-    "name": "冰国王浓浓美式(中杯)"
-  },
-  {
-    "skuId": "americano-m",
-    "productId": "americano",
-    "name": "国王浓浓美式(中杯)"
-  },
-  {
-    "skuId": "iced-latte-m",
-    "productId": "iced-latte",
-    "name": "冰国王浓浓拿铁(中杯)"
-  },
-  {
-    "skuId": "latte-m",
-    "productId": "latte",
-    "name": "国王浓浓拿铁(中杯)"
-  },
-  {
-    "skuId": "pie-duo",
-    "productId": "pie-duo",
-    "name": "玩味双拼派(2个)"
+    "skuId": "water",
+    "productId": "water",
+    "name": "纯悦水(瓶装)"
   },
   {
     "skuId": "rooibos",
@@ -226,8 +517,78 @@
     "name": "蜂蜜味路易波士花草茶(热)"
   },
   {
+    "skuId": "rooibos-pair",
+    "productId": "rooibos-pair",
+    "name": "蜂蜜味路易波士花草茶x2(热)",
+    "portion": {
+      "unit": "rooibos-serving",
+      "amount": 2
+    },
+    "pairOf": "rooibos"
+  },
+  {
     "skuId": "earl-grey",
     "productId": "earl-grey",
     "name": "豪门伯爵红茶(热)"
+  },
+  {
+    "skuId": "earl-grey-pair",
+    "productId": "earl-grey-pair",
+    "name": "豪门伯爵红茶x2(热)",
+    "portion": {
+      "unit": "earl-grey-serving",
+      "amount": 2
+    },
+    "pairOf": "earl-grey"
+  },
+  {
+    "skuId": "soy",
+    "productId": "soy",
+    "name": "臻选豆浆(热)"
+  },
+  {
+    "skuId": "orange-juice-m",
+    "productId": "orange-juice",
+    "name": "美汁源橙汁(中)"
+  },
+  {
+    "skuId": "cappuccino-l",
+    "productId": "cappuccino",
+    "name": "国王浓浓卡布基诺(大杯)",
+    "portion": {
+      "rank": 3
+    }
+  },
+  {
+    "skuId": "seven-layer-whopper",
+    "productId": "seven-layer-whopper",
+    "name": "7层皇堡"
+  },
+  {
+    "skuId": "milk",
+    "productId": "milk",
+    "name": "热牛奶"
+  },
+  {
+    "skuId": "beef-burger",
+    "productId": "beef-burger",
+    "name": "牛肉堡"
+  },
+  {
+    "skuId": "combo-cola-zero-s",
+    "productId": "combo-cola-zero",
+    "name": "无糖可乐(小)",
+    "portion": {
+      "rank": 1
+    }
+  },
+  {
+    "skuId": "chicken-nuggets-4",
+    "productId": "chicken-nuggets",
+    "name": "王道嫩香鸡块(4块)",
+    "portion": {
+      "unit": "nugget",
+      "amount": 4
+    }
   }
 ]

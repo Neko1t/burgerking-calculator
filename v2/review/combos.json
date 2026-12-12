@@ -1,392 +1,2159 @@
 [
   {
     "sourceRow": 1,
-    "name": "黑松露牛肝菌风味小皇堡四件套",
-    "priceLabel": "¥29.9起",
+    "ref": "C1",
+    "offerId": "official.weekend-7",
+    "name": "周末大放价随心搭7件5折",
+    "priceLabel": "¥56¥28.0起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [
+      "orange-juice-m"
+    ],
+    "nonFood": [],
+    "notices": [
+      "Happy567任选活动产品中5件享65折，6件享6折，7件享5折，折扣比例，是与不参加优惠活动情况下门店单买该产品的常规价格(或者其中所含单品的门店常规单买价总和)相比较。活动产品仅在展示菜单的汉堡王餐厅限时供应(仅限每周周五、周六、周日正餐时段供应，如遇法定节假日，优惠产品可能暂停供应，具体以餐厅点餐页显示为准)。活动产品所含的产品、种类，在不同餐厅会有差异，享受优惠的产品品项可能跟随季节或者新品上线做相应调整，具体以餐厅点餐页面显示为准，额外加购的辅料不享受折扣优惠，建议3-4人份"
+    ],
     "issues": [
-      "no_detail"
+      "usage_conditions",
+      "observed_quotes_only",
+      "rounding_unknown"
     ]
   },
   {
     "sourceRow": 2,
-    "name": "黑松露牛肝菌风味大皇堡三件套",
-    "priceLabel": "¥39.9起",
+    "ref": "C2",
+    "offerId": "official.beef-chicken-duo",
+    "name": "有牛有鸡双人餐六件套",
+    "priceLabel": "¥58.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 4
+      },
+      {
+        "groupIndex": 5,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 5
+      },
+      {
+        "groupIndex": 6,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 6
+      }
     ]
   },
   {
     "sourceRow": 3,
-    "name": "明星周边联名餐大皇堡新品四件套",
-    "priceLabel": "¥45.9起",
+    "ref": "C3",
+    "offerId": "official.chicken-bucket-5",
+    "name": "王牌炸鸡桶(5拼)",
+    "priceLabel": "¥39.9起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [],
     "issues": [
-      "no_detail"
+      "repeat_sampled"
+    ],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "garlic-wings"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "pepper-drumstick"
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "任选3份",
+        "choose": 3,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 1
+      }
     ]
   },
   {
     "sourceRow": 4,
-    "name": "玩味随心搭",
-    "priceLabel": "¥13.9起",
+    "ref": "C4",
+    "offerId": "official.truffle-jr-four",
+    "name": "黑松露牛肝菌风味小皇堡四件套",
+    "priceLabel": "¥29.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "truffle-whopper-jr"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 5,
-    "name": "有牛有鸡双人餐六件套",
-    "priceLabel": "¥58.9起",
+    "ref": "C5",
+    "offerId": "official.truffle-whopper-three",
+    "name": "黑松露牛肝菌风味大皇堡三件套",
+    "priceLabel": "¥39.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 6,
-    "name": "吃堡喝足四件套",
-    "priceLabel": "¥29.9起",
+    "ref": "C6",
+    "offerId": "official.collab-whopper-four",
+    "name": "明星周边联名餐大皇堡新品四件套",
+    "priceLabel": "¥45.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [],
+    "nonFood": [
+      "潘玮柏仿黑胶尺寸大卡套装"
+    ],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 2,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "onion-rings-5",
+          "chicken-nuggets"
+        ]
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择甜品",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "潘玮柏仿黑胶尺寸大卡套装",
+        "choose": 1,
+        "explicit": false,
+        "kind": "non_food"
+      }
     ]
   },
   {
     "sourceRow": 7,
-    "name": "双层厚堡三件套",
-    "priceLabel": "¥21.9起",
+    "ref": "C7",
+    "offerId": "official.weekend-6",
+    "name": "周末大放价随心搭6件6折",
+    "priceLabel": "¥48¥28.8起",
     "availability": "listed",
-    "issues": [
-      "sampled_only"
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [
+      "orange-juice-m"
     ],
-    "offerId": "official.double-stack"
+    "nonFood": [],
+    "notices": [
+      "Happy567任选活动产品中5件享65折，6件享6折，7件享5折，折扣比例，是与不参加优惠活动情况下门店单买该产品的常规价格(或者其中所含单品的门店常规单买价总和)相比较。活动产品仅在展示菜单的汉堡王餐厅限时供应(仅限每周周五、周六、周日正餐时段供应，如遇法定节假日，优惠产品可能暂停供应，具体以餐厅点餐页显示为准)。活动产品所含的产品、种类，在不同餐厅会有差异，享受优惠的产品品项可能跟随季节或者新品上线做相应调整，具体以餐厅点餐页面显示为准，额外加购的辅料不享受折扣优惠，建议3-4人份"
+    ],
+    "issues": [
+      "usage_conditions",
+      "observed_quotes_only",
+      "rounding_unknown"
+    ]
   },
   {
     "sourceRow": 8,
-    "name": "国王卡双层厚鸡堡三件套开卡赠鸡腿",
-    "priceLabel": "¥48¥21.9起",
+    "ref": "C8",
+    "offerId": "official.weekend-5",
+    "name": "周末大放价随心搭5件65折",
+    "priceLabel": "¥40¥26.0起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [
+      "orange-juice-m"
+    ],
+    "nonFood": [],
+    "notices": [
+      "Happy567任选活动产品中5件享65折，6件享6折，7件享5折，折扣比例，是与不参加优惠活动情况下门店单买该产品的常规价格(或者其中所含单品的门店常规单买价总和)相比较。活动产品仅在展示菜单的汉堡王餐厅限时供应(仅限每周周五、周六、周日正餐时段供应，如遇法定节假日，优惠产品可能暂停供应，具体以餐厅点餐页显示为准)。活动产品所含的产品、种类，在不同餐厅会有差异，享受优惠的产品品项可能跟随季节或者新品上线做相应调整，具体以餐厅点餐页面显示为准，额外加购的辅料不享受折扣优惠，建议3-4人份"
+    ],
     "issues": [
-      "king_card",
-      "no_detail"
+      "usage_conditions",
+      "observed_quotes_only",
+      "rounding_unknown"
     ]
   },
   {
     "sourceRow": 9,
-    "name": "脆辣皇金鸡腿堡三件套",
-    "priceLabel": "¥33.5起",
+    "ref": "C9",
+    "offerId": "official.feast-four",
+    "name": "吃堡喝足四件套",
+    "priceLabel": "¥29.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 4
+      }
     ]
   },
   {
     "sourceRow": 10,
-    "name": "国王卡精选鸡腿堡四件套",
-    "priceLabel": "¥55¥28.9起",
+    "ref": "C10",
+    "offerId": "official.double-stack",
+    "name": "双层厚堡三件套",
+    "priceLabel": "¥21.9起",
     "availability": "listed",
-    "issues": [
-      "king_card",
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 11,
-    "name": "国王卡大皇堡三件套",
-    "priceLabel": "¥41¥29.9起",
+    "ref": "C11",
+    "offerId": "official.king.double-stack",
+    "name": "国王卡双层厚鸡堡三件套开卡赠鸡腿",
+    "priceLabel": "¥48¥21.9起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品",
+      "开卡赠鸡腿"
+    ],
     "issues": [
-      "king_card",
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 4800,
+      "discountFen": 2610,
+      "cardFen": 2190
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 12,
-    "name": "国王卡大嘴安格斯三件套",
-    "priceLabel": "¥58¥40起",
+    "ref": "C12",
+    "offerId": "official.spicy-chicken-three",
+    "name": "脆辣皇金鸡腿堡三件套",
+    "priceLabel": "¥33.5起",
     "availability": "listed",
-    "issues": [
-      "king_card",
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "spicy-chicken"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 13,
-    "name": "层层揭秘联名套餐",
-    "priceLabel": "¥36.9起",
-    "availability": "sold_out",
+    "ref": "C13",
+    "offerId": "official.king.chicken-four",
+    "name": "国王卡精选鸡腿堡四件套",
+    "priceLabel": "¥55¥28.9起",
+    "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 5500,
+      "discountFen": 2610,
+      "cardFen": 2890
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 4
+      }
     ]
   },
   {
     "sourceRow": 14,
-    "name": "【堡已就位】联动套餐四件套",
-    "priceLabel": "¥30.9起",
-    "availability": "sold_out",
+    "ref": "C14",
+    "offerId": "official.king.whopper-three",
+    "name": "国王卡大皇堡三件套",
+    "priceLabel": "¥41¥29.9起",
+    "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 4100,
+      "discountFen": 1110,
+      "cardFen": 2990
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 15,
-    "name": "王牌炸鸡盒(4拼)",
-    "priceLabel": "¥29.9起",
+    "ref": "C15",
+    "offerId": "official.king.big-mouth-three",
+    "name": "国王卡大嘴安格斯三件套",
+    "priceLabel": "¥58¥40起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 5800,
+      "discountFen": 1800,
+      "cardFen": 4000
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "big-mouth-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 16,
-    "name": "王牌炸鸡桶(5拼)",
-    "priceLabel": "¥39.9起",
+    "ref": "C16",
+    "offerId": "official.chicken-box-4",
+    "name": "王牌炸鸡盒(4拼)",
+    "priceLabel": "¥29.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "garlic-wings"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "小食2区",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "小食3区",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "小食4区",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 17,
+    "ref": "C17",
+    "offerId": "official.garlic-wings-eight",
     "name": "酱酱脆鸡翅八翅鸡盒",
     "priceLabel": "¥41.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择小食",
+        "choose": 4,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "garlic-wings",
+          "garlic-wings",
+          "garlic-wings",
+          "garlic-wings"
+        ]
+      }
     ]
   },
   {
     "sourceRow": 18,
+    "ref": "C18",
+    "offerId": "official.chicken-bucket-10",
     "name": "王牌炸鸡桶(10拼)",
     "priceLabel": "¥69.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择小食",
+        "choose": 8,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "garlic-wings",
+          "garlic-wings",
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "cumin-chicken",
+          "cumin-chicken",
+          "chicken-strips",
+          "chicken-nuggets"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择饮料",
+        "choose": 2,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "cola-m",
+          "cola-m"
+        ]
+      }
     ]
   },
   {
     "sourceRow": 19,
-    "name": "欢聚桶三人餐10件套",
-    "priceLabel": "¥69.9起",
+    "ref": "C19",
+    "offerId": "official.duo-six",
+    "name": "精选双人餐六件套",
+    "priceLabel": "¥53.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "whopper"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 5,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 4
+      },
+      {
+        "groupIndex": 6,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 5
+      }
     ]
   },
   {
     "sourceRow": 20,
-    "name": "国王卡大皇堡四件套",
-    "priceLabel": "¥61¥38起",
+    "ref": "C20",
+    "offerId": "official.party-ten",
+    "name": "欢聚桶三人餐10件套",
+    "priceLabel": "¥69.9起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [],
+    "nonFood": [],
+    "notices": [],
     "issues": [
-      "king_card",
-      "no_detail"
+      "repeat_sampled"
+    ],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "任选3个汉堡",
+        "choose": 3,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "任选4个小食",
+        "choose": 4,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "任选3个甜品/饮料",
+        "choose": 3,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 21,
-    "name": "国王卡经典安格斯四件套",
-    "priceLabel": "¥69¥43.5起",
+    "ref": "C21",
+    "offerId": "official.king.weekend-duo",
+    "name": "国王卡周末双人分享餐8件套",
+    "priceLabel": "¥114.5起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
     "issues": [
       "king_card",
-      "no_detail"
+      "card_formula_unknown",
+      "repeat_sampled"
+    ],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "A区选1",
+        "choose": 1,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "B区选1",
+        "choose": 1,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "C区选1",
+        "choose": 1,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 4,
+        "label": "D区选1",
+        "choose": 1,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 4
+      },
+      {
+        "groupIndex": 5,
+        "label": "E区选2",
+        "choose": 2,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 5
+      },
+      {
+        "groupIndex": 6,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 6
+      },
+      {
+        "groupIndex": 7,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 7
+      }
     ]
   },
   {
     "sourceRow": 22,
-    "name": "国王卡大嘴安格斯四件套",
-    "priceLabel": "¥77¥48起",
+    "ref": "C22",
+    "offerId": "official.king.whopper-four",
+    "name": "国王卡大皇堡四件套",
+    "priceLabel": "¥61¥38起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "king_card",
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 6100,
+      "discountFen": 2300,
+      "cardFen": 3800
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "whopper"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 23,
-    "name": "国王卡黑松露牛肝菌风味大皇堡三件菌风味大皇堡三…套",
-    "priceLabel": "¥39.9¥33.9起",
+    "ref": "C23",
+    "offerId": "official.king.classic-angus-four",
+    "name": "国王卡经典安格斯四件套",
+    "priceLabel": "¥69¥43.5起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "truncated_name",
-      "king_card",
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 6900,
+      "discountFen": 2550,
+      "cardFen": 4350
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "classic-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 24,
-    "name": "国王卡经典安格斯三件套",
-    "priceLabel": "¥50¥35.4起",
+    "ref": "C24",
+    "offerId": "official.king.big-mouth-four",
+    "name": "国王卡大嘴安格斯四件套",
+    "priceLabel": "¥77¥48起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "king_card",
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 7700,
+      "discountFen": 2900,
+      "cardFen": 4800
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "big-mouth-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 25,
-    "name": "国王卡7层大皇堡+7个鸡腿",
-    "priceLabel": "¥182¥127起",
+    "ref": "C25",
+    "offerId": "official.king.truffle-three",
+    "name": "国王卡黑松露牛肝菌风味大皇堡三件套",
+    "priceLabel": "¥39.9¥33.9起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "king_card",
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 3990,
+      "discountFen": 600,
+      "cardFen": 3390
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "truffle-whopper"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 26,
-    "name": "大皇堡三件套",
-    "priceLabel": "¥41起",
+    "ref": "C26",
+    "offerId": "official.king.classic-angus-three",
+    "name": "国王卡经典安格斯三件套",
+    "priceLabel": "¥50¥35.4起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 5000,
+      "discountFen": 1460,
+      "cardFen": 3540
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "classic-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 27,
-    "name": "算你行7层大皇堡两件套",
-    "priceLabel": "¥89.9起",
+    "ref": "C27",
+    "offerId": "official.king.seven-layer",
+    "name": "国王卡7层大皇堡+7个鸡腿",
+    "priceLabel": "¥182¥127起",
     "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "seven-layer-whopper"
+    ],
+    "nonFood": [],
+    "notices": [
+      "特享权益折扣餐品"
+    ],
     "issues": [
-      "no_detail"
+      "king_card"
+    ],
+    "cardFormula": {
+      "regularFen": 18200,
+      "discountFen": 5500,
+      "cardFen": 12700
+    },
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "seven-layer-whopper"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 7,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "pepper-drumstick",
+          "pepper-drumstick"
+        ]
+      }
     ]
   },
   {
     "sourceRow": 28,
-    "name": "小皇堡三件套",
-    "priceLabel": "¥28起",
+    "ref": "C28",
+    "offerId": "official.whopper-three",
+    "name": "大皇堡三件套",
+    "priceLabel": "¥41起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 29,
-    "name": "牛肉芝士堡三件套",
-    "priceLabel": "¥25起",
+    "ref": "C29",
+    "offerId": "official.seven-layer-pair",
+    "name": "算你行7层大皇堡两件套",
+    "priceLabel": "¥89.9起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "seven-layer-whopper"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "seven-layer-whopper"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "cola-l"
+        ]
+      }
     ]
   },
   {
     "sourceRow": 30,
-    "name": "经典安格斯三件套",
-    "priceLabel": "¥50起",
+    "ref": "C30",
+    "offerId": "official.whopper-jr-three",
+    "name": "小皇堡三件套",
+    "priceLabel": "¥28起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "whopper-jr"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 31,
-    "name": "大嘴安格斯三件套",
-    "priceLabel": "¥58起",
+    "ref": "C31",
+    "offerId": "official.cheeseburger-three",
+    "name": "牛肉芝士堡三件套",
+    "priceLabel": "¥25起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   },
   {
     "sourceRow": 32,
-    "name": "果木风味鸡腿堡三件套",
-    "priceLabel": "¥34.5起",
+    "ref": "C32",
+    "offerId": "official.classic-angus-three",
+    "name": "经典安格斯三件套",
+    "priceLabel": "¥50起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "classic-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 33,
-    "name": "果香鸡排堡三件套",
-    "priceLabel": "¥29起",
+    "ref": "C33",
+    "offerId": "official.big-mouth-three",
+    "name": "大嘴安格斯三件套",
+    "priceLabel": "¥58起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "big-mouth-angus"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 34,
-    "name": "香脆鳕鱼堡(番茄)三件套",
-    "priceLabel": "¥34起",
+    "ref": "C34",
+    "offerId": "official.wood-chicken-three",
+    "name": "果木风味鸡腿堡三件套",
+    "priceLabel": "¥34.5起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "wood-chicken"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 35,
-    "name": "随心配1+1超值套餐",
-    "priceLabel": "¥12.9起",
+    "ref": "C35",
+    "offerId": "official.fruity-chicken-three",
+    "name": "果香鸡排堡三件套",
+    "priceLabel": "¥29起",
     "availability": "listed",
-    "issues": [
-      "truncated_option",
-      "add_ons_excluded",
-      "usage_conditions"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
     ],
-    "offerId": "official.pick-1-1"
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "fruity-chicken"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
+    ]
   },
   {
     "sourceRow": 36,
-    "name": "随心配2+2超值套餐",
-    "priceLabel": "¥25.8起",
+    "ref": "C36",
+    "offerId": "official.cod-three",
+    "name": "香脆鳕鱼堡(番茄)三件套",
+    "priceLabel": "¥34起",
     "availability": "listed",
-    "issues": [
-      "no_confirmed_base",
-      "repeat_unknown",
-      "truncated_option",
-      "add_ons_excluded",
-      "usage_conditions"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "cod-tomato"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      }
     ]
   },
   {
     "sourceRow": 37,
+    "ref": "C37",
+    "offerId": "official.snack-trio",
     "name": "经典小食三件套",
     "priceLabel": "¥22.9起",
     "availability": "listed",
-    "issues": [
-      "truncated_option",
-      "default_only"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "cappuccino-l"
     ],
-    "offerId": "official.snack-trio"
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
+    ]
   },
   {
     "sourceRow": 38,
+    "ref": "C38",
+    "offerId": "official.family-six",
     "name": "亲子双人餐六件套(送随机礼物)",
     "priceLabel": "¥52.9起",
     "availability": "listed",
+    "priceSource": "selection_examples",
+    "unpricedSkuIds": [
+      "milk",
+      "orange-juice-m"
+    ],
+    "nonFood": [
+      "随机礼物*1"
+    ],
+    "notices": [],
     "issues": [
-      "no_detail"
+      "repeat_sampled"
+    ],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "任选2个汉堡",
+        "choose": 2,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 2,
+        "label": "任选2个小食甜品",
+        "choose": 2,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 3,
+        "label": "任选2杯饮料",
+        "choose": 2,
+        "explicit": true,
+        "kind": "choice",
+        "choiceIndex": 3
+      },
+      {
+        "groupIndex": 4,
+        "label": "随机礼物",
+        "choose": 1,
+        "explicit": false,
+        "kind": "non_food"
+      }
     ]
   },
   {
     "sourceRow": 39,
-    "name": "牛肉堡营养餐五件套(不含礼物)",
-    "priceLabel": "¥25.5起",
+    "ref": "C39",
+    "offerId": "official.kids.beef-gift",
+    "name": "牛肉堡儿童营养餐(送随机礼物)",
+    "priceLabel": "¥24起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "beef-burger",
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [
+      "随机礼物*1"
+    ],
+    "notices": [
+      "含一款随机礼物，数量有限售完即止"
+    ],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "beef-burger"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "随机礼物",
+        "choose": 1,
+        "explicit": false,
+        "kind": "non_food"
+      }
     ]
   },
   {
     "sourceRow": 40,
-    "name": "鸡排堡营养餐五件套(不含礼物)",
-    "priceLabel": "¥24.5起",
+    "ref": "C40",
+    "offerId": "official.kids.chicken-gift",
+    "name": "鸡排堡儿童营养餐(送随机礼物)",
+    "priceLabel": "¥23.5起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [
+      "随机礼物*1"
+    ],
+    "notices": [
+      "含一款随机礼物，数量有限售完即止"
+    ],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "fruity-chicken"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "随机礼物",
+        "choose": 1,
+        "explicit": false,
+        "kind": "non_food"
+      }
     ]
   },
   {
     "sourceRow": 41,
+    "ref": "C41",
+    "offerId": "official.kids.fish-gift",
+    "name": "鳕鱼堡儿童营养餐(送随机礼物)",
+    "priceLabel": "¥23.5起",
+    "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [
+      "随机礼物*1"
+    ],
+    "notices": [
+      "含一款随机礼物，数量有限售完即止"
+    ],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "cod-tomato"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 4,
+        "label": "随机礼物",
+        "choose": 1,
+        "explicit": false,
+        "kind": "non_food"
+      }
+    ]
+  },
+  {
+    "sourceRow": 42,
+    "ref": "C42",
+    "offerId": "official.kids.beef-five",
+    "name": "牛肉堡营养餐五件套(不含礼物)",
+    "priceLabel": "¥25.5起",
+    "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "beef-burger",
+      "chicken-nuggets-4",
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "beef-burger"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "chicken-nuggets-4"
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 5,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
+    ]
+  },
+  {
+    "sourceRow": 43,
+    "ref": "C43",
+    "offerId": "official.kids.chicken-five",
+    "name": "鸡排堡营养餐五件套(不含礼物)",
+    "priceLabel": "¥24.5起",
+    "availability": "listed",
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "chicken-nuggets-4",
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "fruity-chicken"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "chicken-nuggets-4"
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 5,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
+    ]
+  },
+  {
+    "sourceRow": 44,
+    "ref": "C44",
+    "offerId": "official.kids.fish-five",
     "name": "鳕鱼堡营养餐五件套(不含礼物)",
     "priceLabel": "¥24.5起",
     "availability": "listed",
-    "issues": [
-      "no_detail"
+    "priceSource": "default_configuration",
+    "unpricedSkuIds": [
+      "chicken-nuggets-4",
+      "orange-juice-m",
+      "milk",
+      "combo-cola-zero-s"
+    ],
+    "nonFood": [],
+    "notices": [],
+    "issues": [],
+    "groups": [
+      {
+        "groupIndex": 1,
+        "label": "选择主食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "cod-tomato"
+        ]
+      },
+      {
+        "groupIndex": 2,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 1
+      },
+      {
+        "groupIndex": 3,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "fixed",
+        "items": [
+          "chicken-nuggets-4"
+        ]
+      },
+      {
+        "groupIndex": 4,
+        "label": "选择小食",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 2
+      },
+      {
+        "groupIndex": 5,
+        "label": "选择饮料",
+        "choose": 1,
+        "explicit": false,
+        "kind": "choice",
+        "choiceIndex": 3
+      }
     ]
   }
 ]
